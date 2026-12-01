@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <!-- Pages 라 헤더를 못 붙인다. HD_API 는 build-site 가 서버 출처(https·wss)로 바꾼다. 사진·링크 카드 그림은 blob·data 로 그린다. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-pT7PQv9s3aD1d0RcaMIcihj7/3tIVYtUu7Rwx70JEbw='; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data: https://media.giphy.com; connect-src 'self' blob: https://api.hammerturtle.xyz wss://api.hammerturtle.xyz; object-src 'none'; base-uri 'none'">
-  <script>"use strict";(()=>{var n="hd-beta",o="/beta";function l(t,r){return r===t.startsWith(`${o}/`)?null:r?o+t:t.slice(o.length)}var a="hd-beta-moved",e=null;try{e=l(location.pathname,localStorage.getItem(n)==="1")}catch{}var s=!1;try{s=!!sessionStorage.getItem(a),e&&!s?sessionStorage.setItem(a,"1"):sessionStorage.removeItem(a)}catch{}e&&!s&&location.replace(e+location.search+location.hash);})();</script>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-HW19GGwKwkXaPe0t/amPxVkWSTStpf/1IT/KPUnTY7k='; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data: https://media.giphy.com; connect-src 'self' blob: https://api.hammerturtle.xyz wss://api.hammerturtle.xyz; object-src 'none'; base-uri 'none'">
+  <script>"use strict";(()=>{var s="hd-beta",o="/beta";function l(t,r){return r===t.startsWith(`${o}/`)?null:r?o+t:t.slice(o.length)}var a="hd-beta-moved",e=null;try{e=l(location.pathname,localStorage.getItem(s)==="1")}catch{}var n=!1;try{n=!!sessionStorage.getItem(a),e&&!n?sessionStorage.setItem(a,"1"):sessionStorage.removeItem(a)}catch{}e&&!n&&location.replace(e+location.search+location.hash);})();</script>
   <!-- maximum-scale: iOS Safari 가 16px 미만 입력칸을 누르면 화면을 확대한다(손가락 확대는 그대로 됨). -->
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex">
@@ -28,7 +28,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="허기부기">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <link rel="stylesheet" href="./ui.css?v=1796063160237">
+  <link rel="stylesheet" href="./ui.css?v=1796096738963">
   <!-- JS 가 오기 전부터 첫 말을 받을 때까지 대화 화면을 덮는 첫 화면. hideBoot() 가 걷는다. -->
   <style>
     /* 넓은 창(폭 520·높이 640 이상)에서는 가운데 폰 모양 판 하나에, 그보다 작으면 꽉 찬 화면(그림·대화가 늘어나지 않게). contain 이 안쪽 fixed(첫 화면·안내 칩)를 판 기준으로 묶는다. */
@@ -62,10 +62,12 @@
     </div>
   </div>
   </div>
-  <link rel="modulepreload" href="./history-Q77SLYJS.js">
-  <link rel="modulepreload" href="./chunk-GMV7ATMP.js">
+  <link rel="modulepreload" href="./history-S2EEHRDV.js">
+  <link rel="modulepreload" href="./chunk-EIHPBY4H.js">
+  <link rel="modulepreload" href="./chunk-MPS7Y7RX.js">
+  <link rel="modulepreload" href="./chunk-6KQ5Y2LR.js">
   <link rel="modulepreload" href="./chunk-DXFCYQFI.js">
   <link rel="modulepreload" href="./chunk-U37H3HIF.js">
-  <script type="module" src="./chat.js?v=1796063160237"></script>
+  <script type="module" src="./chat.js?v=1796096738963"></script>
 </body>
 </html>
