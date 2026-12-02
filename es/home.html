@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es" data-hd-locale="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <!-- Pages 라 헤더를 못 붙인다. HD_API 는 build-site 가 서버 출처로 바꾼다. 방 그림은 blob·data 로 그린다. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-HW19GGwKwkXaPe0t/amPxVkWSTStpf/1IT/KPUnTY7k='; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self' https://api.hammerturtle.xyz; object-src 'none'; base-uri 'none'" />
+  <script>"use strict";(()=>{var s="hd-beta",o="/beta";function l(t,r){return r===t.startsWith(`${o}/`)?null:r?o+t:t.slice(o.length)}var a="hd-beta-moved",e=null;try{e=l(location.pathname,localStorage.getItem(s)==="1")}catch{}var n=!1;try{n=!!sessionStorage.getItem(a),e&&!n?sessionStorage.setItem(a,"1"):sessionStorage.removeItem(a)}catch{}e&&!n&&location.replace(e+location.search+location.hash);})();</script>
+    <title>Guarida - Huggybugi</title>
+    <meta name="description" content="Echa un vistazo a la guarida que decoró un amigo en Huggybugi." />
+    <meta name="theme-color" content="#dff1ff" />
+    <link rel="icon" type="image/png" href="../assets/favicon.png" />
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+    <!-- 옛 home.html#id 링크용 공통 카드. 방마다 카드는 공유 링크 /h/<id>(Worker). 카카오톡 등은 상대 경로 이미지를 못 읽는다. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://huggybugi.hammerturtle.xyz/es/home.html" />
+    <meta property="og:title" content="Guarida - Huggybugi" />
+    <meta property="og:description" content="Echa un vistazo a la guarida que decoró un amigo en Huggybugi." />
+    <meta property="og:image" content="https://huggybugi.hammerturtle.xyz/assets/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="es_LA" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- 앱 부품 테두리 색이 사이트 preflight 에 덮이지 않게 ui.css 를 뒤에. -->
+    <link rel="stylesheet" href="../site.css" />
+    <link rel="stylesheet" href="../ui.css?v=1796178486981" />
+    <!-- 방 칸은 끌기·전체 보기가 있어 Guarida 페이지는 스크롤바를 숨긴다(스크롤은 된다). -->
+    <style>*{scrollbar-width:none}*::-webkit-scrollbar{display:none}</style>
+  <link rel="alternate" hreflang="ko" href="https://huggybugi.hammerturtle.xyz/home.html" />
+    <link rel="alternate" hreflang="en" href="https://huggybugi.hammerturtle.xyz/en/home.html" />
+    <link rel="alternate" hreflang="ja" href="https://huggybugi.hammerturtle.xyz/ja/home.html" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://huggybugi.hammerturtle.xyz/zh-hans/home.html" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://huggybugi.hammerturtle.xyz/zh-hant/home.html" />
+    <link rel="alternate" hreflang="es" href="https://huggybugi.hammerturtle.xyz/es/home.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://huggybugi.hammerturtle.xyz/pt/home.html" />
+    <link rel="alternate" hreflang="x-default" href="https://huggybugi.hammerturtle.xyz/home.html" />
+    </head>
+  <body class="light bg-sky font-sans text-ink">
+    <!-- 방 카드는 화면 폭 거의 전부(양옆 12px). home-page.tsx 가 Descargar 뒤에 노란 단추(로그인하면 '내 Guarida', 아니면 '가입하기')를 붙인다. -->
+    <header class="top" style="max-width: none; padding-left: 12px; padding-right: 12px">
+      <a class="logo" href="./">Huggybugi</a>
+      <a id="get" class="dl" href="./#download">Descargar</a>
+      <details class="langs"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>Español</span></summary><nav class="langmenu"><a href="/home.html">한국어</a><a href="/en/home.html">English</a><a href="/ja/home.html">日本語</a><a href="/zh-hans/home.html">简体中文</a><a href="/zh-hant/home.html">繁體中文</a><a href="/es/home.html" aria-current="page">Español<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></a><a href="/pt/home.html">Português (Brasil)</a></nav></details>
+    </header>
+    <main class="px-3 pt-4 pb-8">
+      <div id="root"></div>
+      <noscript>
+        <p class="rounded-2xl border-2 border-ink bg-white p-4 text-sm">Activa JavaScript para ver la guarida.</p>
+      </noscript>
+    </main>
+    <footer>
+      <div class="links">
+        <span>Huggybugi</span>
+        <a class="privacy" href="./privacy.html">Política de privacidad</a>
+        <a href="./terms.html">Términos del servicio</a>
+        
+        <a href="mailto:support@hammerturtle.xyz">Contacto</a>
+        <a href="mailto:support@hammerturtle.xyz">support@hammerturtle.xyz</a>
+      </div>
+      <p class="biz">Hammer Turtle Lab · Kim Jaehyeon · Registro 794-02-03917 · Registro de venta a distancia 2026-서울광진-1836</p>
+      <p class="biz">115 Cheonhodae-ro 110-gil, Gwangjin-gu, Seoul, Republic of Korea · 070-5275-5737</p>
+      <p class="biz">Alojamiento GitHub, Inc. · Servidor Cloudflare, Inc.</p>
+    </footer>
+    <script type="module" src="../home.js?v=1796178486981"></script>
+  </body>
+</html>
