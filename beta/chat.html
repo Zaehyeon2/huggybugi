@@ -28,12 +28,14 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="허기부기">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <link rel="stylesheet" href="./ui.css?v=1796435937147">
+  <link rel="stylesheet" href="./ui.css?v=1796552662067">
   <!-- JS 가 오기 전부터 첫 말을 받을 때까지 대화 화면을 덮는 첫 화면. hideBoot() 가 걷는다. -->
   <style>
     /* 넓은 창(폭 520·높이 640 이상)에서는 가운데 폰 모양 판 하나에, 그보다 작으면 꽉 찬 화면(그림·대화가 늘어나지 않게). contain 이 안쪽 fixed(첫 화면·안내 칩)를 판 기준으로 묶는다. */
     #frame { --w: 100vw; --h: 100dvh; }
     #root { height: var(--h); padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); }
+    /* 폰 아래 탭 줄(site/web-tabs.tsx, 높이 TAB_BAR_H)이 보이면 그만큼 줄인다. 아래 안전 영역은 탭 줄이 채운다. */
+    html[data-tabs] #root { height: calc(var(--h) - 3.5rem - env(safe-area-inset-bottom)); padding-bottom: 0; }
     @media (min-width: 520px) and (min-height: 640px) {
       html, body { background: #0e1230; }
       #frame { --w: 430px; --h: min(900px, calc(100dvh - 48px)); position: relative; width: var(--w); height: var(--h); margin: max(24px, calc((100dvh - 900px) / 2)) auto 0; border-radius: 36px; overflow: hidden; contain: layout paint; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.08), 0 24px 70px rgb(0 0 0 / 0.55); }
@@ -63,24 +65,26 @@
     </div>
   </div>
   </div>
-  <link rel="modulepreload" href="./history-KVQMZD6R.js">
-  <link rel="modulepreload" href="./chunk-BY66CIWV.js">
-  <link rel="modulepreload" href="./chunk-CFKCBKS3.js">
-  <link rel="modulepreload" href="./chunk-QEYJX3SG.js">
-  <link rel="modulepreload" href="./chunk-AMTAMXBQ.js">
-  <link rel="modulepreload" href="./chunk-ZPYLD4VG.js">
-  <link rel="modulepreload" href="./chunk-6FDCODLJ.js">
-  <link rel="modulepreload" href="./chunk-3YZTBF27.js">
-  <link rel="modulepreload" href="./chunk-V3BA6LGZ.js">
-  <link rel="modulepreload" href="./chunk-W64US35S.js">
-  <link rel="modulepreload" href="./chunk-KSDPDPGJ.js">
-  <link rel="modulepreload" href="./chunk-IL4CCUYC.js">
-  <link rel="modulepreload" href="./chunk-RYYTA66Z.js">
-  <link rel="modulepreload" href="./chunk-7N2VFB7R.js">
-  <link rel="modulepreload" href="./chunk-IEBNDN2T.js">
-  <link rel="modulepreload" href="./chunk-KASXM75D.js">
+  <link rel="modulepreload" href="./history-CGNBBD6Q.js">
+  <link rel="modulepreload" href="./chunk-ZJ6CMELL.js">
+  <link rel="modulepreload" href="./chunk-OTJ6FGNJ.js">
+  <link rel="modulepreload" href="./chunk-F3TRKZUF.js">
+  <link rel="modulepreload" href="./chunk-VOLH23GN.js">
+  <link rel="modulepreload" href="./chunk-REOF2O36.js">
+  <link rel="modulepreload" href="./chunk-NSJELQMM.js">
+  <link rel="modulepreload" href="./chunk-HMYUBQYZ.js">
+  <link rel="modulepreload" href="./chunk-CN53YN4U.js">
+  <link rel="modulepreload" href="./chunk-SGQJB5NX.js">
+  <link rel="modulepreload" href="./chunk-A44BAW6E.js">
+  <link rel="modulepreload" href="./chunk-CN2L6OUO.js">
+  <link rel="modulepreload" href="./chunk-ZXGTSYUC.js">
+  <link rel="modulepreload" href="./chunk-7HH2E227.js">
+  <link rel="modulepreload" href="./chunk-GD2NQYAU.js">
+  <link rel="modulepreload" href="./chunk-U3J4OT3R.js">
+  <link rel="modulepreload" href="./chunk-R3F4HZRR.js">
+  <link rel="modulepreload" href="./chunk-D4MC77MP.js">
   <link rel="modulepreload" href="./chunk-DXFCYQFI.js">
   <link rel="modulepreload" href="./chunk-U37H3HIF.js">
-  <script type="module" src="./chat.js?v=1796435937147"></script>
+  <script type="module" src="./chat.js?v=1796552662067"></script>
 </body>
 </html>
