@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>返信の評価 - Huggybugi</title>
+    <meta name="theme-color" content="#dff1ff" />
+    <link rel="icon" type="image/png" href="../assets/favicon.png" />
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+    <link rel="stylesheet" href="../site.css" />
+  <link rel="alternate" hreflang="ko" href="https://huggybugi.hammerturtle.xyz/rate.html" />
+    <link rel="alternate" hreflang="en" href="https://huggybugi.hammerturtle.xyz/en/rate.html" />
+    <link rel="alternate" hreflang="ja" href="https://huggybugi.hammerturtle.xyz/ja/rate.html" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://huggybugi.hammerturtle.xyz/zh-hans/rate.html" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://huggybugi.hammerturtle.xyz/zh-hant/rate.html" />
+    <link rel="alternate" hreflang="es" href="https://huggybugi.hammerturtle.xyz/es/rate.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://huggybugi.hammerturtle.xyz/pt/rate.html" />
+    <link rel="alternate" hreflang="x-default" href="https://huggybugi.hammerturtle.xyz/rate.html" />
+    <style>:root{--body:"Gowun Dodum",Pretendard,"Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo,sans-serif;--font-sans:Pretendard,"Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo,system-ui,sans-serif}body{font-family:Pretendard,"Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo,sans-serif;word-break:normal}</style>
+    </head>
+  <body class="bg-sky font-sans text-ink">
+    <div class="pg-scene">
+      <div class="pg-card" data-state="load">
+        <div class="grid h-40 place-items-center text-dim">
+          <svg class="size-8 motion-safe:animate-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56" /></svg>
+        </div>
+        <p class="pg-card-note">確認しています…</p>
+      </div>
+      <form class="pg-card" data-state="open" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-idle-strip.png" alt="" />
+        <h1>この返信はお役に立ちましたか？</h1>
+        <p class="pg-card-dim" id="ctx" data-tpl="{day}にいただいた「{kind}」のお問い合わせへの返信です"></p>
+        <div id="stars" class="mt-4 flex justify-center gap-0.5">
+          <button type="button" data-n="1" aria-pressed="false" aria-label="星1つ" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+          <button type="button" data-n="2" aria-pressed="false" aria-label="星2つ" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+          <button type="button" data-n="3" aria-pressed="false" aria-label="星3つ" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+          <button type="button" data-n="4" aria-pressed="false" aria-label="星4つ" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+          <button type="button" data-n="5" aria-pressed="false" aria-label="星5つ" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+        </div>
+        <p id="score" class="mt-1 h-5 text-sm text-dim" data-pick="星を押して選んでください" data-tpl="{n}点 · {label}" data-labels="いまいち|もう少し|ふつう|よかった|とてもよかった">星を押して選んでください</p>
+        <p class="mt-4 text-left text-sm font-bold">問題は解決しましたか？ <span class="font-normal text-dim">(任意)</span></p>
+        <div id="solved" class="mt-2 flex gap-2">
+          <button type="button" data-v="1" aria-pressed="false" class="rate-yn">はい</button>
+          <button type="button" data-v="0" aria-pressed="false" class="rate-yn">いいえ</button>
+        </div>
+        <label class="mt-4 block text-left text-sm font-bold"
+          >ほかに伝えたいこと <span class="font-normal text-dim">(任意)</span>
+          <textarea id="note" rows="3" maxlength="300" class="mt-2 block w-full resize-none rounded-xl border-2 border-ink/30 bg-white p-2.5 text-sm font-normal" placeholder="よかった点や物足りなかった点を書いてください"></textarea>
+        </label>
+        <p id="count" class="mt-1 text-right text-xs text-dim">0/300</p>
+        <p id="err" role="alert" hidden class="mt-2 rounded-xl bg-red-50 p-2 text-sm text-red-700" data-net="送れませんでした。インターネット接続を確認して、もう一度押してください。" data-many="リクエストが多すぎます。少し待ってからもう一度押してください。" data-input="送った内容に問題がありました。ページを再読み込みしてからもう一度送ってください。"></p>
+        <button id="send" type="submit" disabled class="pg-card-btn w-full disabled:opacity-40">
+          <span id="send-idle">送る</span>
+          <span id="send-busy" hidden class="inline-flex items-center gap-2 align-middle"><svg class="size-5 motion-safe:animate-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56" /></svg>送信中…</span>
+        </button>
+        <p class="pg-card-note">送ったあとは変更できません</p>
+      </form>
+      <div class="pg-card" data-state="sent" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-happy-strip.png" alt="" />
+        <h1>ありがとうございます</h1>
+        <p>いただいた評価は返信をよりよくするために使います。</p>
+        <p class="pg-card-dim">ほかにご質問があれば、アプリの「お問い合わせ」から送ってください。</p>
+        <p class="pg-card-note">このウィンドウは閉じてかまいません。</p>
+      </div>
+      <div class="pg-card" data-state="used" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-idle-strip.png" alt="" />
+        <h1>すでに評価を送りました</h1>
+        <p>この返信の評価は一度だけ送れます。</p>
+        <p class="pg-card-dim">ほかにご質問があれば、アプリの「お問い合わせ」から送ってください。</p>
+        <p class="pg-card-note">このウィンドウは閉じてかまいません。</p>
+      </div>
+      <div class="pg-card" data-state="expired" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-sleep-strip.png" alt="" />
+        <h1>評価できる期間が過ぎました</h1>
+        <p>返信から30日が過ぎたため、評価できません。</p>
+        <p class="pg-card-dim">ほかにご質問があれば、アプリの「お問い合わせ」から送ってください。</p>
+        <p class="pg-card-note">このウィンドウは閉じてかまいません。</p>
+      </div>
+      <div class="pg-card" data-state="bad" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-hit-strip.png" alt="" />
+        <h1>アドレスが正しくありません</h1>
+        <p>メールの「評価する」ボタンをもう一度押してください。</p>
+        <p class="pg-card-dim">リンクが途中で切れたか、1年が過ぎてお問い合わせが削除された可能性があります。</p>
+        <p class="pg-card-note">このウィンドウは閉じてかまいません。</p>
+      </div>
+      <div class="pg-card" data-state="down" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-hit-strip.png" alt="" />
+        <h1>今は開けません</h1>
+        <p>インターネット接続を確認して、このページをもう一度開いてください。</p>
+        <p class="pg-card-note">このウィンドウは閉じてかまいません。</p>
+      </div>
+      <div class="pg-card" data-state="many" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-sleep-strip.png" alt="" />
+        <h1>少し待ってから開いてください</h1>
+        <p>リクエストが多すぎます。数分後にこのページをもう一度開いてください。</p>
+        <p class="pg-card-note">このウィンドウは閉じてかまいません。</p>
+      </div>
+      <div hidden id="kinds">
+        <span data-kind="feature">機能のリクエスト</span>
+        <span data-kind="fx">エフェクトのリクエスト</span>
+        <span data-kind="bug">不具合</span>
+        <span data-kind="payment">支払い・返金</span>
+        <span data-kind="account">アカウント・ログイン</span>
+        <span data-kind="other">その他</span>
+      </div>
+    </div>
+    <script type="module" src="../rate.js"></script>
+  </body>
+</html>

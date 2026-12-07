@@ -1,1 +1,0 @@
-import{Ob as a,ka as r,qb as n,rb as t}from"./chunk-FPPGQ4F4.js";import{e as o}from"./chunk-U37H3HIF.js";var e=o(n(),1);function f({className:i,...p}){return(0,e.jsx)(r,{role:"status","aria-label":a.chat.spinner,className:t("size-3 animate-spin",i),...p})}export{f as a};
