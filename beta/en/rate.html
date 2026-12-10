@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Rate a reply - Huggybugi</title>
+    <meta name="theme-color" content="#dff1ff" />
+    <link rel="icon" type="image/png" href="../assets/favicon.png" />
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+    <link rel="stylesheet" href="../site.css" />
+  <link rel="alternate" hreflang="ko" href="https://huggybugi.hammerturtle.xyz/rate.html" />
+    <link rel="alternate" hreflang="en" href="https://huggybugi.hammerturtle.xyz/en/rate.html" />
+    <link rel="alternate" hreflang="ja" href="https://huggybugi.hammerturtle.xyz/ja/rate.html" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://huggybugi.hammerturtle.xyz/zh-hans/rate.html" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://huggybugi.hammerturtle.xyz/zh-hant/rate.html" />
+    <link rel="alternate" hreflang="es" href="https://huggybugi.hammerturtle.xyz/es/rate.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://huggybugi.hammerturtle.xyz/pt/rate.html" />
+    <link rel="alternate" hreflang="x-default" href="https://huggybugi.hammerturtle.xyz/rate.html" />
+    </head>
+  <body class="bg-sky font-sans text-ink">
+    <div class="pg-scene">
+      <div class="pg-card" data-state="load">
+        <div class="grid h-40 place-items-center text-dim">
+          <svg class="size-8 motion-safe:animate-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56" /></svg>
+        </div>
+        <p class="pg-card-note">Checking…</p>
+      </div>
+      <form class="pg-card" data-state="open" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-idle-strip.png" alt="" />
+        <h1>Did our reply help?</h1>
+        <p class="pg-card-dim" id="ctx" data-tpl="Our reply to your '{kind}' message from {day}"></p>
+        <div id="stars" class="mt-4 flex justify-center gap-0.5">
+          <button type="button" data-n="1" aria-pressed="false" aria-label="1 star" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+          <button type="button" data-n="2" aria-pressed="false" aria-label="2 stars" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+          <button type="button" data-n="3" aria-pressed="false" aria-label="3 stars" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+          <button type="button" data-n="4" aria-pressed="false" aria-label="4 stars" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+          <button type="button" data-n="5" aria-pressed="false" aria-label="5 stars" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+        </div>
+        <p id="score" class="mt-1 h-5 text-sm text-dim" data-pick="Tap a star to choose" data-tpl="{n}/5 · {label}" data-labels="Poor|Not great|Okay|Good|Great">Tap a star to choose</p>
+        <p class="mt-4 text-left text-sm font-bold">Was your problem solved? <span class="font-normal text-dim">(optional)</span></p>
+        <div id="solved" class="mt-2 flex gap-2">
+          <button type="button" data-v="1" aria-pressed="false" class="rate-yn">Yes</button>
+          <button type="button" data-v="0" aria-pressed="false" class="rate-yn">No</button>
+        </div>
+        <label class="mt-4 block text-left text-sm font-bold"
+          >Anything else to tell us <span class="font-normal text-dim">(optional)</span>
+          <textarea id="note" rows="3" maxlength="300" class="mt-2 block w-full resize-none rounded-xl border-2 border-ink/30 bg-white p-2.5 text-sm font-normal" placeholder="What was good, or what could be better?"></textarea>
+        </label>
+        <p id="count" class="mt-1 text-right text-xs text-dim">0/300</p>
+        <p id="err" role="alert" hidden class="mt-2 rounded-xl bg-red-50 p-2 text-sm text-red-700" data-net="Couldn't send. Check your internet connection and tap again." data-many="Too many tries. Wait a moment and tap again." data-input="Something in the form wasn't right. Refresh the page and send again."></p>
+        <button id="send" type="submit" disabled class="pg-card-btn w-full disabled:opacity-40">
+          <span id="send-idle">Send</span>
+          <span id="send-busy" hidden class="inline-flex items-center gap-2 align-middle"><svg class="size-5 motion-safe:animate-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56" /></svg>Sending…</span>
+        </button>
+        <p class="pg-card-note">You can't change it after sending</p>
+      </form>
+      <div class="pg-card" data-state="sent" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-happy-strip.png" alt="" />
+        <h1>Thank you</h1>
+        <p>We use your rating to make our replies better.</p>
+        <p class="pg-card-dim">Have more questions? Send them with Contact in the app.</p>
+        <p class="pg-card-note">You can close this window.</p>
+      </div>
+      <div class="pg-card" data-state="used" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-idle-strip.png" alt="" />
+        <h1>You already rated this reply</h1>
+        <p>Each reply can be rated once.</p>
+        <p class="pg-card-dim">Have more questions? Send them with Contact in the app.</p>
+        <p class="pg-card-note">You can close this window.</p>
+      </div>
+      <div class="pg-card" data-state="expired" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-sleep-strip.png" alt="" />
+        <h1>The rating period is over</h1>
+        <p>It has been more than 30 days since this reply, so it can't be rated.</p>
+        <p class="pg-card-dim">Have more questions? Send them with Contact in the app.</p>
+        <p class="pg-card-note">You can close this window.</p>
+      </div>
+      <div class="pg-card" data-state="bad" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-hit-strip.png" alt="" />
+        <h1>This link doesn't work</h1>
+        <p>Tap the Rate button in the email again.</p>
+        <p class="pg-card-dim">The link may be cut off, or the message was deleted after a year.</p>
+        <p class="pg-card-note">You can close this window.</p>
+      </div>
+      <div class="pg-card" data-state="down" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-hit-strip.png" alt="" />
+        <h1>Can't open right now</h1>
+        <p>Check your internet connection and open this page again.</p>
+        <p class="pg-card-note">You can close this window.</p>
+      </div>
+      <div class="pg-card" data-state="many" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-sleep-strip.png" alt="" />
+        <h1>Please open this again shortly</h1>
+        <p>Too many requests. Open this page again in a few minutes.</p>
+        <p class="pg-card-note">You can close this window.</p>
+      </div>
+      <div hidden id="kinds">
+        <span data-kind="feature">Feature request</span>
+        <span data-kind="fx">Effect request</span>
+        <span data-kind="bug">Bug</span>
+        <span data-kind="payment">Payment and refunds</span>
+        <span data-kind="account">Account and login</span>
+        <span data-kind="other">Other</span>
+      </div>
+    </div>
+    <script type="module" src="../rate.js"></script>
+  </body>
+</html>

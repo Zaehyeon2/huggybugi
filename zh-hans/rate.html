@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>评价回复 - Huggybugi</title>
+    <meta name="theme-color" content="#dff1ff" />
+    <link rel="icon" type="image/png" href="../assets/favicon.png" />
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+    <link rel="stylesheet" href="../site.css" />
+  <link rel="alternate" hreflang="ko" href="https://huggybugi.hammerturtle.xyz/rate.html" />
+    <link rel="alternate" hreflang="en" href="https://huggybugi.hammerturtle.xyz/en/rate.html" />
+    <link rel="alternate" hreflang="ja" href="https://huggybugi.hammerturtle.xyz/ja/rate.html" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://huggybugi.hammerturtle.xyz/zh-hans/rate.html" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://huggybugi.hammerturtle.xyz/zh-hant/rate.html" />
+    <link rel="alternate" hreflang="es" href="https://huggybugi.hammerturtle.xyz/es/rate.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://huggybugi.hammerturtle.xyz/pt/rate.html" />
+    <link rel="alternate" hreflang="x-default" href="https://huggybugi.hammerturtle.xyz/rate.html" />
+    <style>:root{--body:"Gowun Dodum",Pretendard,"PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",sans-serif;--font-sans:Pretendard,"PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",system-ui,sans-serif}body{font-family:Pretendard,"PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",sans-serif;word-break:normal}</style>
+    </head>
+  <body class="bg-sky font-sans text-ink">
+    <div class="pg-scene">
+      <div class="pg-card" data-state="load">
+        <div class="grid h-40 place-items-center text-dim">
+          <svg class="size-8 motion-safe:animate-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56" /></svg>
+        </div>
+        <p class="pg-card-note">正在确认…</p>
+      </div>
+      <form class="pg-card" data-state="open" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-idle-strip.png" alt="" />
+        <h1>这个回复有帮助吗？</h1>
+        <p class="pg-card-dim" id="ctx" data-tpl="这是对你在{day}发来的“{kind}”反馈的回复"></p>
+        <div id="stars" class="mt-4 flex justify-center gap-0.5">
+          <button type="button" data-n="1" aria-pressed="false" aria-label="1 星" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+          <button type="button" data-n="2" aria-pressed="false" aria-label="2 星" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+          <button type="button" data-n="3" aria-pressed="false" aria-label="3 星" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+          <button type="button" data-n="4" aria-pressed="false" aria-label="4 星" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+          <button type="button" data-n="5" aria-pressed="false" aria-label="5 星" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+        </div>
+        <p id="score" class="mt-1 h-5 text-sm text-dim" data-pick="点星星来选择" data-tpl="{n} 星 · {label}" data-labels="很差|不太好|一般|不错|非常好">点星星来选择</p>
+        <p class="mt-4 text-left text-sm font-bold">问题解决了吗？ <span class="font-normal text-dim">(可选)</span></p>
+        <div id="solved" class="mt-2 flex gap-2">
+          <button type="button" data-v="1" aria-pressed="false" class="rate-yn">是</button>
+          <button type="button" data-v="0" aria-pressed="false" class="rate-yn">否</button>
+        </div>
+        <label class="mt-4 block text-left text-sm font-bold"
+          >还想说的话 <span class="font-normal text-dim">(可选)</span>
+          <textarea id="note" rows="3" maxlength="300" class="mt-2 block w-full resize-none rounded-xl border-2 border-ink/30 bg-white p-2.5 text-sm font-normal" placeholder="写下满意或不满意的地方"></textarea>
+        </label>
+        <p id="count" class="mt-1 text-right text-xs text-dim">0/300</p>
+        <p id="err" role="alert" hidden class="mt-2 rounded-xl bg-red-50 p-2 text-sm text-red-700" data-net="没能发送。请检查网络连接后再点一次。" data-many="请求太多了。请稍后再点一次。" data-input="发送的内容有误。请刷新页面后再发送一次。"></p>
+        <button id="send" type="submit" disabled class="pg-card-btn w-full disabled:opacity-40">
+          <span id="send-idle">发送</span>
+          <span id="send-busy" hidden class="inline-flex items-center gap-2 align-middle"><svg class="size-5 motion-safe:animate-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56" /></svg>正在发送…</span>
+        </button>
+        <p class="pg-card-note">发送后就不能修改了</p>
+      </form>
+      <div class="pg-card" data-state="sent" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-happy-strip.png" alt="" />
+        <h1>谢谢你</h1>
+        <p>你的评价会用来改进我们的回复。</p>
+        <p class="pg-card-dim">还有其他问题的话，请在应用的“反馈”里发送。</p>
+        <p class="pg-card-note">可以关闭这个窗口了。</p>
+      </div>
+      <div class="pg-card" data-state="used" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-idle-strip.png" alt="" />
+        <h1>你已经发送过评价了</h1>
+        <p>每个回复只能评价一次。</p>
+        <p class="pg-card-dim">还有其他问题的话，请在应用的“反馈”里发送。</p>
+        <p class="pg-card-note">可以关闭这个窗口了。</p>
+      </div>
+      <div class="pg-card" data-state="expired" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-sleep-strip.png" alt="" />
+        <h1>评价期限已过</h1>
+        <p>收到回复已超过 30 天，无法评价。</p>
+        <p class="pg-card-dim">还有其他问题的话，请在应用的“反馈”里发送。</p>
+        <p class="pg-card-note">可以关闭这个窗口了。</p>
+      </div>
+      <div class="pg-card" data-state="bad" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-hit-strip.png" alt="" />
+        <h1>链接不对</h1>
+        <p>请再点一次邮件里的“去评价”按钮。</p>
+        <p class="pg-card-dim">链接可能被截断了，或者反馈已在一年后被删除。</p>
+        <p class="pg-card-note">可以关闭这个窗口了。</p>
+      </div>
+      <div class="pg-card" data-state="down" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-hit-strip.png" alt="" />
+        <h1>现在打不开</h1>
+        <p>请检查网络连接后重新打开这个页面。</p>
+        <p class="pg-card-note">可以关闭这个窗口了。</p>
+      </div>
+      <div class="pg-card" data-state="many" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-sleep-strip.png" alt="" />
+        <h1>请稍后再打开</h1>
+        <p>请求太多了。请过几分钟再打开这个页面。</p>
+        <p class="pg-card-note">可以关闭这个窗口了。</p>
+      </div>
+      <div hidden id="kinds">
+        <span data-kind="feature">功能建议</span>
+        <span data-kind="fx">效果建议</span>
+        <span data-kind="bug">问题报告</span>
+        <span data-kind="payment">付款·退款</span>
+        <span data-kind="account">账号·登录</span>
+        <span data-kind="other">其他</span>
+      </div>
+    </div>
+    <script type="module" src="../rate.js"></script>
+  </body>
+</html>
