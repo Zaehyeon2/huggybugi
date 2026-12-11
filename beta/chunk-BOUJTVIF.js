@@ -1,1 +1,0 @@
-var u=t=>`${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,"0")}-${String(t.getDate()).padStart(2,"0")}`;function o(t,e=Date.now()){return!t||!t.emoji&&!t.text||t.until&&Date.parse(t.until)<=e?null:t}export{u as a,o as b};

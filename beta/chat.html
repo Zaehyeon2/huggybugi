@@ -28,7 +28,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="허기부기">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <link rel="stylesheet" href="./ui.css?v=1796905819067">
+  <link rel="stylesheet" href="./ui.css?v=1796975471966">
   <!-- JS 가 오기 전부터 첫 말을 받을 때까지 대화 화면을 덮는 첫 화면. hideBoot() 가 걷는다. -->
   <style>
     /* 넓은 창(폭 520·높이 640 이상)에서는 가운데 폰 모양 판 하나에, 그보다 작으면 꽉 찬 화면(그림·대화가 늘어나지 않게). contain 이 안쪽 fixed(첫 화면·안내 칩)를 판 기준으로 묶는다. */
@@ -37,6 +37,8 @@
     html[data-turned], html[data-turned] body { overflow: hidden; }
     html[data-turned] body { position: fixed; top: 0; left: 0; width: 100dvh; height: 100vw; margin: 0; transform: translateX(100vw) rotate(90deg); transform-origin: top left; }
     html[data-turned] #frame { --w: 100dvh; --h: 100vw; }
+    /* 폰은 chat.tsx 가 #root 에 세로 화면 높이를 인라인으로 건다. 돌린 body 보다 길면 body 가 스크롤돼 그 안 fixed 인 마당이 밀려난다. */
+    html[data-turned] #root { height: var(--h) !important; }
     /* 화면 기준 안전 영역. 돌린 동안엔 레이아웃 왼쪽이 실제 위(노치), 오른쪽이 실제 아래(홈 표시줄)다. */
     :root { --safe-t: env(safe-area-inset-top); --safe-b: env(safe-area-inset-bottom); --safe-l: env(safe-area-inset-left); --safe-r: env(safe-area-inset-right); }
     html[data-turned] { --safe-t: env(safe-area-inset-right); --safe-b: env(safe-area-inset-left); --safe-l: env(safe-area-inset-top); --safe-r: env(safe-area-inset-bottom); }
@@ -76,61 +78,61 @@
     </div>
   </div>
   </div>
-  <link rel="modulepreload" href="./history-ITPZM66L.js">
-  <link rel="modulepreload" href="./chunk-VP2N3DYJ.js">
-  <link rel="modulepreload" href="./chunk-NMFDDKRR.js">
-  <link rel="modulepreload" href="./chunk-LRT3FWX7.js">
-  <link rel="modulepreload" href="./chunk-BEZF25HI.js">
+  <link rel="modulepreload" href="./history-Y34UK27A.js">
+  <link rel="modulepreload" href="./chunk-FIATRZQH.js">
+  <link rel="modulepreload" href="./chunk-XHWCW7WW.js">
+  <link rel="modulepreload" href="./chunk-YBCYTM6J.js">
+  <link rel="modulepreload" href="./chunk-HHTVV4NP.js">
   <link rel="modulepreload" href="./chunk-VW4HOZEM.js">
-  <link rel="modulepreload" href="./chunk-HCIB4OZ7.js">
-  <link rel="modulepreload" href="./chunk-JU5YLJD7.js">
-  <link rel="modulepreload" href="./chunk-65FQ2BFZ.js">
-  <link rel="modulepreload" href="./chunk-S3ZFFBRF.js">
-  <link rel="modulepreload" href="./chunk-JNEGZ6CQ.js">
-  <link rel="modulepreload" href="./chunk-LBDPWTQI.js">
-  <link rel="modulepreload" href="./chunk-GAF4TP4M.js">
-  <link rel="modulepreload" href="./chunk-X5TGHMT3.js">
-  <link rel="modulepreload" href="./chunk-TZDDFF4E.js">
-  <link rel="modulepreload" href="./chunk-DXCUYICG.js">
-  <link rel="modulepreload" href="./chunk-273V3SNN.js">
-  <link rel="modulepreload" href="./chunk-64I2B5JL.js">
-  <link rel="modulepreload" href="./chunk-5HJRLLAM.js">
-  <link rel="modulepreload" href="./chunk-CQFIDVPO.js">
-  <link rel="modulepreload" href="./chunk-4L7DXLMW.js">
-  <link rel="modulepreload" href="./chunk-Z426GTZV.js">
-  <link rel="modulepreload" href="./chunk-UA3WM4ZM.js">
-  <link rel="modulepreload" href="./chunk-QTSJFW5A.js">
-  <link rel="modulepreload" href="./chunk-YQJPRTBF.js">
-  <link rel="modulepreload" href="./chunk-KAHWXTAQ.js">
-  <link rel="modulepreload" href="./chunk-B6LKOWUM.js">
-  <link rel="modulepreload" href="./chunk-ZSNO5XV4.js">
-  <link rel="modulepreload" href="./chunk-O6TNIAT2.js">
-  <link rel="modulepreload" href="./chunk-AG2QPIAL.js">
-  <link rel="modulepreload" href="./chunk-RUTKVS5V.js">
-  <link rel="modulepreload" href="./chunk-EGNFGWLF.js">
-  <link rel="modulepreload" href="./chunk-WYOBYZOG.js">
-  <link rel="modulepreload" href="./chunk-B66HKLUQ.js">
-  <link rel="modulepreload" href="./chunk-DRD5VDPU.js">
-  <link rel="modulepreload" href="./chunk-GGJT5KVT.js">
-  <link rel="modulepreload" href="./chunk-LUXOBEVC.js">
-  <link rel="modulepreload" href="./chunk-XGN4ZIXD.js">
-  <link rel="modulepreload" href="./chunk-TG2I7J5A.js">
-  <link rel="modulepreload" href="./chunk-7U7A5M3M.js">
-  <link rel="modulepreload" href="./chunk-XK4MFX23.js">
-  <link rel="modulepreload" href="./chunk-BOUJTVIF.js">
-  <link rel="modulepreload" href="./chunk-GWF4Z5VL.js">
-  <link rel="modulepreload" href="./chunk-7IJNYYNX.js">
-  <link rel="modulepreload" href="./chunk-ZKLIJ6ME.js">
-  <link rel="modulepreload" href="./chunk-RQXQOYRO.js">
-  <link rel="modulepreload" href="./chunk-XWBJOUNF.js">
-  <link rel="modulepreload" href="./chunk-KP4R6SB2.js">
-  <link rel="modulepreload" href="./chunk-WRS56M6G.js">
-  <link rel="modulepreload" href="./chunk-UIRZZJC3.js">
-  <link rel="modulepreload" href="./chunk-OD66WVYQ.js">
-  <link rel="modulepreload" href="./chunk-AGBSMTML.js">
-  <link rel="modulepreload" href="./chunk-AONGCEP6.js">
+  <link rel="modulepreload" href="./chunk-3BGVB5F6.js">
+  <link rel="modulepreload" href="./chunk-O27KZXMV.js">
+  <link rel="modulepreload" href="./chunk-PWZMBFRZ.js">
+  <link rel="modulepreload" href="./chunk-7HN7NFXR.js">
+  <link rel="modulepreload" href="./chunk-FWOH2LSU.js">
+  <link rel="modulepreload" href="./chunk-7EJMEOW4.js">
+  <link rel="modulepreload" href="./chunk-6UZFKEED.js">
+  <link rel="modulepreload" href="./chunk-EW7VXSGJ.js">
+  <link rel="modulepreload" href="./chunk-FUKQKVBY.js">
+  <link rel="modulepreload" href="./chunk-KIWPAILD.js">
+  <link rel="modulepreload" href="./chunk-FOYYFSV6.js">
+  <link rel="modulepreload" href="./chunk-PICTZ4CU.js">
+  <link rel="modulepreload" href="./chunk-7C73LJBW.js">
+  <link rel="modulepreload" href="./chunk-7VEYTMSH.js">
+  <link rel="modulepreload" href="./chunk-VDUBKONS.js">
+  <link rel="modulepreload" href="./chunk-LPBIXZB3.js">
+  <link rel="modulepreload" href="./chunk-D5FMI6HA.js">
+  <link rel="modulepreload" href="./chunk-O4GG6QCH.js">
+  <link rel="modulepreload" href="./chunk-DYX263SM.js">
+  <link rel="modulepreload" href="./chunk-B55FWZHH.js">
+  <link rel="modulepreload" href="./chunk-PHAJ6LM3.js">
+  <link rel="modulepreload" href="./chunk-VK2NRARI.js">
+  <link rel="modulepreload" href="./chunk-WCBZOXH4.js">
+  <link rel="modulepreload" href="./chunk-Z7XGTOYS.js">
+  <link rel="modulepreload" href="./chunk-MLFLAT7N.js">
+  <link rel="modulepreload" href="./chunk-KJF7AABM.js">
+  <link rel="modulepreload" href="./chunk-HRPTSEPY.js">
+  <link rel="modulepreload" href="./chunk-43KONRA7.js">
+  <link rel="modulepreload" href="./chunk-3TUGYVK7.js">
+  <link rel="modulepreload" href="./chunk-OBU2DWA3.js">
+  <link rel="modulepreload" href="./chunk-UTJIW4Y6.js">
+  <link rel="modulepreload" href="./chunk-HS2K2BLH.js">
+  <link rel="modulepreload" href="./chunk-YMSPCZUS.js">
+  <link rel="modulepreload" href="./chunk-3NI5V2XB.js">
+  <link rel="modulepreload" href="./chunk-CB5PIJP2.js">
+  <link rel="modulepreload" href="./chunk-FTAOSMME.js">
+  <link rel="modulepreload" href="./chunk-4UMEEIXN.js">
+  <link rel="modulepreload" href="./chunk-IY6ZLJDR.js">
+  <link rel="modulepreload" href="./chunk-FHCO7ECB.js">
+  <link rel="modulepreload" href="./chunk-B2K2TS2Z.js">
+  <link rel="modulepreload" href="./chunk-NN4Q2RZ3.js">
+  <link rel="modulepreload" href="./chunk-7ZXAXFDK.js">
+  <link rel="modulepreload" href="./chunk-B33C5LCB.js">
+  <link rel="modulepreload" href="./chunk-AHWZ5YBO.js">
+  <link rel="modulepreload" href="./chunk-6DV4IALB.js">
+  <link rel="modulepreload" href="./chunk-QJXRNNJD.js">
+  <link rel="modulepreload" href="./chunk-3VLPQX4B.js">
   <link rel="modulepreload" href="./chunk-DXFCYQFI.js">
   <link rel="modulepreload" href="./chunk-U37H3HIF.js">
-  <script type="module" src="./chat.js?v=1796905819067"></script>
+  <script type="module" src="./chat.js?v=1796975471966"></script>
 </body>
 </html>
