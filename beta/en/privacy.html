@@ -64,7 +64,7 @@
           <tr><td>Counting sign-up sources (where people signed up and, if they signed up while viewing a hideout, which hideout)</td><td>Legitimate interest (Act art. 15(1)(vi))</td><td>Not required</td></tr>
           <tr><td>Receiving in-app inquiries and sending replies, receiving ratings of replies</td><td>Performing a contract (Act art. 15(1)(iv))</td><td>Not required</td></tr>
           <tr><td>Payments and refunds for paid products and pinecones, managing pinecone balances, emails about purchases, added slots and top-ups, and keeping payment records</td><td>Contract performance (PIPA Art. 15(1)4), legal obligation (PIPA Art. 15(1)2)</td><td>Not required</td></tr>
-          <tr><td>New message notifications in the web chat (including 1:1 chats), friend request and acceptance notifications, new guestbook note, reply and like notifications for your hideout, gallery comment notifications, pass-ending and new-effect notifications, gift notifications, and showing which devices get notifications so you can disconnect them</td><td>Consent of the data subject (Act art. 15(1)(i))</td><td>Your browser asks when you turn notifications on, and the data is deleted when you turn them off</td></tr>
+          <tr><td>New message notifications in the web chat and phone app (including 1:1 chats), friend request and acceptance notifications, new guestbook note, reply and like notifications for your hideout, gallery comment notifications, pass-ending and new-effect notifications, gift notifications, and showing which devices get notifications so you can disconnect them</td><td>Consent of the data subject (Act art. 15(1)(i))</td><td>Your browser or phone asks when you turn notifications on, and the data is deleted when you turn them off</td></tr>
         </tbody>
       </table>
       <p>No automated decisions (decisions that affect your rights or duties without a person involved) are made.</p>
@@ -84,8 +84,10 @@
           <tr><td>Free draws</td><td>Time of the draw, the tier rolled, the furniture received and its tier</td></tr>
           <tr><td>Generated automatically</td><td>Action counts (by date), dates you turned on effects, dates you placed furniture in your hideout, time the app was running, session records (IP address and device info), sign-in, sign-up and invite code attempt counts and public hideout view counts (by IP and email), for people who open a public hideout without signing in, a value made by mixing their IP address with that day's date (it cannot be turned back into the IP address, and the same IP address gives a different value on a different day; used only to count visits once per day), feature use counts (GIF search, link cards, photo uploads), the time email was sent and the ID of the sent email (used only to check whether it bounced), app version, the last time the app was running (overwritten about every 30 minutes) and whether you chose to show when you're online, the notification list (who receives it, who caused it, which kind it is among new guestbook notes, replies, likes, gallery comments, takes, friend requests and acceptances, which hideout, note or content it is about, the take count, when it was created and when it was read; the text of notes is not included), inquiry reply rating attempt counts (IP)</td></tr>
           <tr><td>Web notifications (optional)</td><td>Your browser push endpoint, the device type and browser type that turned notifications on (e.g. iPhone, Safari), when they were turned on and last used, and the notification types turned off on each device (including the PC app)</td></tr>
+          <tr><td>Phone app notifications (optional)</td><td>Phone app notification token (the notification number Firebase gives each app install), the kind of device that turned notifications on (e.g. iPhone, Android), when notifications were turned on and last used, and the notification kinds turned off on each device</td></tr>
           <tr><td>Operator actions</td><td>Type and time of operator actions, target account, reason, suspension time</td></tr>
           <tr><td>Payment</td><td>Account ID, order number, payment method type, product, amount, ordered product lines (effect ID, furniture ID, number of decor slots, floor tiles and furniture-you-made slots, FX Flex period), payment and refund times, refund amount per line, time of the first addition after payment and that item's ID, ID and time of the first effect turned on after payment, when bought furniture was first placed and saved, when floor beyond bought floor tiles was laid and saved, and for group member spot orders the target group ID and, to decide refunds, the account ID of the first person who joined that group after payment (kept with the order for 5 years). The payer's name, mobile number and email go to the payment provider through the payment window; name and mobile number are not stored on our servers. When you top up, receive (including as a gift) or spend pinecones, we store records of top-ups, spending, returns, refunds, grants, gifts, expiry and take-backs (amounts of bought and received pinecones, time, linked order, and the payer for gifts), for each top-up or grant the amount received, amount left, amount paid and expiry date, how much was spent from which top-up or grant, the product lines of orders paid with pinecones, and a purchase request number that keeps the same purchase from being processed twice.</td></tr>
+          <tr><td>App store payments</td><td>If you pay in the phone app through the Apple App Store or Google Play, then along with the payment items above: which store, the store transaction number (Apple transaction ID, Google purchase token), whether it is a test payment, and the payment and refund amounts and times the store reports. Card numbers and other payment details are handled by Apple and Google, and the operator does not receive them. Instead of your account ID, the store gets a number made for each order.</td></tr>
           <tr><td>Gifts</td><td>The recipient's account ID for gift orders (kept with the order for 5 years), sender and recipient, their group nicknames at the time and the group, the message, and when the recipient saw it. Pinecone top-up gifts work the same way, and the recipient's received-pinecone records are kept for 5 years like other pinecone records</td></tr>
           <tr><td>Reports</td><td>Who reported and who was reported, the reason chosen and any note, the reported message and up to 10 messages before it (unlocked by the server with the group key), the name and file location of a reported character, item or emote, the content of a reported hideout, guestbook note, guestbook reply, shout-out or gallery comment, whether the reporter had recently been in the hideout they reported, the name of reported furniture someone made and a copy of its image taken at the time of the report, and a reported gift message</td></tr>
           <tr><td>In-app inquiries</td><td>Account ID, the category chosen, the message written, attached photos (up to 3), app version, operating system (Mac, Windows or Linux), display language, and the operator's reply and when it was sent. Replies are emailed to the address on the account at the time of replying. Photos are re-saved in the app before sending, which removes extra information such as where the photo was taken. If you send a rating through the link in a reply email: the stars given to that reply (1 to 5), whether the problem was solved, the comment written, and when it was sent.</td></tr>
@@ -117,12 +119,13 @@
           <tr><td>Accounts that never finished email verification</td><td>30 days after sign-up (then deleted)</td></tr>
           <tr><td>Session records</td><td>Until you sign out or they expire (at most 1 year)</td></tr>
           <tr><td>Web notification push endpoint and that device's type and turned-off notification types</td><td>Until you turn notifications off, disconnect the device, log out or delete your account, or your browser drops the endpoint</td></tr>
+          <tr><td>Phone app notification token, and that device's kind and turned-off notification kinds</td><td>Until you turn notifications off, disconnect, log out or delete your account, or the token stops working because the app was removed</td></tr>
           <tr><td>Report records</td><td>1 year after the report (kept even if either person deletes their account; includes copies of images of furniture-you-made taken at the time of the report)</td></tr>
           <tr><td>In-app inquiries</td><td>1 year after sending (kept after account deletion)</td></tr>
           <tr><td>Operator action records</td><td>1 year after the action</td></tr>
           <tr><td>Payment records</td><td>5 years after payment (kept after account deletion)</td></tr>
           <tr><td>Pinecone top-up, spending and grant records</td><td>5 years after recording (kept after account deletion)</td></tr>
-          <tr><td>Pinecone balance</td><td>Until they expire (5 years after top-up for bought pinecones, 90 days after receipt for those from the operator or events, 5 years after receipt for gifted ones). If you delete your account, remaining pinecones disappear and the records stay for the period above</td></tr>
+          <tr><td>Pinecone balance</td><td>Until they expire (5 years after top-up for bought pinecones, never for pinecones topped up through an app store in the phone app, 90 days after receipt for those from the operator or events, 5 years after receipt for gifted ones). If you delete your account, remaining pinecones disappear and the records stay for the period above</td></tr>
           <tr><td>Unpaid orders</td><td>30 days</td></tr>
           <tr><td>One-time code for opening the payment page</td><td>Up to 30 minutes</td></tr>
           <tr><td>Keyword alert words</td><td>Until you remove them or delete your account</td></tr>
@@ -165,6 +168,8 @@
           <tr><td>KG Inicis Co., Ltd.</td><td>Credit card payment processing</td></tr>
           <tr><td>Google LLC(Gmail)</td><td>Operator's mailbox (receiving support emails)</td></tr>
           <tr><td>GIPHY, Inc.</td><td>GIF search and serving the images</td></tr>
+          <tr><td>Google LLC (Firebase Cloud Messaging), Apple Inc. (Apple Push Notification service)</td><td>Delivering phone app notifications (iPhone notifications are passed from Firebase to Apple for delivery)</td></tr>
+          <tr><td>Apple Inc.(App Store), Google LLC(Google Play)</td><td>Processing payments made in the phone app, and refunds</td></tr>
           <tr><td>GitHub, Inc.</td><td>Hosting this website, serving the installers and updates</td></tr>
           <tr><td>Apple Inc., Google LLC, Mozilla Corporation</td><td>Delivering web notifications (whichever one matches your browser)</td></tr>
         </tbody>
@@ -181,11 +186,13 @@
           <tr><td>GIPHY, Inc.(giphy.com/privacy)</td><td>United States</td><td>GIF search terms, the IP address used to load an image</td><td>GIF search and display</td><td>Per that company's own policy</td></tr>
           <tr><td>GitHub, Inc.(privacy@github.com)</td><td>United States</td><td>IP address</td><td>Serving the website and installers</td><td>Per that company's own policy</td></tr>
           <tr><td>Apple, Google, Mozilla (see each company's privacy policy)</td><td>United States</td><td>Push endpoint, encrypted notification</td><td>Delivering web notifications</td><td>Until the notification is delivered</td></tr>
+          <tr><td>Google LLC(Firebase, firebase.google.com/support/privacy), Apple Inc.(apple.com/legal/privacy)</td><td>United States</td><td>Phone app notification token, the fact that a notification arrived and the chat room number, locked notification content (sender name and message text, which Google and Apple cannot read)</td><td>Delivering phone app notifications</td><td>Until the notification is delivered (the token follows that company's policy)</td></tr>
+          <tr><td>Apple Inc., Google LLC (see each company's privacy policy)</td><td>United States</td><td>Item bought, amount paid, the number made for each order, store transaction number</td><td>App store payments and refunds</td><td>Per that company's own policy</td></tr>
         </tbody>
       </table>
       <ul>
         <li>When and how: sent over an encrypted connection each time you use the service.</li>
-        <li>How to refuse and what happens: if you do not sign up, or you delete your account, nothing is transferred. The service cannot be provided without these transfers. Turning web notifications off stops that transfer.</li>
+        <li>How to refuse and what happens: if you do not sign up, or you delete your account, nothing is transferred. The service cannot be provided without these transfers. Turning web or phone app notifications off stops that transfer. For phone app message notifications, the sender name and content travel locked with the chat room key and are unlocked only on your device. If you do not pay in the phone app, no payment data goes to the app stores.</li>
       </ul>
 
       <h2 id="s7">Article 8 (Your rights, duties and how to use them)</h2>
@@ -225,6 +232,8 @@
 
       <h2 id="s10">Article 11 (Automatic collection)</h2>
       <p>No cookies are used. The web chat and the hideout viewing page keep your session and display settings in browser storage (localStorage), which goes away when you sign out or clear site data in your browser. No advertising or behavioral analytics tools are used.</p>
+      <p>The phone app keeps your login in app storage and in the device's secure storage (the iPhone Keychain, or storage encrypted with the Android Keystore), and deletes it when you log out. So notifications can be unlocked on the device, the locking keys of the chat rooms you are in are also kept in the device's secure storage; leaving a chat room deletes its key, and logging out deletes them all. On iPhone the Keychain value can remain even after the app is removed, so reinstalling opens the app already logged in; logging out deletes it. Advertising identifiers (IDFA, advertising ID) are not used.</p>
+      <p>The phone app asks for device permissions only when you use the feature: notifications (phone app notifications), camera (taking a photo to post in a chat), and adding to the photo library (saving chat photos). It does not read your whole photo library and only uploads photos you pick. You can still use other features if you decline.</p>
 
       <h2 id="s11">Article 12 (Data protection officer)</h2>
       <ul>
@@ -248,7 +257,7 @@
 
       <h2 id="s13">Article 14 (Effective date and changes)</h2>
       <p>If this policy changes, we announce it on the website and in the app's What's New. Changes unfavorable to you are announced before they take effect.</p>
-      <p>Effective: 10 December 2026</p>
+      <p>Effective: not yet set</p>
       <p>Revision history</p>
       <ul>
         <li>1 November 2026: first in effect</li>
@@ -270,6 +279,7 @@
         <li>7 December 2026: added ratings of inquiry replies (stars, whether solved, comment)</li>
         <li>8 December 2026: added the retention period of doodle notes in 1:1 chats</li>
         <li>10 December 2026: Email sign-up verification and password reset now use an email code, and accounts that do not finish verification are deleted 30 days after sign-up; added the sent email ID, creator follows (rankings and notifications), and how to delete your account</li>
+        <li>Date not yet set: added phone app notification tokens and notification delivery entrusted to Google (Firebase) and Apple, login values and chat room keys in device secure storage, camera and photo-saving permissions, and app store payments and pinecones topped up through an app store</li>
       </ul>
       </main>
     </div>

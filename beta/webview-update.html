@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Huggybugi</title>
+  <!-- 폰 앱 안드로이드 WebView 94 미만일 때 site/beta-boot.ts 가 보낸다. 옛 WebView 라 ES5 만 쓴다. -->
+  <style>
+    html, body { margin: 0; height: 100%; background: #141a3a; color: #fff; font-family: system-ui, sans-serif; }
+    main { display: flex; flex-direction: column; justify-content: center; gap: 16px; height: 100%; padding: 32px; box-sizing: border-box; text-align: center; }
+    h1 { margin: 0; font-size: 22px; }
+    p { margin: 0; font-size: 15px; opacity: 0.8; line-height: 1.5; }
+    a { align-self: center; padding: 12px 24px; border-radius: 999px; background: #fff; color: #141a3a; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 id="t">Android System WebView 를 업데이트해 주세요</h1>
+    <p id="b">허기부기는 휴대폰의 Android System WebView 로 화면을 그려요. Play 스토어에서 업데이트한 뒤 다시 열어 주세요.</p>
+    <a id="a" href="https://play.google.com/store/apps/details?id=com.google.android.webview">Play 스토어 열기</a>
+  </main>
+  <script>
+    var T = {
+      en: ['Please update Android System WebView', 'Huggybugi draws its screens with Android System WebView. Update it in the Play Store, then open the app again.', 'Open Play Store'],
+      ja: ['Android System WebView を更新してください', 'ハギブギは端末の Android System WebView で画面を表示します。Play ストアで更新してから、もう一度開いてください。', 'Play ストアを開く'],
+      'zh-Hans': ['请更新 Android System WebView', 'Huggybugi 使用手机上的 Android System WebView 显示画面。请在 Play 商店更新后重新打开。', '打开 Play 商店'],
+      'zh-Hant': ['請更新 Android System WebView', 'Huggybugi 使用手機上的 Android System WebView 顯示畫面。請在 Play 商店更新後重新開啟。', '打開 Play 商店'],
+      es: ['Actualiza Android System WebView', 'Huggybugi usa Android System WebView para mostrar sus pantallas. Actualízalo en Play Store y vuelve a abrir la app.', 'Abrir Play Store'],
+      pt: ['Atualize o Android System WebView', 'O Huggybugi usa o Android System WebView para mostrar as telas. Atualize na Play Store e abra o app de novo.', 'Abrir Play Store']
+    };
+    var l = (navigator.language || 'ko').toLowerCase();
+    var k = l.indexOf('zh') === 0 ? (/tw|hk|mo|hant/.test(l) ? 'zh-Hant' : 'zh-Hans') : l.slice(0, 2);
+    var s = T[k];
+    if (s) {
+      document.documentElement.lang = k;
+      document.getElementById('t').textContent = s[0];
+      document.getElementById('b').textContent = s[1];
+      document.getElementById('a').textContent = s[2];
+    }
+  </script>
+</body>
+</html>

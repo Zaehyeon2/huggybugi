@@ -64,7 +64,7 @@
           <tr><td>Contar a origem do cadastro (onde a pessoa se cadastrou e, se foi enquanto via um esconderijo, qual)</td><td>Interesse legítimo (art. 15(1)(vi) da Lei)</td><td>Não é exigido</td></tr>
           <tr><td>Receber contatos feitos pelo app e enviar respostas, receber avaliações das respostas</td><td>Execução do contrato (art. 15(1)(iv) da Lei)</td><td>Não é exigido</td></tr>
           <tr><td>Pagamentos e reembolsos de produtos pagos e pinhas, gestão do saldo de pinhas, e-mails de aviso de compra, de vagas e de recargas, e guarda de registros de pagamento</td><td>Execução do contrato (art. 15.1.4 da lei), obrigação legal (art. 15.1.2 da lei)</td><td>Não é exigido</td></tr>
-          <tr><td>Avisos de mensagens novas no chat web (incluindo conversas 1:1); avisos de pedidos de amizade e de pedidos aceitos; avisos de mensagens, respostas e curtidas novas no livro de visitas do seu esconderijo; avisos de comentários da galeria; avisos de fim de passe e de efeitos novos; avisos de presentes; mostrar quais aparelhos recebem avisos para poder desconectá-los</td><td>Consentimento do titular (art. 15(1)(i) da Lei)</td><td>O navegador pergunta ao ligar os avisos, e ao desligar apagamos</td></tr>
+          <tr><td>Avisos de mensagens novas no chat web e no app do celular (incluindo conversas 1:1); avisos de pedidos de amizade e de pedidos aceitos; avisos de mensagens, respostas e curtidas novas no livro de visitas do seu esconderijo; avisos de comentários da galeria; avisos de fim de passe e de efeitos novos; avisos de presentes; mostrar quais aparelhos recebem avisos para poder desconectá-los</td><td>Consentimento do titular (art. 15(1)(i) da Lei)</td><td>O navegador ou o celular pergunta ao ligar os avisos, e ao desligar apagamos</td></tr>
         </tbody>
       </table>
       <p>Não são tomadas decisões automatizadas (decisões que afetam direitos ou deveres sem a participação de uma pessoa).</p>
@@ -84,8 +84,10 @@
           <tr><td>Sorteios grátis</td><td>Hora do sorteio, a raridade sorteada, o móvel recebido e sua raridade</td></tr>
           <tr><td>Gerados automaticamente</td><td>Número de ações (por data), datas em que você ativou efeitos, datas em que você colocou móveis no esconderijo, tempo com o app ligado, registros de login (IP de conexão e informações do aparelho), número de tentativas de login, de cadastro e de código de convite e número de acessos a esconderijos públicos (por IP e e-mail), para quem abre um esconderijo público sem login, um valor obtido misturando o IP com a data do dia (não pode ser convertido de volta no IP, e o mesmo IP gera outro valor em outro dia; usado só para contar as visitas uma vez por dia), número de usos de recursos (busca de GIF, cartões de link, envio de fotos), hora de envio dos e-mails e o número do e-mail enviado (usado só para ver se voltou), versão do app, a última vez que o app ficou ligado (sobrescrita mais ou menos a cada 30 minutos) e se você escolheu mostrar quando está online, a lista de avisos (quem recebe, quem gerou, de que tipo é entre mensagens novas do livro de visitas, respostas, curtidas, comentários da galeria, vezes que algo foi pego, pedidos de amizade e pedidos aceitos, a qual esconderijo, mensagem ou conteúdo se refere, o número de vezes que foi pego, quando foi criado e quando foi lido; o texto das mensagens não é incluído), número de tentativas de avaliar respostas a mensagens (IP)</td></tr>
           <tr><td>Avisos web (opcional)</td><td>O endereço push do seu navegador, o tipo de aparelho e de navegador com avisos ligados (ex.: iPhone, Safari), quando foram ligados e usados pela última vez, e os tipos de aviso desligados em cada aparelho (incluindo o app de PC)</td></tr>
+          <tr><td>Avisos do app do celular (opcional)</td><td>Token de avisos do app do celular (o número de avisos que o Firebase dá a cada instalação), o tipo de aparelho que ligou os avisos (ex.: iPhone, Android), quando os avisos foram ligados e usados pela última vez, e os tipos de aviso desligados em cada aparelho</td></tr>
           <tr><td>Ações do operador</td><td>Tipo e horário das ações do operador, conta afetada, motivo, horário da suspensão</td></tr>
           <tr><td>Pagamento</td><td>ID da conta, número do pedido, tipo de meio de pagamento, produto, valor, linhas de produto do pedido (ID do efeito, ID do móvel, número de espaços de enfeite, pisos e espaços de móveis feitos por você, duração do Efeitaço), horários de pagamento e reembolso, valor reembolsado por linha, horário da primeira adição após o pagamento e ID desse item, ID e horário do primeiro efeito ativado após o pagamento, quando um móvel comprado foi colocado e salvo pela primeira vez, quando foi colocado e salvo chão além dos pisos comprados, e nos pedidos de vagas de grupo o ID do grupo e, para decidir reembolsos, o ID da conta da primeira pessoa que entrou nesse grupo após o pagamento (guardado com o pedido por 5 anos). Nome, celular e e-mail de quem paga vão para o provedor de pagamento pela janela de pagamento; nome e celular não ficam em nossos servidores. Se você recarregar, receber (inclusive de presente) ou gastar pinhas, guardamos os registros de recargas, gastos, devoluções, reembolsos, concessões, presentes, vencimentos e recolhimentos (quantidade de pinhas compradas e recebidas, horário, pedido relacionado e, se for presente, quem pagou), para cada recarga ou concessão a quantidade recebida, a que sobrou, o valor pago e a data de vencimento, quanto foi gasto de cada recarga ou concessão, as linhas de produto dos pedidos pagos com pinhas e um número de pedido de compra que impede que a mesma compra seja processada duas vezes.</td></tr>
+          <tr><td>Pagamentos em lojas de apps</td><td>Se você pagar no app do celular pela App Store da Apple ou pelo Google Play, além dos itens de pagamento acima: qual loja, o número da transação na loja (ID de transação da Apple, token de compra do Google), se é um pagamento de teste, e os valores e horários de pagamento e reembolso informados pela loja. A Apple e o Google cuidam do número do cartão e de outros dados de pagamento; o operador não os recebe. No lugar do ID da sua conta, a loja recebe um número criado para cada pedido.</td></tr>
           <tr><td>Presentes</td><td>O ID da conta de quem recebe nos pedidos de presente (guardado com o pedido por 5 anos), quem enviou e quem recebeu, os apelidos no grupo na época e o grupo, a mensagem, e quando quem recebeu a viu. Os presentes de recarga de pinhas funcionam igual, e os registros de pinhas recebidas de quem recebe ficam guardados por 5 anos como os demais registros de pinhas</td></tr>
           <tr><td>Denúncias</td><td>Quem denunciou e quem foi denunciado, o motivo escolhido e a observação, a mensagem denunciada e até 10 anteriores (o servidor as decifra com a chave do grupo e guarda assim), o nome e o local do arquivo do personagem, item ou emote denunciado, o conteúdo do esconderijo, mensagem ou resposta do livro de visitas, recadinho ou comentário da galeria denunciado, se quem denunciou um esconderijo tinha entrado nele recentemente, o nome do móvel feito por usuário que foi denunciado e uma cópia da imagem tirada na denúncia, e a mensagem de presente denunciada</td></tr>
           <tr><td>Contatos pelo app</td><td>ID da conta, o tipo escolhido, o texto escrito, as fotos anexadas (até 3), a versão do app, o sistema operacional (Mac, Windows ou Linux), o idioma da interface, e a resposta enviada pelo operador com data e hora. A resposta é enviada ao e-mail da conta naquele momento. Antes do envio, o app salva as fotos de novo e remove informações extras, como o local onde foram tiradas. Se você enviar uma avaliação pelo link do e-mail de resposta: as estrelas dadas a essa resposta (de 1 a 5), se o problema foi resolvido, o comentário escrito e quando foi enviada.</td></tr>
@@ -117,12 +119,13 @@
           <tr><td>Contas que não concluíram a verificação do e-mail</td><td>30 dias após o cadastro (depois são apagadas)</td></tr>
           <tr><td>Registros de login</td><td>Até você sair da conta ou até vencer (1 ano no máximo)</td></tr>
           <tr><td>Endereço push dos avisos web e o tipo e os avisos desligados desse aparelho</td><td>Até você desligar os avisos, desconectar o aparelho, sair ou excluir a conta, ou o navegador apagar o endereço</td></tr>
+          <tr><td>Token de avisos do app do celular, e o tipo desse aparelho e os tipos de aviso desligados</td><td>Até você desligar ou desconectar os avisos, sair ou excluir a conta, ou até o token deixar de funcionar porque o app foi apagado</td></tr>
           <tr><td>Registros de denúncias</td><td>1 ano após a denúncia (fica mesmo se uma das pessoas excluir a conta; inclui as cópias de imagens de móveis feitos por usuários tiradas na denúncia)</td></tr>
           <tr><td>Contatos pelo app</td><td>1 ano após o envio (permanece mesmo após excluir a conta)</td></tr>
           <tr><td>Registros de ações do operador</td><td>1 ano após a ação</td></tr>
           <tr><td>Registros de pagamento</td><td>5 anos após o pagamento (permanecem após excluir a conta)</td></tr>
           <tr><td>Registros de recargas, gastos e concessões de pinhas</td><td>5 anos após o registro (permanecem após excluir a conta)</td></tr>
-          <tr><td>Saldo de pinhas</td><td>Até o vencimento (5 anos após a recarga para as compradas, 90 dias após o recebimento para as do operador ou de eventos, 5 anos após o recebimento para as de presente). Ao excluir a conta, as pinhas que sobraram desaparecem e os registros ficam pelo prazo acima</td></tr>
+          <tr><td>Saldo de pinhas</td><td>Até o vencimento (5 anos após a recarga para as compradas, nunca para as recarregadas pela loja de apps no app do celular, 90 dias após o recebimento para as do operador ou de eventos, 5 anos após o recebimento para as de presente). Ao excluir a conta, as pinhas que sobraram desaparecem e os registros ficam pelo prazo acima</td></tr>
           <tr><td>Pedidos não pagos</td><td>30 dias</td></tr>
           <tr><td>Código de uso único para abrir a página de pagamento</td><td>Até 30 minutos</td></tr>
           <tr><td>Palavras dos alertas por palavra-chave</td><td>Até você remover as palavras ou excluir a conta</td></tr>
@@ -165,6 +168,8 @@
           <tr><td>KG Inicis Co., Ltd.</td><td>Processamento de pagamentos com cartão</td></tr>
           <tr><td>Google LLC(Gmail)</td><td>Caixa de e-mail do operador (receber contatos)</td></tr>
           <tr><td>GIPHY, Inc.</td><td>Busca de GIFs e entrega das imagens</td></tr>
+          <tr><td>Google LLC (Firebase Cloud Messaging), Apple Inc. (serviço de notificações push da Apple)</td><td>Entrega dos avisos do app do celular (os avisos do iPhone passam do Firebase para a Apple para serem entregues)</td></tr>
+          <tr><td>Apple Inc.(App Store), Google LLC(Google Play)</td><td>Processar os pagamentos feitos no app do celular e os reembolsos</td></tr>
           <tr><td>GitHub, Inc.</td><td>Hospedagem da página de apresentação e entrega dos instaladores e das atualizações</td></tr>
           <tr><td>Apple Inc., Google LLC, Mozilla Corporation</td><td>Entrega dos avisos web (o que corresponder ao navegador do usuário)</td></tr>
         </tbody>
@@ -181,11 +186,13 @@
           <tr><td>GIPHY, Inc.(giphy.com/privacy)</td><td>Estados Unidos</td><td>Termos de busca de GIFs e IP de conexão ao carregar a imagem</td><td>Busca e exibição de GIFs</td><td>Conforme a política da empresa</td></tr>
           <tr><td>GitHub, Inc.(privacy@github.com)</td><td>Estados Unidos</td><td>IP de conexão</td><td>Entrega da página e dos instaladores</td><td>Conforme a política da empresa</td></tr>
           <tr><td>Apple, Google, Mozilla (política de privacidade de cada empresa)</td><td>Estados Unidos</td><td>Endereço push e aviso cifrado</td><td>Entrega dos avisos web</td><td>Até o aviso ser entregue</td></tr>
+          <tr><td>Google LLC(Firebase, firebase.google.com/support/privacy), Apple Inc.(apple.com/legal/privacy)</td><td>Estados Unidos</td><td>Token de avisos do app do celular, o fato de que chegou um aviso e o número da sala, conteúdo do aviso trancado (nome de quem enviou e texto da mensagem, que o Google e a Apple não conseguem ler)</td><td>Entrega dos avisos do app do celular</td><td>Até o aviso ser entregue (o token segue a política da empresa)</td></tr>
+          <tr><td>Apple Inc., Google LLC (política de privacidade de cada empresa)</td><td>Estados Unidos</td><td>Produto comprado, valor pago, número criado para cada pedido, número da transação na loja</td><td>Pagamentos e reembolsos nas lojas de apps</td><td>Conforme a política da empresa</td></tr>
         </tbody>
       </table>
       <ul>
         <li>Quando e como: são enviados por uma rede cifrada cada vez que você usa o serviço.</li>
-        <li>Como recusar e o que acontece: se você não se cadastrar ou excluir a conta, não há transferência. Sem essas transferências não dá para prestar o serviço. Se você desligar os avisos web, esses dados não são transferidos.</li>
+        <li>Como recusar e o que acontece: se você não se cadastrar ou excluir a conta, não há transferência. Sem essas transferências não dá para prestar o serviço. Se você desligar os avisos web ou os do app do celular, esses dados não são transferidos. Nos avisos de mensagens do app do celular, o nome de quem enviou e o conteúdo vão trancados com a chave da sala e só são destrancados no seu aparelho. Se você não pagar no app do celular, os dados de pagamento não vão para as lojas de apps.</li>
       </ul>
 
       <h2 id="s7">Artigo 8 (Direitos e deveres do titular e como exercê-los)</h2>
@@ -225,6 +232,8 @@
 
       <h2 id="s10">Artigo 11 (Dispositivos de coleta automática)</h2>
       <p>Não usamos cookies. O chat web e a página de ver esconderijos guardam o login e os ajustes de tela no armazenamento do navegador (localStorage), que desaparece quando você sai da conta ou apaga os dados do site nas configurações do navegador. Não usamos ferramentas de publicidade nem de análise de comportamento.</p>
+      <p>O app do celular guarda o seu login no armazenamento do app e no armazenamento seguro do aparelho (as Chaves do iPhone ou um armazenamento criptografado com o Android Keystore), e apaga ao sair da conta. Para destrancar os avisos no aparelho, também guarda no armazenamento seguro as chaves das salas em que você está; ao sair de uma sala a chave dela é apagada, e ao sair da conta todas são apagadas. No iPhone, o valor das Chaves pode ficar mesmo depois de apagar o app, então ao reinstalar ele abre já com o login feito; ao sair da conta, é apagado. Identificadores de publicidade (IDFA, ID de publicidade) não são usados.</p>
+      <p>O app do celular só pede permissões do aparelho quando você usa o recurso: avisos (avisos do app do celular), câmera (tirar uma foto para postar na conversa) e adicionar à galeria (salvar fotos da conversa). Ele não lê a galeria inteira e só envia as fotos que você escolhe. Se recusar uma permissão, você ainda pode usar os outros recursos.</p>
 
       <h2 id="s11">Artigo 12 (Encarregado de proteção de dados)</h2>
       <ul>
@@ -248,7 +257,7 @@
 
       <h2 id="s13">Artigo 14 (Entrada em vigor e mudanças)</h2>
       <p>Se mudarmos esta política, avisaremos no site e em «Novidades» do app. Mudanças desfavoráveis serão avisadas antes de entrar em vigor.</p>
-      <p>Data de entrada em vigor: 10 de dezembro de 2026</p>
+      <p>Data de entrada em vigor: a definir</p>
       <p>Histórico de alterações</p>
       <ul>
         <li>1 de novembro de 2026: primeira versão em vigor</li>
@@ -270,6 +279,7 @@
         <li>7 de dezembro de 2026: adicionadas as avaliações das respostas a mensagens (estrelas, se foi resolvido, comentário)</li>
         <li>8 de dezembro de 2026: adicionado o prazo de guarda dos bilhetes de rabisco das conversas 1:1</li>
         <li>10 de dezembro de 2026: a confirmação do cadastro e a redefinição de senha passam a usar um código por e-mail, e contas que não concluem a confirmação são excluídas 30 dias após o cadastro; adicionados o número do e-mail enviado, seguir criadores (ranking e avisos) e como excluir a conta</li>
+        <li>Data a definir: inclusão dos tokens de avisos do app do celular e da entrega de avisos confiada ao Google (Firebase) e à Apple, dos dados de login e das chaves das salas no armazenamento seguro do aparelho, das permissões de câmera e de salvar fotos, e dos pagamentos em lojas de apps e das pinhas recarregadas por elas</li>
       </ul>
       </main>
     </div>

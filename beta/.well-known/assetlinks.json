@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.huggybugi.app",
+      "sha256_cert_fingerprints": [
+        "6F:5C:CA:18:81:7A:CC:E1:8C:D1:5E:AE:FF:03:E3:A0:74:19:22:81:82:2E:31:5A:CA:1D:41:5C:35:2F:83:54",
+        "PLAY_APP_SIGNING_SHA256_FROM_PLAY_CONSOLE"
+      ]
+    }
+  }
+]
