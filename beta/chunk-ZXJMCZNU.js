@@ -1,1 +1,0 @@
-import{d as n}from"./chunk-6G6IRZNB.js";import{Fb as o,cc as r}from"./chunk-YZE4LSAX.js";import{e as t}from"./chunk-U37H3HIF.js";var p=t(o(),1),i=()=>!n&&r()==="ko";function m(e){return(0,p.jsx)("button",{type:"button","data-pay":!0,...e})}export{i as a,m as b};
