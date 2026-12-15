@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>답 평가 - 허기부기</title>
+    <meta name="theme-color" content="#dff1ff" />
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+    <link rel="stylesheet" href="./site.css" />
+  <link rel="alternate" hreflang="ko" href="https://huggybugi.hammerturtle.xyz/rate.html" />
+    <link rel="alternate" hreflang="en" href="https://huggybugi.hammerturtle.xyz/en/rate.html" />
+    <link rel="alternate" hreflang="ja" href="https://huggybugi.hammerturtle.xyz/ja/rate.html" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://huggybugi.hammerturtle.xyz/zh-hans/rate.html" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://huggybugi.hammerturtle.xyz/zh-hant/rate.html" />
+    <link rel="alternate" hreflang="es" href="https://huggybugi.hammerturtle.xyz/es/rate.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://huggybugi.hammerturtle.xyz/pt/rate.html" />
+    <link rel="alternate" hreflang="x-default" href="https://huggybugi.hammerturtle.xyz/rate.html" />
+  </head>
+  <body class="bg-sky font-sans text-ink">
+    <div class="pg-scene">
+      <div class="pg-card" data-state="load">
+        <div class="grid h-40 place-items-center text-dim">
+          <svg class="size-8 motion-safe:animate-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56" /></svg>
+        </div>
+        <p class="pg-card-note">확인하는 중…</p>
+      </div>
+      <form class="pg-card" data-state="open" hidden>
+        <img class="pg-card-sprite" src="./assets/guide/ddeoggi-idle-strip.png" alt="" />
+        <h1>답이 도움이 됐나요?</h1>
+        <p class="pg-card-dim" id="ctx" data-tpl="{day}에 보낸 '{kind}' 문의의 답이에요"></p>
+        <div id="stars" class="mt-4 flex justify-center gap-0.5">
+          <button type="button" data-n="1" aria-pressed="false" aria-label="1점" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+          <button type="button" data-n="2" aria-pressed="false" aria-label="2점" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+          <button type="button" data-n="3" aria-pressed="false" aria-label="3점" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+          <button type="button" data-n="4" aria-pressed="false" aria-label="4점" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+          <button type="button" data-n="5" aria-pressed="false" aria-label="5점" class="rate-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+        </div>
+        <p id="score" class="mt-1 h-5 text-sm text-dim" data-pick="별을 눌러 골라 주세요" data-tpl="{n}점 · {label}" data-labels="별로예요|아쉬워요|보통이에요|좋아요|아주 좋아요">별을 눌러 골라 주세요</p>
+        <p class="mt-4 text-left text-sm font-bold">문제가 해결됐나요? <span class="font-normal text-dim">(선택)</span></p>
+        <div id="solved" class="mt-2 flex gap-2">
+          <button type="button" data-v="1" aria-pressed="false" class="rate-yn">예</button>
+          <button type="button" data-v="0" aria-pressed="false" class="rate-yn">아니요</button>
+        </div>
+        <label class="mt-4 block text-left text-sm font-bold"
+          >더 하고 싶은 말 <span class="font-normal text-dim">(선택)</span>
+          <textarea id="note" rows="3" maxlength="300" class="mt-2 block w-full resize-none rounded-xl border-2 border-ink/30 bg-white p-2.5 text-sm font-normal" placeholder="좋았던 점이나 아쉬운 점을 적어 주세요"></textarea>
+        </label>
+        <p id="count" class="mt-1 text-right text-xs text-dim">0/300</p>
+        <p id="err" role="alert" hidden class="mt-2 rounded-xl bg-red-50 p-2 text-sm text-red-700" data-net="보내지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요." data-many="요청이 너무 많아요. 잠시 뒤 다시 눌러 주세요." data-input="보낸 값이 맞지 않아요. 페이지를 새로 고친 뒤 다시 보내 주세요."></p>
+        <button id="send" type="submit" disabled class="pg-card-btn w-full disabled:opacity-40">
+          <span id="send-idle">보내기</span>
+          <span id="send-busy" hidden class="inline-flex items-center gap-2 align-middle"><svg class="size-5 motion-safe:animate-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56" /></svg>보내는 중…</span>
+        </button>
+        <p class="pg-card-note">한 번 보내면 고칠 수 없어요</p>
+      </form>
+      <div class="pg-card" data-state="sent" hidden>
+        <img class="pg-card-sprite" src="./assets/guide/ddeoggi-happy-strip.png" alt="" />
+        <h1>고마워요</h1>
+        <p>보내 주신 평가는 답을 더 낫게 하는 데 써요.</p>
+        <p class="pg-card-dim">더 궁금한 게 있으면 앱의 '문의'로 보내 주세요.</p>
+        <p class="pg-card-note">이 창은 닫아도 돼요.</p>
+      </div>
+      <div class="pg-card" data-state="used" hidden>
+        <img class="pg-card-sprite" src="./assets/guide/ddeoggi-idle-strip.png" alt="" />
+        <h1>이미 평가를 보냈어요</h1>
+        <p>이 답의 평가는 한 번만 보낼 수 있어요.</p>
+        <p class="pg-card-dim">더 궁금한 게 있으면 앱의 '문의'로 보내 주세요.</p>
+        <p class="pg-card-note">이 창은 닫아도 돼요.</p>
+      </div>
+      <div class="pg-card" data-state="expired" hidden>
+        <img class="pg-card-sprite" src="./assets/guide/ddeoggi-sleep-strip.png" alt="" />
+        <h1>평가 기간이 지났어요</h1>
+        <p>답을 받은 지 30일이 지나 평가할 수 없어요.</p>
+        <p class="pg-card-dim">더 궁금한 게 있으면 앱의 '문의'로 보내 주세요.</p>
+        <p class="pg-card-note">이 창은 닫아도 돼요.</p>
+      </div>
+      <div class="pg-card" data-state="bad" hidden>
+        <img class="pg-card-sprite" src="./assets/guide/ddeoggi-hit-strip.png" alt="" />
+        <h1>주소가 맞지 않아요</h1>
+        <p>메일의 '평가하기' 단추를 다시 눌러 주세요.</p>
+        <p class="pg-card-dim">링크가 잘렸거나, 1년이 지나 문의가 지워졌을 수 있어요.</p>
+        <p class="pg-card-note">이 창은 닫아도 돼요.</p>
+      </div>
+      <div class="pg-card" data-state="down" hidden>
+        <img class="pg-card-sprite" src="./assets/guide/ddeoggi-hit-strip.png" alt="" />
+        <h1>지금은 열 수 없어요</h1>
+        <p>인터넷 연결을 확인하고 이 페이지를 다시 열어 주세요.</p>
+        <p class="pg-card-note">이 창은 닫아도 돼요.</p>
+      </div>
+      <div class="pg-card" data-state="many" hidden>
+        <img class="pg-card-sprite" src="./assets/guide/ddeoggi-sleep-strip.png" alt="" />
+        <h1>잠시 뒤 다시 열어 주세요</h1>
+        <p>요청이 너무 많아요. 몇 분 뒤 이 페이지를 다시 열어 주세요.</p>
+        <p class="pg-card-note">이 창은 닫아도 돼요.</p>
+      </div>
+      <div hidden id="kinds">
+        <span data-kind="feature">기능 요청</span>
+        <span data-kind="fx">효과 요청</span>
+        <span data-kind="bug">버그</span>
+        <span data-kind="payment">결제·환불</span>
+        <span data-kind="account">계정·로그인</span>
+        <span data-kind="other">기타</span>
+      </div>
+    </div>
+    <script type="module" src="./rate.js"></script>
+  </body>
+</html>
