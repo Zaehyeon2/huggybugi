@@ -4,20 +4,21 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>상품과 환불 안내 - 허기부기</title>
-    <meta name="theme-color" content="#dff1ff" />
+    <meta name="theme-color" content="#f5f3ee" />
     <link rel="icon" type="image/png" href="./assets/favicon.png" />
     <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+    <link rel="preload" href="./assets/fonts/Galmuri11-logo.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="./site.css" />
     <script>try{if(/[?&]app=1\b/.test(location.search))sessionStorage.hdApp=1;if(sessionStorage.hdApp)document.documentElement.classList.add("in-app")}catch{}</script>
   </head>
-  <body class="bg-sky font-sans text-ink">
+  <body class="pg">
     <header class="top">
       <a class="logo" href="./">허기부기</a>
       <a href="./guide.html">만드는 법</a>
       <a href="./cut.html">그림 한 장으로</a>
       <a class="dl" href="./#download">받기</a>
     </header>
-    <div class="pg-phero"><h1>상품과 환불 안내</h1><p>상품마다 받는 것과 환불 기준을 적었어요.</p></div>
+    <div class="pg-phero" data-who="monkey"><h1>상품과 환불 안내</h1><p>상품마다 받는 것과 환불 기준을 적었어요.</p></div>
     <div class="pg-doc">
       <details class="pg-toc"><summary>목차</summary><ol><li><a href="#p1">1. 모든 상품에 공통</a></li><li><a href="#p2">2. 상품별</a></li><li><a href="#p3">3. 효과마니 환불 계산</a></li><li><a href="#p3a">4. 솔방울</a></li><li><a href="#p4">5. 선물</a></li><li><a href="#p5">6. 무료 뽑기</a></li><li><a href="#p6">7. 바뀐 이력</a></li></ol></details>
       <main class="pg-body">
@@ -145,6 +146,6 @@
       <p class="biz">서울특별시 광진구 천호대로110길 115 · 070-5275-5737</p>
       <p class="biz">호스팅 GitHub, Inc. · 서버 Cloudflare, Inc.</p>
     </footer>
-    <script>if(innerWidth>900)document.querySelector('.pg-toc').open=true;</script>
+    <script>{const t=document.querySelector('.pg-toc'),m=matchMedia('(min-width: 901px)'),f=()=>{t.open=m.matches};f();m.addEventListener('change',f);t.addEventListener('toggle',()=>{if(m.matches&&!t.open)t.open=true})}</script>
   </body>
 </html>

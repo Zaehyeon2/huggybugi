@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>角色與道具製作方法 - Huggybugi</title>
     <meta name="description" content="在 Huggybugi 上傳自己的角色、道具、表情的方法與規格" />
-    <meta name="theme-color" content="#dff1ff" />
+    <meta name="theme-color" content="#f5f3ee" />
     <link rel="icon" type="image/png" href="../assets/favicon.png" />
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
     <meta property="og:type" content="website" />
@@ -17,6 +17,7 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:locale" content="zh_TW" />
     <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="../assets/fonts/Galmuri11-logo.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="../site.css" />
     <script>try{if(/[?&]app=1\b/.test(location.search))sessionStorage.hdApp=1;if(sessionStorage.hdApp)document.documentElement.classList.add("in-app")}catch{}</script>
     <script type="module" src="../guide.js"></script>
@@ -30,7 +31,7 @@
     <link rel="alternate" hreflang="x-default" href="https://huggybugi.hammerturtle.xyz/guide.html" />
     <style>:root{--body:"Gowun Dodum",Pretendard,"PingFang TC", "Microsoft JhengHei",sans-serif;--font-sans:Pretendard,"PingFang TC", "Microsoft JhengHei",system-ui,sans-serif}body{font-family:Pretendard,"PingFang TC", "Microsoft JhengHei",sans-serif;word-break:normal}</style>
     </head>
-  <body class="bg-sky font-sans text-ink">
+  <body class="pg">
     <header class="top">
       <a class="logo" href="./">Huggybugi</a>
       <a href="./guide.html">製作方法</a>
@@ -38,7 +39,7 @@
       <a class="dl" href="./#download">下載</a>
       <details class="langs"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>繁體中文</span></summary><nav class="langmenu"><a href="/guide.html">한국어</a><a href="/en/guide.html">English</a><a href="/ja/guide.html">日本語</a><a href="/zh-hans/guide.html">简体中文</a><a href="/zh-hant/guide.html" aria-current="page">繁體中文<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></a><a href="/es/guide.html">Español</a><a href="/pt/guide.html">Português (Brasil)</a></nav></details>
     </header>
-    <div class="pg-phero"><h1>角色與道具製作方法</h1><p>用圖像 AI 輕鬆製作，或是自己畫了上傳。</p></div>
+    <div class="pg-phero" data-who="ddeoggi"><h1>角色與道具製作方法</h1><p>用圖像 AI 輕鬆製作，或是自己畫了上傳。</p></div>
     <div class="pg-doc">
       <details class="pg-toc"><summary>目錄</summary><ol><li><a href="#s0">用圖像 AI 製作</a></li><li><a href="#draw">自己畫</a></li><li><a href="#s1">上傳</a></li><li><a href="#s2">一次全部上傳</a></li><li><a href="#furniture">家具圖片</a></li><li><a href="#skill">用 Claude 或 Codex 技能製作</a></li></ol></details>
       <main class="pg-body">
@@ -294,6 +295,6 @@ codex plugin add huggybugi@huggybugi</pre>
       <p class="biz">115 Cheonhodae-ro 110-gil, Gwangjin-gu, Seoul, Republic of Korea · 070-5275-5737</p>
       <p class="biz">託管 GitHub, Inc. · 伺服器 Cloudflare, Inc.</p>
     </footer>
-    <script>if(innerWidth>900)document.querySelector('.pg-toc').open=true;</script>
+    <script>{const t=document.querySelector('.pg-toc'),m=matchMedia('(min-width: 901px)'),f=()=>{t.open=m.matches};f();m.addEventListener('change',f);t.addEventListener('toggle',()=>{if(m.matches&&!t.open)t.open=true})}</script>
   </body>
 </html>

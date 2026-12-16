@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>How to make characters and items - Huggybugi</title>
     <meta name="description" content="How to upload your own characters, items and emotes to Huggybugi, and the specs they need" />
-    <meta name="theme-color" content="#dff1ff" />
+    <meta name="theme-color" content="#f5f3ee" />
     <link rel="icon" type="image/png" href="../assets/favicon.png" />
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
     <meta property="og:type" content="website" />
@@ -17,6 +17,7 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:locale" content="en_US" />
     <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="../assets/fonts/Galmuri11-logo.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="../site.css" />
     <script>try{if(/[?&]app=1\b/.test(location.search))sessionStorage.hdApp=1;if(sessionStorage.hdApp)document.documentElement.classList.add("in-app")}catch{}</script>
     <script type="module" src="../guide.js"></script>
@@ -29,7 +30,7 @@
     <link rel="alternate" hreflang="pt-BR" href="https://huggybugi.hammerturtle.xyz/pt/guide.html" />
     <link rel="alternate" hreflang="x-default" href="https://huggybugi.hammerturtle.xyz/guide.html" />
     </head>
-  <body class="bg-sky font-sans text-ink">
+  <body class="pg">
     <header class="top">
       <a class="logo" href="./">Huggybugi</a>
       <a href="./guide.html">How to make one</a>
@@ -37,7 +38,7 @@
       <a class="dl" href="./#download">Download</a>
       <details class="langs"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>English</span></summary><nav class="langmenu"><a href="/guide.html">한국어</a><a href="/en/guide.html" aria-current="page">English<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></a><a href="/ja/guide.html">日本語</a><a href="/zh-hans/guide.html">简体中文</a><a href="/zh-hant/guide.html">繁體中文</a><a href="/es/guide.html">Español</a><a href="/pt/guide.html">Português (Brasil)</a></nav></details>
     </header>
-    <div class="pg-phero"><h1>How to make characters and items</h1><p>Make it easily with an image AI, or draw and upload it yourself.</p></div>
+    <div class="pg-phero" data-who="ddeoggi"><h1>How to make characters and items</h1><p>Make it easily with an image AI, or draw and upload it yourself.</p></div>
     <div class="pg-doc">
       <details class="pg-toc"><summary>Contents</summary><ol><li><a href="#s0">Make with an image AI</a></li><li><a href="#draw">Draw it yourself</a></li><li><a href="#s1">Uploading</a></li><li><a href="#s2">Add them all at once</a></li><li><a href="#furniture">Furniture art</a></li><li><a href="#skill">Make with the Claude or Codex skill</a></li></ol></details>
       <main class="pg-body">
@@ -293,6 +294,6 @@ codex plugin add huggybugi@huggybugi</pre>
       <p class="biz">115 Cheonhodae-ro 110-gil, Gwangjin-gu, Seoul, Republic of Korea · 070-5275-5737</p>
       <p class="biz">Hosting GitHub, Inc. · Server Cloudflare, Inc.</p>
     </footer>
-    <script>if(innerWidth>900)document.querySelector('.pg-toc').open=true;</script>
+    <script>{const t=document.querySelector('.pg-toc'),m=matchMedia('(min-width: 901px)'),f=()=>{t.open=m.matches};f();m.addEventListener('change',f);t.addEventListener('toggle',()=>{if(m.matches&&!t.open)t.open=true})}</script>
   </body>
 </html>

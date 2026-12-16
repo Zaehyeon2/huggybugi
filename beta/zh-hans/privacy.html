@@ -4,9 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>隐私政策 - Huggybugi</title>
-    <meta name="theme-color" content="#dff1ff" />
+    <meta name="theme-color" content="#f5f3ee" />
     <link rel="icon" type="image/png" href="../assets/favicon.png" />
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+    <link rel="preload" href="../assets/fonts/Galmuri11-logo.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="../site.css" />
     <script>try{if(/[?&]app=1\b/.test(location.search))sessionStorage.hdApp=1;if(sessionStorage.hdApp)document.documentElement.classList.add("in-app")}catch{}</script>
   <link rel="alternate" hreflang="ko" href="https://huggybugi.hammerturtle.xyz/privacy.html" />
@@ -19,7 +20,7 @@
     <link rel="alternate" hreflang="x-default" href="https://huggybugi.hammerturtle.xyz/privacy.html" />
     <style>:root{--body:"Gowun Dodum",Pretendard,"PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",sans-serif;--font-sans:Pretendard,"PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",system-ui,sans-serif}body{font-family:Pretendard,"PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",sans-serif;word-break:normal}</style>
     </head>
-  <body class="bg-sky font-sans text-ink">
+  <body class="pg">
     <header class="top">
       <a class="logo" href="./">Huggybugi</a>
       <a href="./guide.html">制作方法</a>
@@ -27,7 +28,7 @@
       <a class="dl" href="./#download">下载</a>
       <details class="langs"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>简体中文</span></summary><nav class="langmenu"><a href="/privacy.html">한국어</a><a href="/en/privacy.html">English</a><a href="/ja/privacy.html">日本語</a><a href="/zh-hans/privacy.html" aria-current="page">简体中文<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></a><a href="/zh-hant/privacy.html">繁體中文</a><a href="/es/privacy.html">Español</a><a href="/pt/privacy.html">Português (Brasil)</a></nav></details>
     </header>
-    <div class="pg-phero"><h1>隐私政策</h1><p>写明收集哪些信息、为什么收集、何时删除。</p></div>
+    <div class="pg-phero" data-who="boogi"><h1>隐私政策</h1><p>写明收集哪些信息、为什么收集、何时删除。</p></div>
     <div class="pg-doc">
       <details class="pg-toc"><summary>目录</summary><ol><li><a href="#s0">第 1 条（处理目的和法律依据）</a></li><li><a href="#s1">第 2 条（处理的个人信息项目）</a></li><li><a href="#s2">第 3 条（处理和保存期限）</a></li><li><a href="#s3">第 4 条（销毁程序和方法）</a></li><li><a href="#s4">第 5 条（向第三方提供）</a></li><li><a href="#s5">第 6 条（处理委托）</a></li><li><a href="#s6">第 7 条（跨境转移）</a></li><li><a href="#s7">第 8 条（信息主体的权利、义务和行使方式）</a></li><li><a href="#delete">删除账号</a></li><li><a href="#s8">第 9 条（未满 14 周岁的儿童）</a></li><li><a href="#s9">第 10 条（安全保障措施）</a></li><li><a href="#s10">第 11 条（自动收集装置）</a></li><li><a href="#s11">第 12 条（个人信息保护负责人）</a></li><li><a href="#s12">第 13 条（权益受侵害时的救济方式）</a></li><li><a href="#s13">第 14 条（施行和变更）</a></li></ol></details>
       <main class="pg-body">
@@ -242,7 +243,7 @@
       </ul>
 
       <h2 id="s10">第 11 条（自动收集装置）</h2>
-      <p>不使用 Cookie。网页聊天和秘密基地浏览页面把登录状态和显示设置放在浏览器存储（localStorage）里，退出登录或在浏览器设置里清除网站数据就会消失。不使用广告和行为分析工具。</p>
+      <p>不使用 Cookie。网页聊天和秘密基地浏览页面把登录状态、显示设置，以及为了更快显示的最近聊天室、好友、通知、院子角色列表（不含文字内容）放在浏览器存储（localStorage）里，退出登录或在浏览器设置里清除网站数据就会消失。不使用广告和行为分析工具。</p>
       <p>手机应用把登录状态保存在应用存储和设备安全存储（iPhone 钥匙串，用 Android Keystore 加密的存储）中，退出登录时删除。为了在设备上解开通知，已加入聊天室的密钥也保存在设备安全存储中，退出聊天室时删除该密钥，退出登录时全部删除。iPhone 删除应用后钥匙串中的值可能仍会保留，重新安装后会保持登录状态打开，退出登录即删除。不使用广告标识符（IDFA、广告 ID）。</p>
       <p>手机应用只在使用相关功能时请求设备权限：通知（手机应用通知）、相机（拍摄要发到聊天里的照片）、添加到相册（保存聊天照片）。不会读取整个相册，只上传用户选择的照片；拒绝权限也能使用其他功能。</p>
 
@@ -309,6 +310,6 @@
       <p class="biz">115 Cheonhodae-ro 110-gil, Gwangjin-gu, Seoul, Republic of Korea · 070-5275-5737</p>
       <p class="biz">托管 GitHub, Inc. · 服务器 Cloudflare, Inc.</p>
     </footer>
-    <script>if(innerWidth>900)document.querySelector('.pg-toc').open=true;</script>
+    <script>{const t=document.querySelector('.pg-toc'),m=matchMedia('(min-width: 901px)'),f=()=>{t.open=m.matches};f();m.addEventListener('change',f);t.addEventListener('toggle',()=>{if(m.matches&&!t.open)t.open=true})}</script>
   </body>
 </html>

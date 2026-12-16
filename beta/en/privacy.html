@@ -4,9 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Privacy Policy - Huggybugi</title>
-    <meta name="theme-color" content="#dff1ff" />
+    <meta name="theme-color" content="#f5f3ee" />
     <link rel="icon" type="image/png" href="../assets/favicon.png" />
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+    <link rel="preload" href="../assets/fonts/Galmuri11-logo.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="../site.css" />
     <script>try{if(/[?&]app=1\b/.test(location.search))sessionStorage.hdApp=1;if(sessionStorage.hdApp)document.documentElement.classList.add("in-app")}catch{}</script>
   <link rel="alternate" hreflang="ko" href="https://huggybugi.hammerturtle.xyz/privacy.html" />
@@ -18,7 +19,7 @@
     <link rel="alternate" hreflang="pt-BR" href="https://huggybugi.hammerturtle.xyz/pt/privacy.html" />
     <link rel="alternate" hreflang="x-default" href="https://huggybugi.hammerturtle.xyz/privacy.html" />
     </head>
-  <body class="bg-sky font-sans text-ink">
+  <body class="pg">
     <header class="top">
       <a class="logo" href="./">Huggybugi</a>
       <a href="./guide.html">How to make one</a>
@@ -26,7 +27,7 @@
       <a class="dl" href="./#download">Download</a>
       <details class="langs"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>English</span></summary><nav class="langmenu"><a href="/privacy.html">한국어</a><a href="/en/privacy.html" aria-current="page">English<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></a><a href="/ja/privacy.html">日本語</a><a href="/zh-hans/privacy.html">简体中文</a><a href="/zh-hant/privacy.html">繁體中文</a><a href="/es/privacy.html">Español</a><a href="/pt/privacy.html">Português (Brasil)</a></nav></details>
     </header>
-    <div class="pg-phero"><h1>Privacy Policy</h1><p>What we collect, why, and when we delete it.</p></div>
+    <div class="pg-phero" data-who="boogi"><h1>Privacy Policy</h1><p>What we collect, why, and when we delete it.</p></div>
     <div class="pg-doc">
       <details class="pg-toc"><summary>Contents</summary><ol><li><a href="#s0">Article 1 (Purposes and legal basis)</a></li><li><a href="#s1">Article 2 (Personal data processed)</a></li><li><a href="#s2">Article 3 (Retention periods)</a></li><li><a href="#s3">Article 4 (How data is destroyed)</a></li><li><a href="#s4">Article 5 (Sharing with third parties)</a></li><li><a href="#s5">Article 6 (Processors)</a></li><li><a href="#s6">Article 7 (Transfers abroad)</a></li><li><a href="#s7">Article 8 (Your rights, duties and how to use them)</a></li><li><a href="#delete">Delete your account</a></li><li><a href="#s8">Article 9 (Children under 14)</a></li><li><a href="#s9">Article 10 (Security measures)</a></li><li><a href="#s10">Article 11 (Automatic collection)</a></li><li><a href="#s11">Article 12 (Data protection officer)</a></li><li><a href="#s12">Article 13 (Where to complain)</a></li><li><a href="#s13">Article 14 (Effective date and changes)</a></li></ol></details>
       <main class="pg-body">
@@ -241,7 +242,7 @@
       </ul>
 
       <h2 id="s10">Article 11 (Automatic collection)</h2>
-      <p>No cookies are used. The web chat and the hideout viewing page keep your session and display settings in browser storage (localStorage), which goes away when you sign out or clear site data in your browser. No advertising or behavioral analytics tools are used.</p>
+      <p>No cookies are used. The web chat and the hideout viewing page keep your session, display settings, and recent chat room, friend, notification, and yard character lists (without message text, so they show up faster) in browser storage (localStorage), which goes away when you sign out or clear site data in your browser. No advertising or behavioral analytics tools are used.</p>
       <p>The phone app keeps your login in app storage and in the device's secure storage (the iPhone Keychain, or storage encrypted with the Android Keystore), and deletes it when you log out. So notifications can be unlocked on the device, the locking keys of the chat rooms you are in are also kept in the device's secure storage; leaving a chat room deletes its key, and logging out deletes them all. On iPhone the Keychain value can remain even after the app is removed, so reinstalling opens the app already logged in; logging out deletes it. Advertising identifiers (IDFA, advertising ID) are not used.</p>
       <p>The phone app asks for device permissions only when you use the feature: notifications (phone app notifications), camera (taking a photo to post in a chat), and adding to the photo library (saving chat photos). It does not read your whole photo library and only uploads photos you pick. You can still use other features if you decline.</p>
 
@@ -308,6 +309,6 @@
       <p class="biz">115 Cheonhodae-ro 110-gil, Gwangjin-gu, Seoul, Republic of Korea · 070-5275-5737</p>
       <p class="biz">Hosting GitHub, Inc. · Server Cloudflare, Inc.</p>
     </footer>
-    <script>if(innerWidth>900)document.querySelector('.pg-toc').open=true;</script>
+    <script>{const t=document.querySelector('.pg-toc'),m=matchMedia('(min-width: 901px)'),f=()=>{t.open=m.matches};f();m.addEventListener('change',f);t.addEventListener('toggle',()=>{if(m.matches&&!t.open)t.open=true})}</script>
   </body>
 </html>

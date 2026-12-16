@@ -6,19 +6,24 @@
   <title>Huggybugi</title>
   <!-- 폰 앱 안드로이드 WebView 94 미만일 때 site/beta-boot.ts 가 보낸다. 옛 WebView 라 ES5 만 쓴다. -->
   <style>
-    html, body { margin: 0; height: 100%; background: #141a3a; color: #fff; font-family: system-ui, sans-serif; }
-    main { display: flex; flex-direction: column; justify-content: center; gap: 16px; height: 100%; padding: 32px; box-sizing: border-box; text-align: center; }
-    h1 { margin: 0; font-size: 22px; }
-    p { margin: 0; font-size: 15px; opacity: 0.8; line-height: 1.5; }
-    a { align-self: center; padding: 12px 24px; border-radius: 999px; background: #fff; color: #141a3a; text-decoration: none; font-weight: 600; }
+    html, body { margin: 0; height: 100%; background: #f5f3ee; color: #1f1d1a; font-family: system-ui, sans-serif; }
+    main { display: flex; align-items: center; justify-content: center; min-height: 100%; padding: 24px 20px; box-sizing: border-box; }
+    section { width: 100%; max-width: 400px; padding: 32px 28px 28px; box-sizing: border-box; background: #fff; border: 2px solid #1f1d1a; border-radius: 16px; box-shadow: 6px 6px 0 #1f1d1a; text-align: center; }
+    img { display: block; width: 96px; height: 96px; margin: 0 auto 4px; object-fit: cover; object-position: left; image-rendering: pixelated; }
+    h1 { margin: 0; font-size: 22px; line-height: 1.35; }
+    p { margin: 0; font-size: 15px; line-height: 1.6; color: #5c5850; }
+    section > * + * { margin-top: 10px; }
+    a { display: block; margin-top: 14px; padding: 13px 22px; border-radius: 12px; background: #0071e3; color: #fff; text-decoration: none; font-weight: 600; font-size: 16px; box-shadow: 0 4px 0 #0052a6; }
+    a:active { -webkit-transform: translateY(4px); transform: translateY(4px); box-shadow: none; }
   </style>
 </head>
 <body>
-  <main>
+  <main><section>
+    <img src="./assets/cast/kiwi-idle.png" alt="">
     <h1 id="t">Android System WebView 를 업데이트해 주세요</h1>
     <p id="b">허기부기는 휴대폰의 Android System WebView 로 화면을 그려요. Play 스토어에서 업데이트한 뒤 다시 열어 주세요.</p>
     <a id="a" href="https://play.google.com/store/apps/details?id=com.google.android.webview">Play 스토어 열기</a>
-  </main>
+  </section></main>
   <script>
     var T = {
       en: ['Please update Android System WebView', 'Huggybugi draws its screens with Android System WebView. Update it in the Play Store, then open the app again.', 'Open Play Store'],

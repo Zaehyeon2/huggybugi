@@ -4,9 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>이용약관 - 허기부기</title>
-    <meta name="theme-color" content="#dff1ff" />
+    <meta name="theme-color" content="#f5f3ee" />
     <link rel="icon" type="image/png" href="./assets/favicon.png" />
     <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+    <link rel="preload" href="./assets/fonts/Galmuri11-logo.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="./site.css" />
     <script>try{if(/[?&]app=1\b/.test(location.search))sessionStorage.hdApp=1;if(sessionStorage.hdApp)document.documentElement.classList.add("in-app")}catch{}</script>
   <link rel="alternate" hreflang="ko" href="https://huggybugi.hammerturtle.xyz/terms.html" />
@@ -18,7 +19,7 @@
     <link rel="alternate" hreflang="pt-BR" href="https://huggybugi.hammerturtle.xyz/pt/terms.html" />
     <link rel="alternate" hreflang="x-default" href="https://huggybugi.hammerturtle.xyz/terms.html" />
   </head>
-  <body class="bg-sky font-sans text-ink">
+  <body class="pg">
     <header class="top">
       <a class="logo" href="./">허기부기</a>
       <a href="./guide.html">만드는 법</a>
@@ -237,6 +238,6 @@
       <p class="biz">서울특별시 광진구 천호대로110길 115 · 070-5275-5737</p>
       <p class="biz">호스팅 GitHub, Inc. · 서버 Cloudflare, Inc.</p>
     </footer>
-    <script>if(innerWidth>900)document.querySelector('.pg-toc').open=true;</script>
+    <script>{const t=document.querySelector('.pg-toc'),m=matchMedia('(min-width: 901px)'),f=()=>{t.open=m.matches};f();m.addEventListener('change',f);t.addEventListener('toggle',()=>{if(m.matches&&!t.open)t.open=true})}</script>
   </body>
 </html>
