@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["59ZC4Y62JC.com.huggybugi.app"],
+        "components": [
+          { "/": "/buy*", "exclude": true },
+          { "/": "/*/buy*", "exclude": true },
+          { "/": "/h/*" },
+          { "/": "/join*" },
+          { "/": "/*/join*" },
+          { "/": "/friend*" },
+          { "/": "/*/friend*" },
+          { "/": "/chat*" }
+        ]
+      }
+    ]
+  }
+}
