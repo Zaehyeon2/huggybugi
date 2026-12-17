@@ -28,11 +28,13 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="허기부기">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <link rel="stylesheet" href="./ui.css?v=1797493551682">
+  <link rel="stylesheet" href="./ui.css?v=1797520549554">
   <!-- JS 가 오기 전부터 첫 말을 받을 때까지 대화 화면을 덮는 첫 화면. hideBoot() 가 걷는다. -->
   <style>
     /* 넓은 창(폭 520·높이 640 이상)에서는 가운데 폰 모양 판 하나에, 그보다 작으면 꽉 찬 화면(그림·대화가 늘어나지 않게). contain 이 안쪽 fixed(첫 화면·안내 칩)를 판 기준으로 묶는다. */
     #frame { --w: 100vw; --h: 100dvh; }
+    /* 아이폰 앱 키보드(chat.tsx fit 이 --kb): body 에 띄운 전체 화면 덮개는 #root 처럼 줄지 않아 입력칸이 키보드에 깔린다. */
+    html[data-kb] :is(body, body > div:not(#frame)) > .fixed.inset-0.z-50 { bottom: var(--kb); padding-bottom: 0; }
     /* 폰 마당 '가로로 보기'(site/web-tabs.tsx): 회전 잠금이어도 body 를 시계 방향 90° 돌려 가로 무대. 시트·덮개도 body 안이라 같이 돈다. */
     html[data-turned], html[data-turned] body { overflow: hidden; }
     html[data-turned] body { position: fixed; top: 0; left: 0; width: 100dvh; height: 100vw; margin: 0; transform: translateX(100vw) rotate(90deg); transform-origin: top left; }
@@ -78,11 +80,11 @@
     </div>
   </div>
   </div>
-  <link rel="modulepreload" href="./history-FA2Y3VXE.js">
-  <link rel="modulepreload" href="./chunk-5MTBIJOY.js">
-  <link rel="modulepreload" href="./chunk-KZK7IZI5.js">
-  <link rel="modulepreload" href="./chunk-S5KAQNWR.js">
-  <link rel="modulepreload" href="./chunk-MB4YWVNZ.js">
+  <link rel="modulepreload" href="./history-VEJAPRGQ.js">
+  <link rel="modulepreload" href="./chunk-I55FM7YH.js">
+  <link rel="modulepreload" href="./chunk-2C2S6JLX.js">
+  <link rel="modulepreload" href="./chunk-BOVF3Z4L.js">
+  <link rel="modulepreload" href="./chunk-IF3JBA5N.js">
   <link rel="modulepreload" href="./chunk-4Y7ASRWC.js">
   <link rel="modulepreload" href="./chunk-7YKMO57A.js">
   <link rel="modulepreload" href="./chunk-UWHHJZTK.js">
@@ -94,7 +96,7 @@
   <link rel="modulepreload" href="./chunk-CNE2TJNJ.js">
   <link rel="modulepreload" href="./chunk-ZXRBN2ZL.js">
   <link rel="modulepreload" href="./chunk-BC2G272W.js">
-  <link rel="modulepreload" href="./chunk-5YZSFYC2.js">
+  <link rel="modulepreload" href="./chunk-O6HS5HHC.js">
   <link rel="modulepreload" href="./chunk-DE2ZRO5J.js">
   <link rel="modulepreload" href="./chunk-DYX263SM.js">
   <link rel="modulepreload" href="./chunk-YTIHZPOT.js">
@@ -104,14 +106,14 @@
   <link rel="modulepreload" href="./chunk-NFQTKD2H.js">
   <link rel="modulepreload" href="./chunk-DIYYYJOE.js">
   <link rel="modulepreload" href="./chunk-3C7VU2KI.js">
-  <link rel="modulepreload" href="./chunk-EB2I6QYW.js">
+  <link rel="modulepreload" href="./chunk-3FNZQSH2.js">
   <link rel="modulepreload" href="./chunk-BV7D6G75.js">
   <link rel="modulepreload" href="./chunk-JAKUAJLC.js">
   <link rel="modulepreload" href="./chunk-GMK2VNHW.js">
   <link rel="modulepreload" href="./chunk-P6SJ33EW.js">
   <link rel="modulepreload" href="./chunk-DAR2TCD3.js">
   <link rel="modulepreload" href="./chunk-RENGMLS5.js">
-  <link rel="modulepreload" href="./chunk-IW3KYKHG.js">
+  <link rel="modulepreload" href="./chunk-L34GYXLV.js">
   <link rel="modulepreload" href="./chunk-IY6ZLJDR.js">
   <link rel="modulepreload" href="./chunk-GZHFHIBA.js">
   <link rel="modulepreload" href="./chunk-GXQYHQWX.js">
@@ -126,6 +128,6 @@
   <link rel="modulepreload" href="./chunk-LPM6WMVG.js">
   <link rel="modulepreload" href="./chunk-DXFCYQFI.js">
   <link rel="modulepreload" href="./chunk-U37H3HIF.js">
-  <script type="module" src="./chat.js?v=1797493551682"></script>
+  <script type="module" src="./chat.js?v=1797520549554"></script>
 </body>
 </html>
