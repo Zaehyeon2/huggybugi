@@ -1,1 +1,0 @@
-import{Gb as e,Hb as n}from"./chunk-MV77TAPU.js";import{e as o}from"./chunk-U37H3HIF.js";var r=o(e(),1);function m({className:p,...t}){return(0,r.jsx)("i",{...t,className:n("ml-1 inline-block size-1.5 rounded-full bg-red-500",p)})}export{m as a};
