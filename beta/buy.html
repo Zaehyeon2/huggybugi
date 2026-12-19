@@ -213,7 +213,7 @@
       .up .uic { flex: none; box-sizing: content-box; padding: 4px; border-radius: 6px; background: var(--gold); color: var(--gold-ink); }
       .up.mana .uic { background: linear-gradient(140deg, var(--mana-icon-from), var(--mana-icon-to)); color: var(--mana-ink); }
       .up.mana .ut b { color: var(--mana-text); }
-      /* 선물: 맨 위 분홍 카드, 받는 사람 고르기(얼굴 12px·'이미 가짐'은 꼬리표만 회색). */
+      /* 선물: 맨 위 분홍 카드, 받는 사람 고르기(얼굴 12px·'이미 보유 중'은 꼬리표만 회색). */
       .line.gift { margin-top: 18px; align-items: flex-start; background: var(--gift-bg); box-shadow: inset 0 0 0 1px var(--gift-line); }
       .line.gift + .list { margin-top: 10px; }
       .line.gift .nm b { display: flex; align-items: center; gap: 4px; }
@@ -429,7 +429,7 @@
           <button type="button" class="upbtn" aria-label="효과마니로 바꾸기">바꾸기</button>
         </div>
         <div id="up" class="up" hidden>
-          <span class="ut"><b>카니마니면 모든 칸이 끝없이</b><small></small></span>
+          <span class="ut"><b>카니마니면 모든 칸을 제한 없이</b><small></small></span>
           <button type="button" class="upbtn" aria-label="카니마니로 바꾸기">바꾸기</button>
         </div>
         <p id="agree" class="note">결제하면 이용약관과 상품 안내에 동의하는 거예요</p>
@@ -442,7 +442,7 @@
 
     <dialog id="sheet" aria-labelledby="sheet-title">
       <form id="payer" method="dialog">
-        <h2 id="sheet-title">결제하는 분을<br />알려 주세요</h2>
+        <h2 id="sheet-title">결제하는 분 정보를<br />입력해 주세요</h2>
         <label>이름<input id="name" autocomplete="name" maxlength="30" required /></label>
         <label>휴대폰 번호<input id="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="010-0000-0000" required /></label>
         <p class="note">결제창에만 쓰고 저장하지 않아요</p>
@@ -458,9 +458,9 @@
         <div id="gift-people" class="grp"></div>
         <label>한마디 (받는 사람만 봐요)<input id="gift-note" autocomplete="off" style="font-size: 17px" /></label>
         <p id="gift-count" class="count">0/80</p>
-        <p class="note">비우면 이름만 가요</p>
+        <p class="note">안 쓰면 이름만 보내요</p>
         <button id="gift-ok" type="submit" disabled>선물하기</button>
-        <button id="gift-off" type="button" class="ghost" hidden>선물 안 하기</button>
+        <button id="gift-off" type="button" class="ghost" hidden>선물 취소</button>
       </form>
     </dialog>
 
