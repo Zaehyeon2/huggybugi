@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="naver-site-verification" content="1c5b977d209504f6da5d3d5c87104f3a4c1d0f82" />
+    <meta name="jeojat-verify" content="mm-6bf948e538bd85f11dd417e6" />
+    <title>Huggybugi</title>
+    <meta name="description" content="讓群組裡的朋友在你桌面下方走來走去的桌面即時通" />
+    <meta name="theme-color" content="#f5f3ee" />
+    <link rel="canonical" href="https://huggybugi.hammerturtle.xyz/zh-hant/" />
+    <link rel="icon" type="image/png" href="../assets/favicon.png" />
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+    <!-- 카카오톡 등은 상대 경로 이미지를 못 읽어 절대 주소로 둔다. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://huggybugi.hammerturtle.xyz/zh-hant/" />
+    <meta property="og:title" content="Huggybugi" />
+    <meta property="og:description" content="讓群組裡的朋友在你桌面下方走來走去的桌面即時通。Mac、Windows" />
+    <meta property="og:image" content="https://huggybugi.hammerturtle.xyz/assets/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="../assets/fonts/Pretendard-Bold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/Galmuri11-logo.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../home.css" />
+    <script type="module" src="../main.js"></script>
+  <link rel="alternate" hreflang="ko" href="https://huggybugi.hammerturtle.xyz/" />
+    <link rel="alternate" hreflang="en" href="https://huggybugi.hammerturtle.xyz/en/" />
+    <link rel="alternate" hreflang="ja" href="https://huggybugi.hammerturtle.xyz/ja/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://huggybugi.hammerturtle.xyz/zh-hans/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://huggybugi.hammerturtle.xyz/zh-hant/" />
+    <link rel="alternate" hreflang="es" href="https://huggybugi.hammerturtle.xyz/es/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://huggybugi.hammerturtle.xyz/pt/" />
+    <link rel="alternate" hreflang="x-default" href="https://huggybugi.hammerturtle.xyz/" />
+    <style>:root{--body:"Gowun Dodum",Pretendard,"PingFang TC", "Microsoft JhengHei",sans-serif;--font-sans:Pretendard,"PingFang TC", "Microsoft JhengHei",system-ui,sans-serif}body{font-family:Pretendard,"PingFang TC", "Microsoft JhengHei",sans-serif;word-break:normal}</style>
+    </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="./">Huggybugi</a>
+      <a href="./guide.html">製作方法</a>
+      <a data-news-link href="https://github.com/Zaehyeon2/huggybugi/releases">更新內容</a>
+      <a class="dl" href="#download">下載</a>
+      <details class="langs"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>繁體中文</span></summary><nav class="langmenu"><a href="/">한국어</a><a href="/en/">English</a><a href="/ja/">日本語</a><a href="/zh-hans/">简体中文</a><a href="/zh-hant/" aria-current="page">繁體中文<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></a><a href="/es/">Español</a><a href="/pt/">Português (Brasil)</a></nav></details>
+    </header>
+
+    <main>
+      <section class="hero wrap">
+        <div>
+          <h1>群組聊天的好友<br />住在你的桌面<br />底部</h1>
+          <p class="sub">說話時，對話泡泡會出現在那位好友頭上。可以丟、摸摸頭，還能餵食。</p>
+          <p class="go"><a class="btn" data-dl href="#download">下載</a><a class="btn line" data-web href="../chat">用網頁聊天</a></p>
+          <p class="meta">免費 · <span data-req>macOS 13 以上</span> · <a href="#download">其他裝置請看下方</a></p>
+          <!-- mango -->
+        </div>
+        <!-- 맥 바탕화면. 角色는 Dock 위를 걷는다. -->
+        <div class="desk" aria-hidden="true">
+          <div class="mbar"><b>Finder</b><span>檔案</span><span>編輯</span><span>顯示方式</span><span>前往</span><span class="r"><i class="tray"></i>下午 12:30</span></div>
+          <div class="icons"><span><i class="fold"></i>會議資料</span><span><i class="fold"></i>度假照片</span><span><i class="file"></i>備忘.txt</span></div>
+          <div class="mwin">
+            <div class="tb"><i></i><i></i><i></i><em>週報.docx</em></div>
+            <div class="pg"><h4>週報</h4><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div></div>
+          </div>
+          <div class="stage" id="hero-stage"></div>
+          <div class="dock"><i></i><i></i><i></i><i class="hd"></i><i></i></div>
+        </div>
+      </section>
+
+      <section class="scene">
+        <div class="wrap">
+          <div>
+            <p class="kicker">一起玩</p>
+            <h2>工作空檔<br />丟一下好友吧</h2>
+            <p class="lead">好友的角色在你的螢幕和好友的螢幕上一起移動。</p>
+            <ul class="points">
+              <li><b>丟</b><span>可以丟食物，也可以丟好友</span></li>
+              <li><b>摸摸頭</b><span>在上面輕輕晃動，它會很開心</span></li>
+              <li><b>食物與便便</b><span>吃飽了會便便，記得清掉</span></li>
+            </ul>
+          </div>
+          <div class="panel play" id="sc-play" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="scene rev">
+        <div class="wrap">
+          <div>
+            <p class="kicker">一起聊</p>
+            <h2>說的話會出現在<br />那位好友頭上</h2>
+            <p class="lead">不用打開聊天視窗，也看得到誰說了什麼。內容會先上鎖再送出。</p>
+            <ul class="points">
+              <li><b>對話泡泡</b><span>關掉聊天視窗也會顯示在頭上</span></li>
+              <li><b>塗鴉</b><span>畫好傳出去，對方就能打開看</span></li>
+              <li><b>1:1 聊天</b><span>也能和群組外的好友聊天</span></li>
+            </ul>
+          </div>
+          <div class="panel chatp" aria-hidden="true">
+            <div class="top">午餐小隊</div>
+            <div class="body">
+              <div class="note"><span id="note-from"></span><svg aria-hidden="true" viewBox="0 0 170 120" width="128" height="80"></svg></div>
+              <div class="stage" id="talk-stage"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene">
+        <div class="wrap">
+          <div>
+            <p class="kicker">自己做</p>
+            <h2>自己的角色<br />自己畫</h2>
+            <p class="lead">用一張圖或 AI 製作角色、裝扮祕密基地，還能在藝廊領養別人的角色。</p>
+            <ul class="points">
+              <li><b>製作角色</b><span>一張圖、AI，或自己畫像素</span></li>
+              <li><b>祕密基地</b><span>裝扮房間，邀請好友來玩</span></li>
+              <li><b>藝廊</b><span>喜歡的角色可以領養，家具可以領取</span></li>
+            </ul>
+            <p class="more-link"><a class="btn line" href="./guide.html">製作方法</a></p>
+          </div>
+          <div class="panel shot"><img src="../assets/shots/home-still.png" width="520" height="264" loading="lazy" alt="祕密基地：好友的角色來到裝扮好的房間" /></div>
+        </div>
+      </section>
+
+      <section class="more wrap" id="more">
+        <h2>這些也做得到</h2>
+        <ul class="chips">
+          <li><i class="f-boogi"></i><div>1:1 聊天<small>和群組外好友</small></div></li>
+          <li><i class="f-kiwi"></i><div>角色特效<small>閃光·裝飾</small></div></li>
+          <li><i class="f-monkey"></i><div>一起拍照<small>大家合照一張</small></div></li>
+          <li><i class="f-ddeoggi"></i><div>手機院子<small>手機上也能玩</small></div></li>
+          <li><i class="f-boogi"></i><div>季節主題<small>聖誕·春節</small></div></li>
+          <li><i class="f-kiwi"></i><div>薪水·專注計時器<small>放在工作畫面旁</small></div></li>
+          <li><i class="f-monkey"></i><div>語音訊息<small>朋友的角色會說話</small></div></li>
+          <li><i class="f-ddeoggi"></i><div>好友碼<small>用好友碼加好友</small></div></li>
+        </ul>
+      </section>
+
+      <section class="get" id="download">
+        <div class="wrap">
+          <h2>也帶到我的畫面上</h2>
+          <p class="lead">免費使用。收到邀請碼，或建立新群組。</p>
+          <div class="dl">
+            <div class="card" data-os="mac">
+              <span class="this">這台電腦</span>
+              <h3>Mac</h3>
+              <p class="req"><span data-mac-label>Apple 晶片</span> · macOS 13 以上</p>
+              <div class="row"><a class="btn line" data-download="mac-arm64" href="https://github.com/Zaehyeon2/huggybugi/releases/latest/download/Huggybugi-mac-arm64.dmg">下載</a></div>
+              <a class="alt" data-download="mac-x64" href="https://github.com/Zaehyeon2/huggybugi/releases/latest/download/Huggybugi-mac-x64.dmg">Intel Mac 在這裡</a>
+              <small class="hash" data-hash hidden></small>
+            </div>
+            <div class="card" data-os="win">
+              <span class="this">這台電腦</span>
+              <h3>Windows</h3>
+              <p class="req">Windows 10 以上 · x64</p>
+              <div class="row"><a class="btn line" data-download="win" href="https://github.com/Zaehyeon2/huggybugi/releases/latest/download/Huggybugi-setup.exe">下載</a></div>
+              <small class="hash" data-hash hidden></small>
+            </div>
+            <div class="card" data-os="phone">
+              <span class="this">這支手機</span>
+              <h3>手機</h3>
+              <p class="req">不用安裝，用瀏覽器</p>
+              <div class="row"><!-- stores --><a class="btn line" href="../chat">用網頁聊天</a></div>
+            </div>
+          </div>
+          <p class="fine">下載的檔案可以和各欄下方的 SHA-256 比對確認。Windows 第一次開啟時請按「其他資訊」&gt;「仍要執行」。</p>
+          <!-- web-link -->
+        </div>
+      </section>
+
+      <section class="faq wrap" id="faq">
+        <h2>常見問題</h2>
+        <div>
+          <details open><summary>真的免費嗎？</summary><p>基本功能免費。部分裝扮要用松果購買，可上傳的角色和道具數量有上限。</p></details>
+          <details><summary>用公司電腦會被看到內容嗎？</summary><p>訊息和照片會先上鎖再送出，所以中途看不到內容。群組聊天 24 小時後就刪掉。</p></details>
+          <details><summary>手機也可以用嗎？</summary><p>手機上可以用網頁進入同一個聊天室，也能在院子分頁裡和角色玩。桌面上的角色要在電腦應用程式裡見。</p></details>
+          <details><summary>可以自己做角色嗎？</summary><p>可以。上傳圖片或拜託 AI 都行。請看 <a href="./guide.html">製作方法</a> 頁面。</p></details>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="links">
+        <span>Huggybugi</span>
+        <a class="privacy" href="./privacy.html">隱私權政策</a>
+        <a href="./terms.html">服務條款</a>
+        
+        
+        <a href="mailto:support@hammerturtle.xyz">聯絡我們</a>
+        <a href="mailto:support@hammerturtle.xyz">support@hammerturtle.xyz</a>
+      </div>
+      <p class="biz">Hammer Turtle Lab · 代表 Kim Jaehyeon · 營業登記號碼 794-02-03917 · 通信銷售業申報 2026-서울광진-1836</p>
+      <p class="biz">115 Cheonhodae-ro 110-gil, Gwangjin-gu, Seoul, Republic of Korea · 070-5275-5737</p>
+      <p class="biz">託管 GitHub, Inc. · 伺服器 Cloudflare, Inc.</p>
+    </footer>
+  </body>
+</html>
