@@ -234,6 +234,7 @@
       .count { margin-top: 4px; text-align: right; font-size: 12px; color: var(--text-dim); }
       #gift-sheet .note { margin: 4px 0 14px; text-align: left; }
       #gift-sheet button.ghost { margin-top: 8px; }
+      #app-charge .btn { margin-top: 12px; }
       button#leave:not([hidden]), button#charge-back:not([hidden]), button#gift-back:not([hidden]) { display: inline-flex; align-items: center; gap: 4px; width: auto; min-height: 44px; margin: -12px 0 0 -4px; padding: 0 4px; border-radius: 8px; background: none; color: var(--accent); font: 600 15px Pretendard, sans-serif; }
       /* 솔방울: 지갑 줄·사고 남는 양·모자람·충전 묶음. 아이콘은 1배(30×30)만 도트 그대로, 반(15×15)은 레티나 원본 픽셀. */
       .cone { flex: none; width: 30px; height: 30px; image-rendering: pixelated; }
@@ -350,14 +351,20 @@
         </div>
         <div id="after" class="after" hidden><span>사면</span><span id="after-n"></span></div>
         <p id="short" class="short" hidden></p>
+        <div id="app-charge" class="center" hidden>
+          <h2 id="app-charge-t">지금은 모바일 앱에서 충전할 수 있어요</h2>
+          <p class="sub"><span id="app-charge-n"></span> 같은 계정으로 충전하면 여기에도 바로 들어와요.</p>
+          <a class="btn" href="https://apps.apple.com/kr/app/id6844820556" target="_blank" rel="noopener">App Store</a>
+          <a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.huggybugi.app" target="_blank" rel="noopener">Google Play</a>
+        </div>
         <div id="packs" class="packs" hidden></div>
-        <p id="gift-gnote" class="gnote" hidden><span><b>선물한 솔방울은 받은 사람이 5년 동안 써요.</b> 받은 사람이 쓰기 시작하면 환불되지 않아요.</span></p>
+        <p id="gift-gnote" class="gnote" hidden><span><b>선물한 솔방울은 받은 사람이 1년(2027년 1월 31일 전에 받으면 5년) 동안 써요.</b> 받은 사람이 쓰기 시작하면 환불되지 않아요.</span></p>
         <p id="account" class="once" hidden></p>
         <details id="charge-refund" class="refund" hidden>
-          <summary><span><b>환불</b> 7일 안엔 구매한 솔방울 중 남은 것의 값을 빼지 않고 돌려 드려요. 그 뒤엔 그 값에서 10%(최소 1,000원)를 빼고 돌려 드려요. 구매한 솔방울은 5년 동안 쓸 수 있어요.</span></summary>
+          <summary><span><b>환불</b> 7일 안엔 구매한 솔방울 중 남은 것의 값을 빼지 않고 돌려 드려요. 그 뒤엔 그 값에서 10%(최소 1,000원)를 빼고 돌려 드려요. 구매한 솔방울은 1년(2027년 1월 31일 전에 충전하면 5년) 동안 쓸 수 있고, 지나면 사라져요.</span></summary>
           <ul>
             <li>제공: 결제가 확인되면 바로 계정에 들어가요. 배송은 없어요.</li>
-            <li>사용 기간: 충전한 솔방울은 충전한 날부터 5년, 운영자 지급·이벤트로 받은 솔방울은 받은 날부터 90일 동안 써요. 쓸 땐 받은 것부터, 그다음엔 빨리 사라지는 것부터 나가요.</li>
+            <li>사용 기간: 충전한 솔방울은 충전한 날부터 1년(2027년 1월 31일 전에 충전하면 5년), 운영자 지급·이벤트로 받은 솔방울은 받은 날부터 90일 동안 써요. 쓸 땐 받은 것부터, 그다음엔 빨리 사라지는 것부터 나가요.</li>
             <li>
               환불: support@hammerturtle.xyz 로 요청해 주세요. 결제한 수단으로 3~7영업일 걸릴 수 있어요.
               <ul>
@@ -367,7 +374,7 @@
             </li>
             <li>솔방울로 산 것은 7일 안이고 쓰기 전이면 문의로 솔방울로 되돌릴 수 있어요. 돈으로는 돌려 드리지 않아요. 운영자 지급·이벤트로 받은 솔방울은 환불하지 않아요.</li>
             <li data-gift-charge hidden>솔방울 선물: 결제 후 7일 안이고 받은 사람이 하나도 안 썼으면 전액 돌려 드려요. 그 밖엔 환불이 없어요. 받은 사람은 환불을 받을 수 없어요.</li>
-            <li data-gift-charge hidden>선물한 솔방울은 받은 날부터 5년 동안 쓸 수 있어요.</li>
+            <li data-gift-charge hidden>선물한 솔방울은 받은 날부터 1년(2027년 1월 31일 전에 받으면 5년) 동안 쓸 수 있어요.</li>
             <li data-gift-charge hidden>결제가 카드사나 결제 대행사에서 취소되면 그 결제로 받은 솔방울 중 받은 사람이 아직 안 쓴 것은 회수돼요.</li>
             <li>미성년자: 만 19세 미만이 법정대리인 동의 없이 한 결제는 본인 또는 법정대리인이 취소할 수 있습니다. 성년이라고 속였거나 법정대리인이 허락한 범위의 결제는 취소되지 않을 수 있습니다.</li>
             <li>자세한 기준: <a href="./products.html">상품과 환불 안내</a></li>
