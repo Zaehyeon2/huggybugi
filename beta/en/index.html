@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="naver-site-verification" content="1c5b977d209504f6da5d3d5c87104f3a4c1d0f82" />
+    <meta name="jeojat-verify" content="mm-6bf948e538bd85f11dd417e6" />
+    <title>Huggybugi</title>
+    <meta name="description" content="A desktop messenger where your group chat friends walk along the bottom of your screen" />
+    <meta name="theme-color" content="#f5f3ee" />
+    <link rel="canonical" href="https://huggybugi.hammerturtle.xyz/en/" />
+    <link rel="icon" type="image/png" href="../assets/favicon.png" />
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+    <!-- 카카오톡 등은 상대 경로 이미지를 못 읽어 절대 주소로 둔다. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://huggybugi.hammerturtle.xyz/en/" />
+    <meta property="og:title" content="Huggybugi" />
+    <meta property="og:description" content="A desktop messenger where your group chat friends walk along the bottom of your screen. Mac, Windows" />
+    <meta property="og:image" content="https://huggybugi.hammerturtle.xyz/assets/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="../assets/fonts/Pretendard-Bold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/Galmuri11-logo.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../home.css" />
+    <script type="module" src="../main.js"></script>
+  <link rel="alternate" hreflang="ko" href="https://huggybugi.hammerturtle.xyz/" />
+    <link rel="alternate" hreflang="en" href="https://huggybugi.hammerturtle.xyz/en/" />
+    <link rel="alternate" hreflang="ja" href="https://huggybugi.hammerturtle.xyz/ja/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://huggybugi.hammerturtle.xyz/zh-hans/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://huggybugi.hammerturtle.xyz/zh-hant/" />
+    <link rel="alternate" hreflang="es" href="https://huggybugi.hammerturtle.xyz/es/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://huggybugi.hammerturtle.xyz/pt/" />
+    <link rel="alternate" hreflang="x-default" href="https://huggybugi.hammerturtle.xyz/" />
+    </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="./">Huggybugi</a>
+      <a href="./guide.html">How to make one</a>
+      <a data-news-link href="https://github.com/Zaehyeon2/huggybugi/releases">What's new</a>
+      <a class="dl" href="#download">Download</a>
+      <details class="langs"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>English</span></summary><nav class="langmenu"><a href="/">한국어</a><a href="/en/" aria-current="page">English<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></a><a href="/ja/">日本語</a><a href="/zh-hans/">简体中文</a><a href="/zh-hant/">繁體中文</a><a href="/es/">Español</a><a href="/pt/">Português (Brasil)</a></nav></details>
+    </header>
+
+    <main>
+      <section class="hero wrap">
+        <div>
+          <h1>Your group chat friends<br />live at the bottom<br />of your screen</h1>
+          <p class="sub">Say something and a bubble pops up over that friend's head. Throw things, pet them, feed them.</p>
+          <p class="go"><a class="btn" data-dl href="#download">Download</a><a class="btn line" data-web href="../chat">Chat on the web</a></p>
+          <p class="meta">Free · <span data-req>macOS 13 or later</span> · <a href="#download">Other devices below</a></p>
+          <!-- mango -->
+        </div>
+        <!-- 맥 바탕화면. Character는 Dock 위를 걷는다. -->
+        <div class="desk" aria-hidden="true">
+          <div class="mbar"><b>Finder</b><span>File</span><span>Edit</span><span>View</span><span>Go</span><span class="r"><i class="tray"></i>12:30 PM</span></div>
+          <div class="icons"><span><i class="fold"></i>Meeting notes</span><span><i class="fold"></i>Vacation photos</span><span><i class="file"></i>notes.txt</span></div>
+          <div class="mwin">
+            <div class="tb"><i></i><i></i><i></i><em>Weekly report.docx</em></div>
+            <div class="pg"><h4>Weekly report</h4><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div></div>
+          </div>
+          <div class="stage" id="hero-stage"></div>
+          <div class="dock"><i></i><i></i><i></i><i class="hd"></i><i></i></div>
+        </div>
+      </section>
+
+      <section class="scene">
+        <div class="wrap">
+          <div>
+            <p class="kicker">Play together</p>
+            <h2>Take a break<br />and throw a friend</h2>
+            <p class="lead">Friends' characters move together on your screen and on theirs.</p>
+            <ul class="points">
+              <li><b>Throw</b><span>Toss food, or toss your friends</span></li>
+              <li><b>Petting</b><span>Wiggle gently above them and they love it</span></li>
+              <li><b>Food and poop</b><span>When they are full, they poop. Clean it up</span></li>
+            </ul>
+          </div>
+          <div class="panel play" id="sc-play" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="scene rev">
+        <div class="wrap">
+          <div>
+            <p class="kicker">Talk together</p>
+            <h2>What they say floats<br />over their heads</h2>
+            <p class="lead">See who said what without opening the chat. Messages are locked before they're sent.</p>
+            <ul class="points">
+              <li><b>Speech bubble</b><span>Shows over their head even with the chat closed</span></li>
+              <li><b>Doodles</b><span>Draw one, send it, and they open it up</span></li>
+              <li><b>1:1 chats</b><span>Talk with friends outside your groups too</span></li>
+            </ul>
+          </div>
+          <div class="panel chatp" aria-hidden="true">
+            <div class="top">Lunch crew</div>
+            <div class="body">
+              <div class="note"><span id="note-from"></span><svg aria-hidden="true" viewBox="0 0 170 120" width="128" height="80"></svg></div>
+              <div class="stage" id="talk-stage"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene">
+        <div class="wrap">
+          <div>
+            <p class="kicker">Make your own</p>
+            <h2>Draw your<br />own character</h2>
+            <p class="lead">Make a character from one picture or with AI, decorate your hideout, and adopt characters other people made in the gallery.</p>
+            <ul class="points">
+              <li><b>Make a character</b><span>One picture, AI, or pixel by pixel</span></li>
+              <li><b>Hideout</b><span>Decorate your room and invite friends</span></li>
+              <li><b>Gallery</b><span>Adopt characters you like, and take furniture others share</span></li>
+            </ul>
+            <p class="more-link"><a class="btn line" href="./guide.html">How to make one</a></p>
+          </div>
+          <div class="panel shot"><img src="../assets/shots/home-still.png" width="520" height="264" loading="lazy" alt="Hideout: a friend's character visiting a decorated room" /></div>
+        </div>
+      </section>
+
+      <section class="more wrap" id="more">
+        <h2>It does this too</h2>
+        <ul class="chips">
+          <li><i class="f-boogi"></i><div>1:1 chats<small>With friends outside groups</small></div></li>
+          <li><i class="f-kiwi"></i><div>Character effects<small>Sparkles, decorations</small></div></li>
+          <li><i class="f-monkey"></i><div>Group photo<small>Everyone in one shot</small></div></li>
+          <li><i class="f-ddeoggi"></i><div>Phone yard<small>Play on your phone too</small></div></li>
+          <li><i class="f-boogi"></i><div>Seasonal themes<small>Christmas, Lunar New Year</small></div></li>
+          <li><i class="f-kiwi"></i><div>Pay and focus timers<small>Right beside your work</small></div></li>
+          <li><i class="f-monkey"></i><div>Voice messages<small>Your friend's character talks</small></div></li>
+          <li><i class="f-ddeoggi"></i><div>Friend code<small>Add friends by code</small></div></li>
+        </ul>
+      </section>
+
+      <section class="get" id="download">
+        <div class="wrap">
+          <h2>Bring them to your screen</h2>
+          <p class="lead">Free to use. Get an invite code or start a new group.</p>
+          <div class="dl">
+            <div class="card" data-os="mac">
+              <span class="this">This computer</span>
+              <h3>Mac</h3>
+              <p class="req"><span data-mac-label>Apple silicon</span> · macOS 13 or later</p>
+              <div class="row"><a class="btn line" data-download="mac-arm64" href="https://github.com/Zaehyeon2/huggybugi/releases/latest/download/Huggybugi-mac-arm64.dmg">Download</a></div>
+              <a class="alt" data-download="mac-x64" href="https://github.com/Zaehyeon2/huggybugi/releases/latest/download/Huggybugi-mac-x64.dmg">Intel Mac here</a>
+              <small class="hash" data-hash hidden></small>
+            </div>
+            <div class="card" data-os="win">
+              <span class="this">This computer</span>
+              <h3>Windows</h3>
+              <p class="req">Windows 10 or later · x64</p>
+              <div class="row"><a class="btn line" data-download="win" href="https://github.com/Zaehyeon2/huggybugi/releases/latest/download/Huggybugi-setup.exe">Download</a></div>
+              <small class="hash" data-hash hidden></small>
+            </div>
+            <div class="card" data-os="phone">
+              <span class="this">This phone</span>
+              <h3>Phone</h3>
+              <p class="req">Browser only, nothing to install</p>
+              <div class="row"><!-- stores --><a class="btn line" href="../chat">Chat on the web</a></div>
+            </div>
+          </div>
+          <p class="fine">Check downloaded files against the SHA-256 under each card. On Windows, choose "More info" &gt; "Run anyway" the first time you open it.</p>
+        </div>
+      </section>
+
+      <section class="faq wrap" id="faq">
+        <h2>FAQ</h2>
+        <div>
+          <details open><summary>Is it really free?</summary><p>The basics are free. Some extras for styling are bought with pinecones, and there is a cap on how many characters and items you can upload.</p></details>
+          <details><summary>Can anyone read it if I use my work computer?</summary><p>Messages and photos are locked before they leave your computer, so a network in between cannot read them. Group chats are deleted after 24 hours.</p></details>
+          <details><summary>Does it work on a phone?</summary><p>On a phone you join the same room through the web, and you can play with the characters in the Yard tab. The characters on your desktop live in the computer app.</p></details>
+          <details><summary>Can I make my own character?</summary><p>Yes. Upload your own drawings or ask an AI. Have a look at the <a href="./guide.html">how to make one</a> page.</p></details>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="links">
+        <span>Huggybugi</span>
+        <a class="privacy" href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        
+        
+        <a href="mailto:support@hammerturtle.xyz">Contact</a>
+        <a href="mailto:support@hammerturtle.xyz">support@hammerturtle.xyz</a>
+      </div>
+      <p class="biz">Hammer Turtle Lab · Kim Jaehyeon · Business registration 794-02-03917 · Mail-order business registration 2026-서울광진-1836</p>
+      <p class="biz">115 Cheonhodae-ro 110-gil, Gwangjin-gu, Seoul, Republic of Korea · 070-5275-5737</p>
+      <p class="biz">Hosting GitHub, Inc. · Server Cloudflare, Inc.</p>
+    </footer>
+  </body>
+</html>
