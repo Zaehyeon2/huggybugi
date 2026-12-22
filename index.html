@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="naver-site-verification" content="1c5b977d209504f6da5d3d5c87104f3a4c1d0f82" />
+    <meta name="jeojat-verify" content="mm-6bf948e538bd85f11dd417e6" />
+    <title>허기부기</title>
+    <meta name="description" content="단톡방 친구들이 바탕화면 아래를 걸어 다니는 데스크톱 메신저" />
+    <meta name="theme-color" content="#f5f3ee" />
+    <link rel="canonical" href="https://huggybugi.hammerturtle.xyz/" />
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+    <!-- 카카오톡 등은 상대 경로 이미지를 못 읽어 절대 주소로 둔다. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://huggybugi.hammerturtle.xyz/" />
+    <meta property="og:title" content="허기부기" />
+    <meta property="og:description" content="단톡방 친구들이 바탕화면 아래를 걸어 다니는 데스크톱 메신저. Mac, Windows" />
+    <meta property="og:image" content="https://huggybugi.hammerturtle.xyz/assets/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="./assets/fonts/Pretendard-Bold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/fonts/Galmuri11-logo.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./home.css" />
+    <script type="module" src="./main.js"></script>
+  <link rel="alternate" hreflang="ko" href="https://huggybugi.hammerturtle.xyz/" />
+    <link rel="alternate" hreflang="en" href="https://huggybugi.hammerturtle.xyz/en/" />
+    <link rel="alternate" hreflang="ja" href="https://huggybugi.hammerturtle.xyz/ja/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://huggybugi.hammerturtle.xyz/zh-hans/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://huggybugi.hammerturtle.xyz/zh-hant/" />
+    <link rel="alternate" hreflang="es" href="https://huggybugi.hammerturtle.xyz/es/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://huggybugi.hammerturtle.xyz/pt/" />
+    <link rel="alternate" hreflang="x-default" href="https://huggybugi.hammerturtle.xyz/" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="./">허기부기</a>
+      <a href="./guide.html">만드는 법</a>
+      <a data-news-link href="https://github.com/Zaehyeon2/huggybugi/releases">바뀐 점</a>
+      <a class="dl" href="#download">받기</a>
+      <details class="langs"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>한국어</span></summary><nav class="langmenu"><a href="/" aria-current="page">한국어<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></a><a href="/en/">English</a><a href="/ja/">日本語</a><a href="/zh-hans/">简体中文</a><a href="/zh-hant/">繁體中文</a><a href="/es/">Español</a><a href="/pt/">Português (Brasil)</a></nav></details>
+    </header>
+
+    <main>
+      <section class="hero wrap">
+        <div>
+          <h1>단톡방 친구들이<br />내 바탕화면 아래에<br />살아요</h1>
+          <p class="sub">말하면 그 친구 머리 위에 말풍선이 떠요. 던지고, 쓰다듬고, 먹이도 줘요.</p>
+          <p class="go"><a class="btn" data-dl href="#download">받기</a><a class="btn line" hidden data-web href="./chat">웹으로 대화하기</a></p>
+          <p class="meta">무료 · <span data-req>macOS 13 이상</span> · <a href="#download">다른 기기는 아래에</a></p>
+          <p><a class="mango" href="https://www.mangomarket.ai.kr/service/huggybugi?ref=huggybugi&amp;ref_user=kakao_5212746958" target="_blank" rel="noopener"><img src="./assets/mango-mark.png" alt="" width="20" height="20" /><b>허기부기</b><span>ON 검은망고</span></a></p>
+        </div>
+        <!-- 맥 바탕화면. 캐릭터는 Dock 위를 걷는다. -->
+        <div class="desk" aria-hidden="true">
+          <div class="mbar"><b>Finder</b><span>파일</span><span>편집</span><span>보기</span><span>이동</span><span class="r"><i class="tray"></i>오후 12:30</span></div>
+          <div class="icons"><span><i class="fold"></i>회의 자료</span><span><i class="fold"></i>휴가 사진</span><span><i class="file"></i>메모.txt</span></div>
+          <div class="mwin">
+            <div class="tb"><i></i><i></i><i></i><em>주간 업무 보고.docx</em></div>
+            <div class="pg"><h4>주간 업무 보고</h4><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div></div>
+          </div>
+          <div class="stage" id="hero-stage"></div>
+          <div class="dock"><i></i><i></i><i></i><i class="hd"></i><i></i></div>
+        </div>
+      </section>
+
+      <section class="scene">
+        <div class="wrap">
+          <div>
+            <p class="kicker">같이 놀기</p>
+            <h2>일하다가 친구를<br />던져 보세요</h2>
+            <p class="lead">친구 캐릭터는 내 화면에서도, 친구 화면에서도 같이 움직여요.</p>
+            <ul class="points">
+              <li><b>던지기</b><span>먹이도, 친구도 던질 수 있어요</span></li>
+              <li><b>쓰다듬기</b><span>위에서 살살 흔들면 좋아해요</span></li>
+              <li><b>먹이와 응가</b><span>배가 차면 응가해요. 치워 주세요</span></li>
+            </ul>
+          </div>
+          <div class="panel play" id="sc-play" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="scene rev">
+        <div class="wrap">
+          <div>
+            <p class="kicker">같이 말하기</p>
+            <h2>말하면 그 친구<br />머리 위에 떠요</h2>
+            <p class="lead">대화창을 안 열어도 누가 뭐라는지 보여요. 내용은 잠가서 보내요.</p>
+            <ul class="points">
+              <li><b>말풍선</b><span>대화창을 닫아도 머리 위에 떠요</span></li>
+              <li><b>낙서 쪽지</b><span>그려서 보내면 펼쳐 봐요</span></li>
+              <li><b>1:1 대화</b><span>그룹 밖 친구와도 말해요</span></li>
+            </ul>
+          </div>
+          <div class="panel chatp" aria-hidden="true">
+            <div class="top">점심 모임</div>
+            <div class="body">
+              <div class="note"><span id="note-from"></span><svg aria-hidden="true" viewBox="0 0 170 120" width="128" height="80"></svg></div>
+              <div class="stage" id="talk-stage"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene">
+        <div class="wrap">
+          <div>
+            <p class="kicker">직접 만들기</p>
+            <h2>내 캐릭터는<br />내가 그려요</h2>
+            <p class="lead">그림 한 장이나 AI로 캐릭터를 만들고, 아지트를 꾸미고, 갤러리에서 다른 사람 캐릭터를 입양해요.</p>
+            <ul class="points">
+              <li><b>캐릭터 만들기</b><span>그림 한 장, AI, 도트 직접 그리기</span></li>
+              <li><b>아지트</b><span>방을 꾸미고 친구를 불러요</span></li>
+              <li><b>갤러리</b><span>마음에 드는 캐릭터는 입양하고, 가구는 나눔받아요</span></li>
+            </ul>
+            <p class="more-link"><a class="btn line" href="./guide.html">만드는 법</a></p>
+          </div>
+          <div class="panel shot"><img src="./assets/shots/home-still.png" width="520" height="264" loading="lazy" alt="아지트: 꾸민 방에 친구 캐릭터가 놀러 온 모습" /></div>
+        </div>
+      </section>
+
+      <section class="more wrap" id="more">
+        <h2>이것도 돼요</h2>
+        <ul class="chips">
+          <li><i class="f-boogi"></i><div>1:1 대화<small>그룹 밖 친구와</small></div></li>
+          <li><i class="f-kiwi"></i><div>캐릭터 효과<small>반짝이·장식</small></div></li>
+          <li><i class="f-monkey"></i><div>다같이 찍기<small>한 장에 모여요</small></div></li>
+          <li><i class="f-ddeoggi"></i><div>모바일 마당<small>모바일에서도 놀아요</small></div></li>
+          <li><i class="f-boogi"></i><div>시즌 테마<small>크리스마스·설날</small></div></li>
+          <li><i class="f-kiwi"></i><div>연봉·집중 타이머<small>일하는 화면 옆에</small></div></li>
+          <li><i class="f-monkey"></i><div>음성 메시지<small>친구 캐릭터가 말해요</small></div></li>
+          <li><i class="f-ddeoggi"></i><div>친구 코드<small>코드로 친구 맺기</small></div></li>
+        </ul>
+      </section>
+
+      <section class="get" id="download">
+        <div class="wrap">
+          <h2>내 화면에도 데려오기</h2>
+          <p class="lead">무료로 써요. 초대코드를 받거나 새 그룹을 만들어요.</p>
+          <div class="dl">
+            <div class="card" data-os="mac">
+              <span class="this">이 컴퓨터</span>
+              <h3>Mac</h3>
+              <p class="req"><span data-mac-label>Apple 칩</span> · macOS 13 이상</p>
+              <div class="row"><a class="btn line" data-download="mac-arm64" href="https://github.com/Zaehyeon2/huggybugi/releases/latest/download/Huggybugi-mac-arm64.dmg">받기</a></div>
+              <a class="alt" data-download="mac-x64" href="https://github.com/Zaehyeon2/huggybugi/releases/latest/download/Huggybugi-mac-x64.dmg">Intel Mac은 여기</a>
+              <small class="hash" data-hash hidden></small>
+            </div>
+            <div class="card" data-os="win">
+              <span class="this">이 컴퓨터</span>
+              <h3>Windows</h3>
+              <p class="req">Windows 10 이상 · x64</p>
+              <div class="row"><a class="btn line" data-download="win" href="https://github.com/Zaehyeon2/huggybugi/releases/latest/download/Huggybugi-setup.exe">받기</a></div>
+              <small class="hash" data-hash hidden></small>
+            </div>
+            <div class="card" data-os="phone">
+              <span class="this">이 기기</span>
+              <h3>모바일</h3>
+              <p class="req">iOS · Android 앱</p>
+              <div class="row"><a class="btn line" data-store="ios" data-go="App Store에서 받기" href="https://apps.apple.com/kr/app/id6844820556">App Store</a><a class="btn line" data-store="android" data-go="Google Play에서 받기" href="https://play.google.com/store/apps/details?id=com.huggybugi.app">Google Play</a></div>
+            </div>
+          </div>
+          <p class="fine">받은 파일은 칸 아래 SHA-256과 비교해 확인할 수 있어요. Windows는 처음 열 때 "추가 정보" &gt; "실행" 을 눌러 주세요.</p>
+        </div>
+      </section>
+
+      <section class="faq wrap" id="faq">
+        <h2>자주 묻는 질문</h2>
+        <div>
+          <details open><summary>정말 무료예요?</summary><p>기본은 무료예요. 꾸미기 일부는 솔방울로 사고, 올릴 수 있는 캐릭터·아이템 개수엔 한도가 있어요.</p></details>
+          <details><summary>회사 컴퓨터에서 써도 내용이 보이나요?</summary><p>말·사진은 잠가서 보내기 때문에 중간에서 내용을 볼 수 없어요. 그룹 대화는 24시간 뒤엔 지워져요.</p></details>
+          <details><summary>모바일에서도 돼요?</summary><p>모바일에선 앱이나 웹으로 같은 대화방에 들어오고, 마당 탭에서 캐릭터와 놀 수도 있어요. 바탕화면 위 캐릭터는 컴퓨터 앱에서 만나요.</p></details>
+          <details><summary>캐릭터를 직접 만들 수 있어요?</summary><p>네. 그림을 올리거나 AI에게 부탁해서 만들 수 있어요. <a href="./guide.html">만드는 법</a> 페이지를 봐 주세요.</p></details>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="links">
+        <span>허기부기</span>
+        <a class="privacy" href="./privacy.html">개인정보처리방침</a>
+        <a href="./terms.html">이용약관</a>
+        <a href="./buy.html">상품과 가격</a>
+        <a href="./products.html">상품과 환불 안내</a>
+        <a href="mailto:support@hammerturtle.xyz">문의하기</a>
+        <a href="mailto:support@hammerturtle.xyz">support@hammerturtle.xyz</a>
+      </div>
+      <p class="biz">해머터틀랩 · 대표 김재현 · 사업자등록번호 794-02-03917 · 통신판매업 신고 2026-서울광진-1836</p>
+      <p class="biz">서울특별시 광진구 천호대로110길 115 · 070-5275-5737</p>
+      <p class="biz">호스팅 GitHub, Inc. · 서버 Cloudflare, Inc.</p>
+    </footer>
+  </body>
+</html>
