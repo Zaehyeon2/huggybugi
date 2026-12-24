@@ -1,1 +1,0 @@
-import{l as n,m as r}from"./chunk-GNGFJFEQ.js";import{e as o,f as e}from"./chunk-7VKXYRD6.js";e();var i=o(n(),1);function c({className:m,...p}){return(0,i.jsx)("i",{...p,className:r("ml-1 inline-block size-1.5 rounded-full bg-red-500 align-[0.16em]",m)})}export{c as a};
