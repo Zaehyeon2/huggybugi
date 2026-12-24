@@ -1,0 +1,15 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.huggybugi.app",
+      "sha256_cert_fingerprints": [
+        "6F:5C:CA:18:81:7A:CC:E1:8C:D1:5E:AE:FF:03:E3:A0:74:19:22:81:82:2E:31:5A:CA:1D:41:5C:35:2F:83:54",
+        "70:A5:6D:DF:4F:A5:94:AF:AC:18:39:F4:BF:8C:B3:4A:42:94:39:C1:2C:5F:08:54:D6:7F:77:71:EE:0F:81:D1",
+        "56:98:8F:DD:5C:1B:40:7A:1D:E6:27:5F:E5:D3:9C:C5:6B:70:98:F4:B2:F9:71:B4:7B:6C:DC:C4:AD:32:40:E8",
+        "3B:F4:C3:45:E6:C6:6B:D5:97:6B:19:E6:11:C9:FF:A8:77:0E:3C:C4:82:5F:A1:FF:E2:BF:59:DB:C9:9B:79:98"
+      ]
+    }
+  }
+]

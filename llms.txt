@@ -1,0 +1,22 @@
+# 허기부기 (Huggybugi)
+
+> 친구들이 직접 만든 캐릭터로 내 바탕화면 아래에 사는 메신저예요. 말하면 그 친구 머리 위에 말풍선이 뜨고, 던지고 쓰다듬고 먹이도 줘요. 기본은 무료예요. Hammer Turtle Lab(해머터틀랩)이 만들어요.
+
+- 되는 곳: Windows 10 이상(x64), macOS 13 이상(Apple 칩·Intel), iPhone, Android
+- App Store에서는 한국에서만 받을 수 있어요
+- 화면 언어: 한국어, English, 日本語, 简体中文, 繁體中文, Español, Português (Brasil)
+- 그룹 대화의 말과 사진은 잠가서 저장하고 24시간 뒤 지워요
+
+## 주요 페이지
+
+- [소개와 내려받기](https://huggybugi.hammerturtle.xyz/): 하는 일, 설치 파일, 자주 묻는 질문
+- [English](https://huggybugi.hammerturtle.xyz/en/): A messenger where your friends live on your desktop as characters
+- [캐릭터·아이템 만드는 법](https://huggybugi.hammerturtle.xyz/guide.html): 그림 크기와 규격
+- [그림 한 장으로 만들기](https://huggybugi.hammerturtle.xyz/cut.html): 이미지 AI에게 받은 그림을 캐릭터 파일로 바꾸는 도구
+- [바뀐 점](https://github.com/Zaehyeon2/huggybugi/releases): 버전마다 바뀐 것
+
+## 안내
+
+- [개인정보처리방침](https://huggybugi.hammerturtle.xyz/privacy.html)
+- [이용약관](https://huggybugi.hammerturtle.xyz/terms.html)
+- [상품과 환불 안내](https://huggybugi.hammerturtle.xyz/products.html)
