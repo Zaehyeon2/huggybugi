@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>앱 받기 - 허기부기</title>
+    <meta name="description" content="허기부기 PC 앱과 모바일 앱을 받아요." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="허기부기" />
+    <meta property="og:title" content="허기부기 앱 받기" />
+    <meta property="og:description" content="허기부기 PC 앱과 모바일 앱을 받아요." />
+    <meta property="og:url" content="https://huggybugi.hammerturtle.xyz/get" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:image" content="https://huggybugi.hammerturtle.xyz/assets/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f5f3ee" />
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+    <link rel="preload" href="./assets/fonts/Galmuri11-logo.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./site.css" />
+  <link rel="alternate" hreflang="ko" href="https://huggybugi.hammerturtle.xyz/get.html" />
+    <link rel="alternate" hreflang="en" href="https://huggybugi.hammerturtle.xyz/en/get.html" />
+    <link rel="alternate" hreflang="ja" href="https://huggybugi.hammerturtle.xyz/ja/get.html" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://huggybugi.hammerturtle.xyz/zh-hans/get.html" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://huggybugi.hammerturtle.xyz/zh-hant/get.html" />
+    <link rel="alternate" hreflang="es" href="https://huggybugi.hammerturtle.xyz/es/get.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://huggybugi.hammerturtle.xyz/pt/get.html" />
+    <link rel="alternate" hreflang="x-default" href="https://huggybugi.hammerturtle.xyz/get.html" />
+  </head>
+  <body class="pg">
+    <header class="top">
+      <a class="logo" href="./">허기부기</a>
+      <a href="./guide.html">만드는 법</a>
+      <a href="./cut.html">그림 한 장으로</a>
+      <a class="dl" href="./#download">받기</a>
+      <details class="langs"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>한국어</span></summary><nav class="langmenu"><a href="/get.html" aria-current="page">한국어<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></a><a href="/en/get.html">English</a><a href="/ja/get.html">日本語</a><a href="/zh-hans/get.html">简体中文</a><a href="/zh-hant/get.html">繁體中文</a><a href="/es/get.html">Español</a><a href="/pt/get.html">Português (Brasil)</a></nav></details>
+    </header>
+    <main class="pg-yard">
+      <div class="pg-card pg-get">
+        <img src="./assets/app-icon.png" alt="" width="64" height="64" />
+        <h1 id="title" data-home="아지트는 앱에서 꾸며요" data-make="만들기는 앱에서 해요">대화는 앱에서 만나요</h1>
+        <p>바탕화면에서 친구 캐릭터와 놀고, 모바일에서도 이어서 대화해요.</p>
+        <p id="none" hidden class="pg-card-box">이 컴퓨터에 맞는 앱은 아직 없어요. 모바일에서 만나요.</p>
+        <div class="pg-get-ways">
+          <section id="pc">
+            <h2>컴퓨터</h2>
+            <a id="download" href="./" class="pg-card-btn" data-mac="Mac용 앱 받기" data-win="Windows용 앱 받기">앱 내려받기</a>
+            <div class="pg-card-os">
+              <a href="./" data-os="mac-arm64">Mac (Apple)</a>
+              <a href="./" data-os="mac-x64">Mac (Intel)</a>
+              <a href="./" data-os="win">Windows</a>
+            </div>
+          </section>
+          <section>
+            <h2>모바일</h2>
+            <a id="store" hidden href="./" class="pg-card-btn" data-web="웹으로 대화하기">모바일 앱 받기</a>
+            <div id="scan" class="pg-qr">
+              <div id="qr"></div>
+              <p>
+                <b>카메라로 비춰 보세요</b>
+                <span>내 기기에 맞는 스토어가 열려요</span>
+                <span id="stores">App Store · Google Play</span>
+              </p>
+            </div>
+          </section>
+        </div>
+        <p id="phone" hidden class="pg-card-box"><span>PC 앱은 컴퓨터에서 이 주소를 열면 받을 수 있어요.</span><br /><b>huggybugi.hammerturtle.xyz/get</b></p>
+        <p id="open" class="pg-card-alt">이미 설치했다면 <a href="huggybugi://open"><b>앱 열기</b></a></p>
+      </div>
+      <div class="pg-get-cast" aria-hidden="true"><i class="boogi"></i><i class="ddeoggi"></i><i class="kiwi"></i></div>
+    </main>
+    <footer>
+      <div class="links">
+        <span>허기부기</span>
+        <a class="privacy" href="./privacy.html">개인정보처리방침</a>
+        <a href="./terms.html">이용약관</a>
+        <a href="./buy.html">상품과 가격</a>
+        <a href="./products.html">상품과 환불 안내</a>
+        <a href="mailto:support@hammerturtle.xyz">문의하기</a>
+        <a href="mailto:support@hammerturtle.xyz">support@hammerturtle.xyz</a>
+      </div>
+      <p class="biz">해머터틀랩 · 대표 김재현 · 사업자등록번호 794-02-03917 · 통신판매업 신고 2026-서울광진-1836</p>
+      <p class="biz">서울특별시 광진구 천호대로110길 115 · 070-5275-5737</p>
+      <p class="biz">호스팅 GitHub, Inc. · 서버 Cloudflare, Inc.</p>
+    </footer>
+    <script type="module" src="./get.js"></script>
+  </body>
+</html>

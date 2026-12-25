@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Huggybugi</title>
+  <!-- 폰 앱 안드로이드 WebView 94 미만일 때 site/beta-boot.ts 가 보낸다. 옛 WebView 라 ES5 만 쓴다. -->
+  <style>
+    html, body { margin: 0; height: 100%; background: #f5f3ee; color: #1f1d1a; font-family: system-ui, sans-serif; }
+    main { display: flex; align-items: center; justify-content: center; min-height: 100%; padding: 24px 20px; box-sizing: border-box; }
+    section { width: 100%; max-width: 400px; padding: 32px 28px 28px; box-sizing: border-box; background: #fff; border: 2px solid #1f1d1a; border-radius: 16px; box-shadow: 6px 6px 0 #1f1d1a; text-align: center; }
+    img { display: block; width: 96px; height: 96px; margin: 0 auto 4px; object-fit: cover; object-position: left; image-rendering: pixelated; }
+    h1 { margin: 0; font-size: 22px; line-height: 1.35; }
+    p { margin: 0; font-size: 15px; line-height: 1.6; color: #5c5850; }
+    section > * + * { margin-top: 10px; }
+    a { display: block; margin-top: 14px; padding: 13px 22px; border-radius: 12px; background: #0071e3; color: #fff; text-decoration: none; font-weight: 600; font-size: 16px; box-shadow: 0 4px 0 #0052a6; }
+    a:active { -webkit-transform: translateY(4px); transform: translateY(4px); box-shadow: none; }
+  </style>
+</head>
+<body>
+  <main><section>
+    <img src="./assets/cast/kiwi-idle.png" alt="">
+    <h1 id="t">Android System WebView 를 업데이트해 주세요</h1>
+    <p id="b">허기부기는 휴대폰의 Android System WebView 로 화면을 그려요. Play 스토어에서 업데이트한 뒤 다시 열어 주세요.</p>
+    <a id="a" href="https://play.google.com/store/apps/details?id=com.google.android.webview">Play 스토어 열기</a>
+  </section></main>
+  <script>
+    var T = {
+      en: ['Please update Android System WebView', 'Huggybugi draws its screens with Android System WebView. Update it in the Play Store, then open the app again.', 'Open Play Store'],
+      ja: ['Android System WebView を更新してください', 'ハギブギは端末の Android System WebView で画面を表示します。Play ストアで更新してから、もう一度開いてください。', 'Play ストアを開く'],
+      'zh-Hans': ['请更新 Android System WebView', 'Huggybugi 使用手机上的 Android System WebView 显示画面。请在 Play 商店更新后重新打开。', '打开 Play 商店'],
+      'zh-Hant': ['請更新 Android System WebView', 'Huggybugi 使用手機上的 Android System WebView 顯示畫面。請在 Play 商店更新後重新開啟。', '打開 Play 商店'],
+      es: ['Actualiza Android System WebView', 'Huggybugi usa Android System WebView para mostrar sus pantallas. Actualízalo en Play Store y vuelve a abrir la app.', 'Abrir Play Store'],
+      pt: ['Atualize o Android System WebView', 'O Huggybugi usa o Android System WebView para mostrar as telas. Atualize na Play Store e abra o app de novo.', 'Abrir Play Store']
+    };
+    var l = (navigator.language || 'ko').toLowerCase();
+    var k = l.indexOf('zh') === 0 ? (/tw|hk|mo|hant/.test(l) ? 'zh-Hant' : 'zh-Hans') : l.slice(0, 2);
+    var s = T[k];
+    if (s) {
+      document.documentElement.lang = k;
+      document.getElementById('t').textContent = s[0];
+      document.getElementById('b').textContent = s[1];
+      document.getElementById('a').textContent = s[2];
+    }
+  </script>
+</body>
+</html>

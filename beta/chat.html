@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ko" class="dark">
+<head>
+  <meta charset="utf-8">
+  <!-- Pages 라 헤더를 못 붙인다. HD_API 는 build-site 가 서버 출처(https·wss)로 바꾼다. 사진·링크 카드 그림은 blob·data 로 그린다. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rusJfLOQotX0xSWWL6YxHzcHTb4ooFaoCw/C8/YWHow='; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data: https://media.giphy.com; connect-src 'self' blob: https://api.hammerturtle.xyz wss://api.hammerturtle.xyz https://huggybugi.hammerturtle.xyz; media-src blob:; object-src 'none'; base-uri 'none'">
+  <script>"use strict";(()=>{var p=["plus","fx_pass"],l=["acorn",...p];var o=globalThis.Capacitor,e=o?.isNativePlatform?.()===!0,f=e?o?.getPlatform?.()==="ios"?"apple":"google":null,P=e&&o?.Plugins||{};var d="hd-beta",r="/beta";function c(n,a){return a===n.startsWith(`${r}/`)?null:a?r+n:n.slice(r.length)}var u=/Android.*Chrome\/(\d+)/.exec(navigator.userAgent);e&&u&&Number(u[1])<94&&location.replace("webview-update.html");var i="hd-beta-moved",t=null;try{t=c(location.pathname,localStorage.getItem(d)==="1")}catch{}var s=!1;try{s=!!sessionStorage.getItem(i),t&&!s?sessionStorage.setItem(i,"1"):sessionStorage.removeItem(i)}catch{}t&&!s&&!e&&location.replace(t+location.search+location.hash);})();</script>
+  <!-- maximum-scale: iOS Safari 가 16px 미만 입력칸을 누르면 화면을 확대한다(손가락 확대는 그대로 됨). -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#09090b">
+  <title>허기부기 대화</title>
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <meta name="description" content="PC 없이 모바일에서 허기부기 그룹 대화를 읽고 보내요">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://huggybugi.hammerturtle.xyz/chat">
+  <meta property="og:title" content="허기부기 대화">
+  <meta property="og:description" content="PC 없이 모바일에서 허기부기 그룹 대화를 읽고 보내요">
+  <meta property="og:image" content="https://huggybugi.hammerturtle.xyz/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- 홈 화면에 추가하면 주소창 없이 전체 화면으로 열린다. -->
+  <link rel="manifest" href="./assets/chat.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="허기부기">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <link rel="stylesheet" href="./ui.css?v=1798122326853">
+  <!-- JS 가 오기 전부터 첫 말을 받을 때까지 대화 화면을 덮는 첫 화면. hideBoot() 가 걷는다. -->
+  <style>
+    /* 넓은 창(폭 520·높이 640 이상)에서는 가운데 폰 모양 판 하나에, 그보다 작으면 꽉 찬 화면(그림·대화가 늘어나지 않게). contain 이 안쪽 fixed(첫 화면·안내 칩)를 판 기준으로 묶는다. */
+    #frame { --w: 100vw; --h: 100dvh; }
+    /* 아이폰 앱 키보드(chat.tsx fit 이 --kb): body 에 띄운 전체 화면 덮개는 #root 처럼 줄지 않아 입력칸이 키보드에 깔린다. */
+    html[data-kb] :is(body, body > div:not(#frame)) > .fixed.inset-0.z-50 { bottom: var(--kb-b); right: var(--kb-r); padding-bottom: 0; }
+    /* 키보드가 덮는 쪽: 돌린 마당(data-turned)은 레이아웃 오른쪽이 실제 아래다. */
+    html { --kb-b: var(--kb, 0px); --kb-r: 0px; }
+    html[data-turned] { --kb-b: 0px; --kb-r: var(--kb, 0px); }
+    /* 폰 마당 '가로로 보기'(site/web-tabs.tsx): 회전 잠금이어도 body 를 시계 방향 90° 돌려 가로 무대. 시트·덮개도 body 안이라 같이 돈다. */
+    html[data-turned], html[data-turned] body { overflow: hidden; }
+    html[data-turned] body { position: fixed; top: 0; left: 0; width: 100dvh; height: 100vw; margin: 0; transform: translateX(100vw) rotate(90deg); transform-origin: top left; }
+    html[data-turned] #frame { --w: 100dvh; --h: 100vw; }
+    /* 폰은 chat.tsx 가 #root 에 세로 화면 높이를 인라인으로 건다. 돌린 body 보다 길면 body 가 스크롤돼 그 안 fixed 인 마당이 밀려난다. */
+    html[data-turned] #root { height: var(--h) !important; }
+    /* 화면 기준 안전 영역. 돌린 동안엔 레이아웃 왼쪽이 실제 위(노치), 오른쪽이 실제 아래(홈 표시줄)다. */
+    :root { --safe-t: env(safe-area-inset-top); --safe-b: env(safe-area-inset-bottom); --safe-l: env(safe-area-inset-left); --safe-r: env(safe-area-inset-right); }
+    html[data-turned] { --safe-t: env(safe-area-inset-right); --safe-b: env(safe-area-inset-left); --safe-l: env(safe-area-inset-top); --safe-r: env(safe-area-inset-bottom); }
+    #root { height: var(--h); padding: var(--safe-t) var(--safe-r) var(--safe-b) var(--safe-l); }
+    /* 폰 아래 탭 줄(site/web-tabs.tsx, 높이 TAB_BAR_H)이 보이면 그만큼 줄인다. 아래 안전 영역은 탭 줄이 채운다. */
+    html[data-tabs] #root { height: calc(var(--h) - 4.375rem - env(safe-area-inset-bottom)); padding-bottom: 0; }
+    /* 폰 목록·다른 탭이 덮는 동안 대화 화면을 안 그린다(목록이 페이드로 나타날 때 비쳐 겹쳐 보이지 않게). */
+    html[data-tab-away] #root:not([data-room-over]) { visibility: hidden; }
+    /* 폰에서 방이 목록 위에 올라와 있는 동안(방 안·드나드는 중, site/web-tabs.tsx). 바탕이 없으면 밑 목록이 비친다. */
+    #root[data-room-over] { position: relative; z-index: 35; background: var(--background); box-shadow: -8px 0 24px rgb(0 0 0 / 0.35); }
+    /* 펼친 폴드·듀오·태블릿 자리(data-side·data-rail·data-two)는 chat.css. */
+    @media (min-width: 520px) and (min-height: 640px) and (not (pointer: coarse)) {
+      html, body { background: #0e1230; }
+      /* 판 위 여백이 body 밖으로 접혀 나가면 페이지가 그만큼 길어져, 밀린 채 머리줄이 잘린다. */
+      body { display: flow-root; height: 100dvh; overflow: clip; }
+      :root { --safe-l: 0px; --safe-r: 0px; }
+      #frame { --w: 430px; --h: min(900px, calc(100dvh - 48px)); position: relative; width: var(--w); height: var(--h); margin: max(24px, calc((100dvh - 900px) / 2)) auto 0; border-radius: 36px; overflow: hidden; contain: layout paint; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.08), 0 24px 70px rgb(0 0 0 / 0.55); }
+    }
+    #boot { position: fixed; inset: 0; z-index: 100; overflow: hidden; transition: opacity 0.3s; background: #141a3a url(./assets/splash.webp) center bottom / cover; image-rendering: pixelated; color: #fff; text-align: center; }
+    #boot h1 { position: absolute; inset-inline: 0; top: 30%; margin: 0; font-size: 30px; font-weight: 800; text-shadow: 0 2px 0 rgb(0 0 0 / 0.4); }
+    #boot p { position: absolute; inset-inline: 0; top: calc(30% + 3rem); margin: 0; font-size: 14px; opacity: 0.75; }
+    /* 설치하고 처음 켠 때 받는 새 묶음(live-update.ts). 받는 양이 잠깐 안 늘어도 멈춰 보이지 않게 채운 곳이 흐른다. */
+    #boot .bar { position: absolute; left: 50%; top: calc(30% + 5.25rem); width: 176px; height: 12px; margin-left: -88px; padding: 2px; border: 2px solid #fff; }
+    #boot .bar i { display: block; height: 100%; width: var(--n); min-width: 16px; background: repeating-linear-gradient(90deg, #ffd95a 0 8px, #fff0b3 8px 16px); transition: width 0.3s; animation: boot-fill 0.8s steps(4) infinite; }
+    @keyframes boot-fill { to { background-position: 16px 0; } }
+    /* 그림(474×1024)이 cover 로 늘어난 배율에 맞춰 흙길(아래에서 136px) 위를 걷는다. */
+    #boot .walk { position: absolute; left: 0; bottom: calc(136 * max(var(--w) / 474, var(--h) / 1024)); display: flex; gap: 8px; animation: boot-across 16s linear -8s infinite; }
+    #boot .walk i { width: 96px; height: 96px; background-size: 384px 96px; animation: boot-step 0.6s steps(4) infinite; }
+    @keyframes boot-step { to { background-position: -384px 0; } }
+    @keyframes boot-across { from { transform: translateX(-100%); } to { transform: translateX(var(--w)); } }
+    @media (prefers-reduced-motion: reduce) { #boot .walk { display: none; } #boot .bar i { animation: none; } }
+  </style>
+</head>
+<body>
+  <div id="frame">
+  <div id="root"></div>
+  <div id="boot">
+    <h1>허기부기</h1>
+    <p>불러오는 중</p>
+    <div class="walk">
+      <i style="background-image: url(./assets/cast/boogi-walk.png)"></i>
+      <i style="background-image: url(./assets/cast/ddeoggi-walk.png)"></i>
+      <i style="background-image: url(./assets/cast/kiwi-walk.png)"></i>
+      <i style="background-image: url(./assets/cast/monkey-walk.png)"></i>
+    </div>
+  </div>
+  </div>
+  <link rel="modulepreload" href="./history-3DTAZRA4.js">
+  <link rel="modulepreload" href="./chunk-JA3F55B6.js">
+  <link rel="modulepreload" href="./chunk-YNLQUH3J.js">
+  <link rel="modulepreload" href="./chunk-MSBTRGEW.js">
+  <link rel="modulepreload" href="./chunk-5DQMSU34.js">
+  <link rel="modulepreload" href="./chunk-IRXQ7TS6.js">
+  <link rel="modulepreload" href="./chunk-BOEA5VI4.js">
+  <link rel="modulepreload" href="./chunk-PWJFIKVU.js">
+  <link rel="modulepreload" href="./chunk-VMOS5WGA.js">
+  <link rel="modulepreload" href="./chunk-FQSKIRAT.js">
+  <link rel="modulepreload" href="./chunk-SJGU7KI4.js">
+  <link rel="modulepreload" href="./chunk-7K55XFQH.js">
+  <link rel="modulepreload" href="./chunk-2ZYTCN3K.js">
+  <link rel="modulepreload" href="./chunk-6C4LE65I.js">
+  <link rel="modulepreload" href="./chunk-TPVOVYNJ.js">
+  <link rel="modulepreload" href="./chunk-EHQIEVPF.js">
+  <link rel="modulepreload" href="./chunk-D36J4H3A.js">
+  <link rel="modulepreload" href="./chunk-QXR4E3V7.js">
+  <link rel="modulepreload" href="./chunk-RGSLKJVK.js">
+  <link rel="modulepreload" href="./chunk-MWOGM6JN.js">
+  <link rel="modulepreload" href="./chunk-JODOCOWQ.js">
+  <link rel="modulepreload" href="./chunk-XY4T35NJ.js">
+  <link rel="modulepreload" href="./chunk-Q4HDEKVD.js">
+  <link rel="modulepreload" href="./chunk-2MDC2N52.js">
+  <link rel="modulepreload" href="./chunk-Q7HZBC3D.js">
+  <link rel="modulepreload" href="./chunk-UPL3QEOW.js">
+  <link rel="modulepreload" href="./chunk-JCIAIIV3.js">
+  <link rel="modulepreload" href="./chunk-CXUGGX5F.js">
+  <link rel="modulepreload" href="./chunk-74JRWA6D.js">
+  <link rel="modulepreload" href="./chunk-6FDS7A4W.js">
+  <link rel="modulepreload" href="./chunk-J2ML4PXZ.js">
+  <link rel="modulepreload" href="./chunk-Y3ZARWNA.js">
+  <link rel="modulepreload" href="./chunk-UWRT7F6K.js">
+  <link rel="modulepreload" href="./chunk-5XKMPHUJ.js">
+  <link rel="modulepreload" href="./chunk-O6ZT6KNT.js">
+  <link rel="modulepreload" href="./chunk-2XLM5YMD.js">
+  <link rel="modulepreload" href="./chunk-5R6HCFHH.js">
+  <link rel="modulepreload" href="./chunk-ZYBCKNUN.js">
+  <link rel="modulepreload" href="./chunk-T7PDWGUZ.js">
+  <link rel="modulepreload" href="./chunk-HVDLXS2K.js">
+  <link rel="modulepreload" href="./chunk-3BZPLLJT.js">
+  <link rel="modulepreload" href="./chunk-IFR5EZIJ.js">
+  <link rel="modulepreload" href="./chunk-YDC3TQGY.js">
+  <link rel="modulepreload" href="./chunk-JDYBJS6X.js">
+  <link rel="modulepreload" href="./chunk-66KIGS2X.js">
+  <link rel="modulepreload" href="./chunk-IHIP3D5N.js">
+  <link rel="modulepreload" href="./chunk-5MMO7OSX.js">
+  <link rel="modulepreload" href="./chunk-JS5K6FPG.js">
+  <link rel="modulepreload" href="./chunk-VV2GHECQ.js">
+  <link rel="modulepreload" href="./chunk-SE7YU3JF.js">
+  <link rel="modulepreload" href="./chunk-EAU3I55P.js">
+  <link rel="modulepreload" href="./chunk-OT7IO7XL.js">
+  <script type="module" src="./chat.js?v=1798122326853"></script>
+</body>
+</html>
