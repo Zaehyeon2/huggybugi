@@ -40,9 +40,9 @@
     <div class="pg-phero" data-who="ddeoggi"><h1>Crear con una sola imagen</h1><p>Consigue una imagen de una IA y súbela, y la corta por acciones en archivos para la app.</p></div>
     <main class="cut mx-auto max-w-[1200px] px-6 pt-5 pb-8">
       <nav class="cut-steps flex gap-1 rounded-full border border-line bg-paper p-1" aria-label="Paso">
-        <button type="button" data-go="1" aria-current="step" class="flex-1 rounded-full min-h-11 px-3 py-2 text-sm font-semibold"><i>1</i> <span>Prompt</span></button>
-        <button type="button" data-go="2" class="flex-1 rounded-full min-h-11 px-3 py-2 text-sm font-semibold"><i>2</i> <span>Subir</span></button>
-        <button id="tab3" type="button" data-go="3" class="flex-1 rounded-full min-h-11 px-3 py-2 text-sm font-semibold disabled:opacity-40" disabled><i>3</i> <span>Ajustar</span></button>
+        <button type="button" data-go="1" aria-current="step" class="flex-1 rounded-full min-h-11 px-3 py-2 text-sm font-semibold"><span>Pedir</span></button>
+        <button type="button" data-go="2" class="flex-1 rounded-full min-h-11 px-3 py-2 text-sm font-semibold"><span>Subir</span></button>
+        <button id="tab3" type="button" data-go="3" class="flex-1 rounded-full min-h-11 px-3 py-2 text-sm font-semibold disabled:opacity-40" disabled><span>Ajustar</span></button>
       </nav>
 
       <section data-step="1" class="cut-panel mt-5 rounded-3xl border border-line bg-paper p-5">
@@ -57,34 +57,8 @@
         <div id="furn" hidden>
           <div class="mt-3 flex flex-wrap items-center gap-1.5"><span id="fkindlabel" class="w-14 text-sm font-semibold"></span><span id="fkind" class="contents"></span></div>
           <div id="fsizerow" class="mt-3 flex flex-wrap items-center gap-1.5"><span id="fsizelabel" class="w-14 text-sm font-semibold"></span><span id="fsize" class="contents"></span></div>
-          <div id="ftplbox" class="mt-4 flex flex-wrap items-start gap-4">
-            <canvas id="ftpl" class="rounded-2xl border border-line bg-[repeating-conic-gradient(#eef1fa_0_25%,#fff_0_50%)] bg-[length:16px_16px] [image-rendering:pixelated]" width="288" height="288"></canvas>
-            <div class="grid gap-2">
-              <button id="ftplget" type="button" class="btns rounded-2xl border-2 border-ink bg-paper px-4 py-3 font-pixel text-lg"></button>
-              <p id="ftplnote" class="max-w-xs text-xs text-dim"></p>
-            </div>
-          </div>
         </div>
-        <ol class="mt-3 list-decimal space-y-1 pl-5 text-sm text-dim">
-          <li id="kindhint0">Copia el prompt y pégalo en Gemini o ChatGPT.</li>
-          <li id="kindhint"></li>
-          <li id="kindhint2"></li>
-        </ol>
-        <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
-          <button id="copy" type="button" class="btnp w-full rounded-2xl border-2 border-ink bg-sun px-4 py-3 font-pixel text-lg sm:w-auto">Copiar prompt</button>
-          <details class="open:basis-full">
-          <summary class="cursor-pointer text-sm font-semibold">Ver el prompt</summary>
-          <pre id="prompt" class="mt-2 max-h-72 overflow-auto rounded-xl bg-sky p-3 text-xs whitespace-pre-wrap"></pre>
-          </details>
-        </div>
-        <div id="hasart" class="cut-next mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-3.5 text-sm text-dim">
-          <span>¿Ya tienes la imagen?</span>
-          <button type="button" data-next="2" class="btns sm rounded-xl border border-line px-3 py-2 text-sm font-semibold">Subir imagen →</button>
-        </div>
-        <div id="copied" hidden class="cut-next cut-ready mt-4 flex flex-wrap items-center justify-between gap-3 text-sm text-dim">
-          <span><b>¿Recibiste la imagen?</b><br />Sube la imagen guardada para recortarla</span>
-          <button type="button" data-next="2" class="btnp rounded-2xl border-2 border-ink bg-sun px-4 py-2.5 font-pixel text-base">Siguiente: subir imagen →</button>
-        </div>
+        <ol id="ask" class="ask mt-5"></ol>
       </section>
 
       <section data-step="2" hidden class="cut-panel mt-5 rounded-3xl border border-line bg-paper p-5">
@@ -99,7 +73,7 @@
         <p class="cut-lock mt-2 text-xs text-dim">La imagen se procesa solo en este dispositivo y no se envía a ningún servidor.</p>
         <p id="uperror" role="alert" class="mt-2 hidden text-sm font-semibold text-bad"></p>
         <button id="cut" type="button" class="btnp mt-4 hidden w-full rounded-2xl border-2 border-ink bg-sun px-4 py-3 font-pixel text-lg disabled:opacity-40 sm:w-auto">Cortar</button>
-        <button type="button" data-next="1" class="mt-4 block text-sm text-dim">← Volver al prompt</button>
+        <button type="button" data-next="1" class="mt-4 block text-sm text-dim">← Volver a Pedir</button>
       </section>
 
       <div data-step="3" hidden class="mt-5 lg:grid lg:grid-cols-[320px_1fr] lg:items-start lg:gap-5">
@@ -130,11 +104,10 @@
               <label class="flex items-center gap-2"><span class="w-9 shrink-0">Tamaño</span><input id="zoom" type="range" min="100" max="150" step="25" value="100" class="min-w-0 flex-1 accent-sea" /><span id="zv" class="w-10 text-right">100%</span></label>
               <label class="flex items-center gap-2"><span class="w-9 shrink-0">Brillo</span><input id="bri" type="range" min="70" max="130" step="5" value="100" class="min-w-0 flex-1 accent-sea" /><span id="briv" class="w-10 text-right">100%</span></label>
               <label class="flex items-center gap-2"><span class="w-9 shrink-0">Saturación</span><input id="sat" type="range" min="0" max="200" step="10" value="100" class="min-w-0 flex-1 accent-sea" /><span id="satv" class="w-10 text-right">100%</span></label>
-              <label class="flex items-center gap-2"><span class="w-9 shrink-0">Colores</span><input id="col" type="range" min="0" max="2" step="1" value="1" class="min-w-0 flex-1 accent-sea" /><span id="colv" class="w-10 text-right">32</span></label>
               <div class="flex flex-wrap gap-x-4 gap-y-1 pt-1">
-                <label class="flex items-center gap-1.5"><input id="fringe" type="checkbox" checked />Quitar bordes difusos</label>
-                <label class="flex items-center gap-1.5"><input id="junk" type="checkbox" checked />Quitar manchas</label>
-                <label id="framebox" class="flex items-center gap-1.5" hidden><input id="frame" type="checkbox" />Quitar borde</label>
+                <label id="dotsbox" class="flex items-center gap-1.5" hidden><input id="dots" type="checkbox" />Mantener píxeles originales</label>
+                <label id="fringebox" class="flex items-center gap-1.5"><input id="fringe" type="checkbox" checked />Quitar bordes difusos</label>
+                <label id="framebox" class="mt-3 flex items-center justify-center gap-1.5 text-xs font-semibold" hidden><input id="frame" type="checkbox" />Quitar borde</label>
               </div>
             </div>
           </details>
@@ -172,14 +145,17 @@
     </footer>
     <div id="action" class="fixed inset-x-0 bottom-0 z-20 hidden border-t border-line bg-paper p-3 shadow-2xl">
       <div class="mx-auto flex max-w-5xl flex-wrap items-center gap-2">
-        <p id="actname" class="w-full text-sm font-semibold sm:w-auto"></p>
-        <select id="actmove" class="min-w-0 flex-1 rounded-lg border border-line bg-paper p-2 text-sm sm:flex-none" aria-label="Acción de destino"></select>
+        <!-- 좁은 폭: 윗줄은 이름·Deshacer·Cerrar, 아랫줄은 그림을 고치는 것. 넓으면 한 줄. -->
+        <div class="flex w-full items-center gap-2 sm:contents">
+          <p id="actname" class="min-w-0 flex-1 truncate text-sm font-semibold sm:flex-none"></p>
+          <button id="actundo" type="button" class="rounded-lg border border-line px-3 py-2 text-sm disabled:opacity-30 sm:order-1">Deshacer</button>
+          <button id="actclose" type="button" class="rounded-lg px-3 py-2 text-sm text-dim sm:order-2 sm:ml-auto">Cerrar</button>
+        </div>
+        <select id="actmove" class="min-w-max flex-1 rounded-lg border border-line bg-paper px-3 py-2 text-sm sm:flex-none" aria-label="Acción de destino"></select>
         <button id="actleft" type="button" class="rounded-lg border border-line px-3 py-2 text-sm disabled:opacity-30" aria-label="Mover antes">←</button>
         <button id="actright" type="button" class="rounded-lg border border-line px-3 py-2 text-sm disabled:opacity-30" aria-label="Mover después">→</button>
         <span id="actflip" class="contents"></span>
         <button id="actdel" type="button" class="rounded-lg border border-line px-3 py-2 text-sm text-bad">Quitar</button>
-        <button id="actundo" type="button" class="rounded-lg border border-line px-3 py-2 text-sm disabled:opacity-30">Deshacer</button>
-        <button id="actclose" type="button" class="ml-auto rounded-lg px-3 py-2 text-sm text-dim">Cerrar</button>
       </div>
     </div>
     <div data-step="3" hidden class="fixed inset-x-0 bottom-0 z-10 border-t border-line bg-paper p-3 lg:hidden">
