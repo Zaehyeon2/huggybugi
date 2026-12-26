@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Lien d’ami - Huggybugi</title>
+    <meta name="description" content="Un lien de demande d’amitié Huggybugi." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Huggybugi" />
+    <meta property="og:title" content="Un lien d’ami Huggybugi pour toi" />
+    <meta property="og:description" content="Un lien de demande d’amitié Huggybugi." />
+    <meta property="og:url" content="https://huggybugi.hammerturtle.xyz/fr/friend" />
+    <meta property="og:locale" content="fr_CA" />
+    <meta property="og:image" content="https://huggybugi.hammerturtle.xyz/assets/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f5f3ee" />
+    <link rel="icon" type="image/png" href="../assets/favicon.png" />
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+    <link rel="preload" href="../assets/fonts/Galmuri11-logo.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../site.css" />
+  <link rel="alternate" hreflang="ko" href="https://huggybugi.hammerturtle.xyz/friend.html" />
+    <link rel="alternate" hreflang="en" href="https://huggybugi.hammerturtle.xyz/en/friend.html" />
+    <link rel="alternate" hreflang="ja" href="https://huggybugi.hammerturtle.xyz/ja/friend.html" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://huggybugi.hammerturtle.xyz/zh-hans/friend.html" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://huggybugi.hammerturtle.xyz/zh-hant/friend.html" />
+    <link rel="alternate" hreflang="es" href="https://huggybugi.hammerturtle.xyz/es/friend.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://huggybugi.hammerturtle.xyz/pt/friend.html" />
+    <link rel="alternate" hreflang="fr" href="https://huggybugi.hammerturtle.xyz/fr/friend.html" />
+    <link rel="alternate" hreflang="x-default" href="https://huggybugi.hammerturtle.xyz/friend.html" />
+    </head>
+  <body class="pg">
+    <header class="top">
+      <a class="logo" href="./">Huggybugi</a>
+      <a href="./guide.html">Comment en créer</a>
+      <a href="./cut.html">À partir d’une image</a>
+      <a class="dl" href="./#download">Télécharger</a>
+      <details class="langs"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>Français</span></summary><nav class="langmenu"><a href="/friend.html">한국어</a><a href="/en/friend.html">English</a><a href="/ja/friend.html">日本語</a><a href="/zh-hans/friend.html">简体中文</a><a href="/zh-hant/friend.html">繁體中文</a><a href="/es/friend.html">Español</a><a href="/pt/friend.html">Português (Brasil)</a><a href="/fr/friend.html" aria-current="page">Français<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></a></nav></details>
+    </header>
+    <main class="pg-cards">
+      <div class="pg-card">
+        <canvas id="face" width="96" height="96" aria-hidden="true" class="pg-card-sprite"></canvas>
+        <h1
+          id="title"
+          data-named="{name} t’a envoyé un lien d’ami"
+        >
+          Lien d’ami
+        </h1>
+        <p id="bad" hidden class="pg-card-box">
+          Ce lien d’ami a changé ou n’existe plus. Demande un nouveau lien à ton ami.
+        </p>
+        <p id="sub">Envoie une demande d’amitié : une fois acceptée, vous devenez amis. Tu pourras visiter les repaires « Amis seulement ».</p>
+        <a id="web-top" hidden href="../chat.html" class="pg-card-btn">Demande d’amitié sur le Web</a>
+        <a id="open" href="./" class="pg-card-btn">Ouvrir dans l’appli</a>
+        <a id="download" href="./" class="pg-card-btn pg-card-btn-line">Télécharger l’appli</a>
+        <div id="others" class="pg-card-os">
+          <a href="./" data-os="mac-arm64">Mac (Apple)</a>
+          <a href="./" data-os="mac-x64">Mac (Intel)</a>
+          <a href="./" data-os="win">Windows</a>
+        </div>
+        <div id="web" class="pg-qr pg-card-box">
+          <div id="qr"></div>
+          <p>
+            <b>Ouvrir sur mobile</b>
+            <span>Scanne avec ton appareil photo pour ouvrir ce lien</span>
+          </p>
+        </div>
+        <a id="home" hidden href="./" class="pg-card-btn pg-card-btn-line">Découvrir Huggybugi</a>
+        <p id="phone" hidden class="pg-card-box">
+          Les personnages sur le bureau sont une appli pour ordinateur. Ouvre ce lien plus tard sur un ordinateur pour envoyer aussi la demande depuis l’appli.
+        </p>
+        <p id="after" class="pg-card-box">
+          Après l’installation, appuie de nouveau sur Ouvrir dans l’appli sur cette page, ou entre le code <b id="code" class="font-mono"></b> dans Ajouter un ami.
+        </p>
+      </div>
+    </main>
+    <footer>
+      <div class="links">
+        <span>Huggybugi</span>
+        <a class="privacy" href="./privacy.html">Politique de confidentialité</a>
+        <a href="./terms.html">Conditions d’utilisation</a>
+        
+        
+        <a href="mailto:support@hammerturtle.xyz">Nous écrire</a>
+        <a href="mailto:support@hammerturtle.xyz">support@hammerturtle.xyz</a>
+      </div>
+      <p class="biz">Hammer Turtle Lab · Kim Jaehyeon · Numéro d’entreprise 794-02-03917 · Déclaration de vente à distance 2026-서울광진-1836</p>
+      <p class="biz">115 Cheonhodae-ro 110-gil, Gwangjin-gu, Seoul, Republic of Korea · 070-5275-5737</p>
+      <p class="biz">Hébergement GitHub, Inc. · Serveur Cloudflare, Inc.</p>
+    </footer>
+    <script type="module" src="../friend.js"></script>
+  </body>
+</html>

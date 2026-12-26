@@ -27,6 +27,7 @@
     <link rel="alternate" hreflang="zh-Hant" href="https://huggybugi.hammerturtle.xyz/zh-hant/cut.html" />
     <link rel="alternate" hreflang="es" href="https://huggybugi.hammerturtle.xyz/es/cut.html" />
     <link rel="alternate" hreflang="pt-BR" href="https://huggybugi.hammerturtle.xyz/pt/cut.html" />
+    <link rel="alternate" hreflang="fr" href="https://huggybugi.hammerturtle.xyz/fr/cut.html" />
     <link rel="alternate" hreflang="x-default" href="https://huggybugi.hammerturtle.xyz/cut.html" />
     <style>:root{--body:"Gowun Dodum",Pretendard,"PingFang TC", "Microsoft JhengHei",sans-serif;--font-sans:Pretendard,"PingFang TC", "Microsoft JhengHei",system-ui,sans-serif}body{font-family:Pretendard,"PingFang TC", "Microsoft JhengHei",sans-serif;word-break:normal}</style>
     </head>
@@ -36,7 +37,7 @@
       <a href="./guide.html">製作方法</a>
       <a href="./cut.html">一張圖做好</a>
       <a class="dl" href="./#download">下載</a>
-      <details class="langs"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>繁體中文</span></summary><nav class="langmenu"><a href="/cut.html">한국어</a><a href="/en/cut.html">English</a><a href="/ja/cut.html">日本語</a><a href="/zh-hans/cut.html">简体中文</a><a href="/zh-hant/cut.html" aria-current="page">繁體中文<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></a><a href="/es/cut.html">Español</a><a href="/pt/cut.html">Português (Brasil)</a></nav></details>
+      <details class="langs"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>繁體中文</span></summary><nav class="langmenu"><a href="/cut.html">한국어</a><a href="/en/cut.html">English</a><a href="/ja/cut.html">日本語</a><a href="/zh-hans/cut.html">简体中文</a><a href="/zh-hant/cut.html" aria-current="page">繁體中文<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></a><a href="/es/cut.html">Español</a><a href="/pt/cut.html">Português (Brasil)</a><a href="/fr/cut.html">Français</a></nav></details>
     </header>
     <div class="pg-phero" data-who="ddeoggi"><h1>用一張圖製作</h1><p>從 AI 拿到圖後上傳，會依動作切開，做成放進應用程式的檔案。</p></div>
     <main class="cut mx-auto max-w-[1200px] px-6 pt-5 pb-8">
@@ -101,11 +102,11 @@
           </div>
           <details class="mt-3" open>
             <summary class="cursor-pointer text-sm font-semibold">整體調整</summary>
-            <div class="mt-2 space-y-2 text-xs font-semibold">
-              <label class="flex items-center gap-2"><span class="w-9 shrink-0">大小</span><input id="zoom" type="range" min="100" max="150" step="25" value="100" class="min-w-0 flex-1 accent-sea" /><span id="zv" class="w-10 text-right">100%</span></label>
-              <label class="flex items-center gap-2"><span class="w-9 shrink-0">亮度</span><input id="bri" type="range" min="70" max="130" step="5" value="100" class="min-w-0 flex-1 accent-sea" /><span id="briv" class="w-10 text-right">100%</span></label>
-              <label class="flex items-center gap-2"><span class="w-9 shrink-0">飽和度</span><input id="sat" type="range" min="0" max="200" step="10" value="100" class="min-w-0 flex-1 accent-sea" /><span id="satv" class="w-10 text-right">100%</span></label>
-              <div class="flex flex-wrap gap-x-4 gap-y-1 pt-1">
+            <div class="mt-2 grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-2 text-xs font-semibold">
+              <label class="col-span-3 grid grid-cols-subgrid items-center"><span>大小</span><input id="zoom" type="range" min="100" max="150" step="25" value="100" class="w-full min-w-0 accent-sea" /><span id="zv" class="w-10 text-right">100%</span></label>
+              <label class="col-span-3 grid grid-cols-subgrid items-center"><span>亮度</span><input id="bri" type="range" min="70" max="130" step="5" value="100" class="w-full min-w-0 accent-sea" /><span id="briv" class="w-10 text-right">100%</span></label>
+              <label class="col-span-3 grid grid-cols-subgrid items-center"><span>飽和度</span><input id="sat" type="range" min="0" max="200" step="10" value="100" class="w-full min-w-0 accent-sea" /><span id="satv" class="w-10 text-right">100%</span></label>
+              <div class="col-span-3 flex flex-wrap gap-x-4 gap-y-1 pt-1">
                 <label id="dotsbox" class="flex items-center gap-1.5" hidden><input id="dots" type="checkbox" />保留原始像素</label>
                 <label id="fringebox" class="flex items-center gap-1.5"><input id="fringe" type="checkbox" checked />去除暈邊</label>
                 <label id="framebox" class="mt-3 flex items-center justify-center gap-1.5 text-xs font-semibold" hidden><input id="frame" type="checkbox" />去除邊框</label>

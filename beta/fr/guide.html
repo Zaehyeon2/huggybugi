@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Créer des personnages et des objets - Huggybugi</title>
+    <meta name="description" content="Comment téléverser tes propres personnages, objets et emotes dans Huggybugi, et les formats à respecter" />
+    <meta name="theme-color" content="#f5f3ee" />
+    <link rel="icon" type="image/png" href="../assets/favicon.png" />
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://huggybugi.hammerturtle.xyz/fr/guide.html" />
+    <meta property="og:title" content="Créer des personnages et des objets - Huggybugi" />
+    <meta property="og:description" content="Comment téléverser tes propres personnages, objets et emotes dans Huggybugi, et les formats à respecter" />
+    <meta property="og:image" content="https://huggybugi.hammerturtle.xyz/assets/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="fr_CA" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="../assets/fonts/Galmuri11-logo.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../site.css" />
+    <script>try{if(/[?&]app=1\b/.test(location.search))sessionStorage.hdApp=1;if(sessionStorage.hdApp)document.documentElement.classList.add("in-app")}catch{}</script>
+    <script type="module" src="../guide.js"></script>
+  <link rel="canonical" href="https://huggybugi.hammerturtle.xyz/fr/guide.html" />
+    <link rel="alternate" hreflang="ko" href="https://huggybugi.hammerturtle.xyz/guide.html" />
+    <link rel="alternate" hreflang="en" href="https://huggybugi.hammerturtle.xyz/en/guide.html" />
+    <link rel="alternate" hreflang="ja" href="https://huggybugi.hammerturtle.xyz/ja/guide.html" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://huggybugi.hammerturtle.xyz/zh-hans/guide.html" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://huggybugi.hammerturtle.xyz/zh-hant/guide.html" />
+    <link rel="alternate" hreflang="es" href="https://huggybugi.hammerturtle.xyz/es/guide.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://huggybugi.hammerturtle.xyz/pt/guide.html" />
+    <link rel="alternate" hreflang="fr" href="https://huggybugi.hammerturtle.xyz/fr/guide.html" />
+    <link rel="alternate" hreflang="x-default" href="https://huggybugi.hammerturtle.xyz/guide.html" />
+    </head>
+  <body class="pg">
+    <header class="top">
+      <a class="logo" href="./">Huggybugi</a>
+      <a href="./guide.html">Comment en créer</a>
+      <a href="./cut.html">À partir d’une image</a>
+      <a class="dl" href="./#download">Télécharger</a>
+      <details class="langs"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>Français</span></summary><nav class="langmenu"><a href="/guide.html">한국어</a><a href="/en/guide.html">English</a><a href="/ja/guide.html">日本語</a><a href="/zh-hans/guide.html">简体中文</a><a href="/zh-hant/guide.html">繁體中文</a><a href="/es/guide.html">Español</a><a href="/pt/guide.html">Português (Brasil)</a><a href="/fr/guide.html" aria-current="page">Français<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></a></nav></details>
+    </header>
+    <div class="pg-phero" data-who="ddeoggi"><h1>Créer des personnages et des objets</h1><p>Crée facilement avec une IA d’images, ou dessine toi-même et téléverse.</p></div>
+    <div class="pg-doc">
+      <details class="pg-toc"><summary>Sommaire</summary><ol><li><a href="#s0">Créer avec une IA d’images</a></li><li><a href="#draw">Dessiner soi-même</a></li><li><a href="#s1">Téléversement</a></li><li><a href="#s2">Tout ajouter d’un coup</a></li><li><a href="#furniture">Dessins de meubles</a></li><li><a href="#skill">Créer avec le skill Claude ou Codex</a></li></ol></details>
+      <main class="pg-body">
+      <div class="pg-paths">
+        <div class="pg-path main">
+          <p class="pg-pt">Créer avec une IA d’images <span class="font-normal text-dim">· Le plus facile</span></p>
+          <p>Découpe par action une image reçue d’une IA d’images.</p>
+          <a href="./cut.html" class="btnp">Commencer</a>
+        </div>
+        <div class="pg-path">
+          <p class="pg-pt">Dessiner soi-même</p>
+          <p>Dessine un PNG par action avec un outil comme Piskel.</p>
+          <a href="#draw" class="btns">Voir le format et le modèle</a>
+        </div>
+      </div>
+      <p class="text-sm text-dim">Si tu utilises Claude ou Codex, tu peux aussi <a href="#skill">créer avec le skill</a>.</p>
+
+      <h2 id="s0">Créer avec une IA d’images</h2>
+      <ol>
+        <li>Copie la requête dans <a href="./cut.html">Créer à partir d’une image</a>.</li>
+        <li>Colle-la dans une IA d’images comme ChatGPT ou Gemini. Ajoute aussi une photo de ton personnage si tu en as une.</li>
+        <li>Approuve l’apparence de base, puis choisis les actions ou dis « Choisis pour moi ».</li>
+        <li>Téléverse l’image reçue sur cette page et elle est découpée par action.</li>
+        <li>Compare la taille avec Ddeoggi, ajuste, puis télécharge le zip.</li>
+        <li>Glisse le zip dans l’Atelier de l’appli, ou appuie sur « Envoyer à l’Atelier » dans la page Créer à partir d’une image.</li>
+      </ol>
+      <p>Tu peux téléverser dès que tu as le repos, la marche et le sommeil.</p>
+
+      <h2 id="draw">Dessiner soi-même</h2>
+      <p>Un PNG par pose, avec les images placées côte à côte.</p>
+      <h3>Format</h3>
+      <ul>
+        <li>Images de personnage 96×48, images d’objet 48×48. Jusqu’à 8 images par pose (4 images de personnage font 384×48)</li>
+        <li>Dessine le personnage au centre de la case de 96. Un personnage large peut occuper toute la largeur</li>
+        <li>Fond transparent, 200 Ko ou moins par fichier (au-delà, l’appli le réenregistre pour le réduire)</li>
+        <li>Effet sonore wav : 50 Ko ou moins</li>
+        <li>De face avec le visage légèrement tourné vers la droite, ou tourné vers la droite (l’appli le retourne pour la gauche)</li>
+        <li>Le personnage et le caca touchent la rangée du bas, centrés à l’horizontale</li>
+        <li>Les objets à lancer et la nourriture vont au centre du cadre</li>
+        <li>Taille du personnage : 800 à 1200 cases peintes, 30 à 46 cases de haut (plus grand si le corps est mince)</li>
+        <li>L’appli n’agrandit pas le dessin : s’il est petit, il paraîtra minuscule à côté des personnages de tes amis</li>
+      </ul>
+
+      <h3>Poses du personnage</h3>
+      <p>Il te faut seulement <code>idle</code>, <code>walk</code> et <code>sleep</code>. Les actions de la colonne « Si absent » remplacent le reste.</p>
+      <table>
+        <thead><tr><th>Pose</th><th>Quand</th><th>Conseillé</th><th>Si absente</th></tr></thead>
+        <tbody>
+          <tr><td><code>idle</code> obligatoire</td><td>Repos</td><td>2 images, 2 i/s</td><td></td></tr>
+          <tr><td><code>walk</code> obligatoire</td><td>En marchant</td><td>4 images, 6 i/s</td><td></td></tr>
+          <tr><td><code>sleep</code> obligatoire</td><td>Absent depuis 30 minutes ou écran verrouillé (l’appli dessine les Zzz)</td><td>2 images, 1 i/s</td><td></td></tr>
+          <tr><td><code>poked</code></td><td>Piqué du doigt</td><td>2 images, 8 i/s</td><td><code>idle</code></td></tr>
+          <tr><td><code>throw</code></td><td>En lançant</td><td>3 images, 10 i/s</td><td><code>idle</code></td></tr>
+          <tr><td><code>hit</code></td><td>En se faisant toucher</td><td>2 images, 8 i/s</td><td><code>poked</code></td></tr>
+          <tr><td><code>jump</code></td><td>En esquivant, pose de saut</td><td>2 images, 8 i/s</td><td><code>idle</code></td></tr>
+          <tr><td><code>eat</code></td><td>En se faisant nourrir, pose miam</td><td>3 images, 6 i/s</td><td><code>happy</code></td></tr>
+          <tr><td><code>wave</code></td><td>Salut à un ami qui se connecte, pose coucou</td><td>3 images, 6 i/s</td><td><code>happy</code></td></tr>
+          <tr><td><code>happy</code></td><td>En se faisant caresser, pose joie</td><td>2 images, 4 i/s</td><td><code>idle</code></td></tr>
+          <tr><td><code>offline</code></td><td>Hors ligne (K.-O.)</td><td>1 image, 1 i/s</td><td>Pierre</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Poses d’objet</h3>
+      <table>
+        <thead><tr><th>Pose</th><th>Quand</th><th>Conseillé</th><th>Si absente</th></tr></thead>
+        <tbody>
+          <tr><td><code>fly</code> obligatoire</td><td>Pendant le vol. Pour le caca, son apparence au sol</td><td>1 image pour un objet à lancer, 1 à 4 pour la nourriture, 12 i/s (1 image pour le caca)</td><td></td></tr>
+          <tr><td><code>impact</code></td><td>Au moment de l’impact (objets à lancer seulement, la nourriture est mangée à l’arrivée)</td><td>3 images, 12 i/s</td><td>L’éclat d’étoiles dessiné par l’appli</td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li>L’appli le fait tourner si tu actives « Tourner en vol » (désactivé pour les nouveaux)</li>
+        <li>Désactivé, un objet à lancer vole tourné dans sa direction. Dessine-le tourné vers la droite</li>
+        <li>Désactivée, la nourriture vole telle que dessinée. Dessine-la bien droite</li>
+        <li>S’il paraît figé, ajoute du mouvement avec les images (rebonds, scintillements)</li>
+        <li>L’effet sonore joue à l’impact (pour le caca, quand il tombe)</li>
+        <li>Sans effet sonore, les objets à lancer et la nourriture sont silencieux, et le caca fait « prout »</li>
+      </ul>
+      <h3>Exemple : marteau en plastique</h3>
+      <p>C’est un objet de base. <code>fly</code> n’a qu’une image, mais il tourne pendant le vol (pas la nourriture).</p>
+      <table class="[&_img]:[image-rendering:pixelated]">
+        <thead><tr><th>Pose</th><th>Mouvement</th><th>Ce que tu téléverses (×4)</th></tr></thead>
+        <tbody>
+          <tr><td><code>fly</code><br><span class="text-dim">Pendant le vol</span></td><td><img src="../assets/guide/hammer-fly.png" alt="Marteau en plastique fly" width="96" /></td><td><img src="../assets/guide/hammer-fly-strip-x4.png" alt="fly 1 image" /></td></tr>
+          <tr><td><code>impact</code><br><span class="text-dim">Au moment de l’impact</span></td><td><img src="../assets/guide/hammer-impact.png" alt="Marteau en plastique impact" width="96" /></td><td><img src="../assets/guide/hammer-impact-strip-x4.png" alt="impact 3 images" /></td></tr>
+        </tbody>
+      </table>
+      <p>Télécharger en taille réelle : <a href="../assets/guide/hammer-fly-strip.png" download>fly</a>, <a href="../assets/guide/hammer-impact-strip.png" download>impact</a>, <a href="../assets/guide/hammer.zip" download>Tout télécharger (zip)</a></p>
+      <h3>Caca</h3>
+      <ul>
+        <li>Une seule image <code>fly</code> suffit. Dessine-la posée au sol, sans rotation</li>
+        <li>L’appli ne le réduit pas et dessine les 48×48 cases telles quelles</li>
+        <li>Dessine-le petit, en bas au centre du cadre, et laisse le haut vide</li>
+        <li>Le caca par défaut fait 17 cases de large et 12 de haut</li>
+        <li>Pas besoin que ce soit un caca. Une mini citrouille, un cercueil ou une pelote de laine conviennent aussi</li>
+        <li>Reste dans un carré de 24×24 en bas au centre</li>
+      </ul>
+      <table class="[&_img]:[image-rendering:pixelated]">
+        <thead><tr><th>Pose</th><th>Mouvement</th><th>Ce que tu téléverses (×4)</th></tr></thead>
+        <tbody>
+          <tr><td><code>fly</code><br><span class="text-dim">Posé au sol</span></td><td><img src="../assets/guide/poop-fly.png" alt="Caca de base fly" width="96" /></td><td><img src="../assets/guide/poop-fly-strip-x4.png" alt="fly 1 image" /></td></tr>
+        </tbody>
+      </table>
+      <p>Télécharger en taille réelle : <a href="../assets/guide/poop-fly-strip.png" download>fly</a></p>
+
+      <h3>Exemple : Ddeoggi</h3>
+      <ul>
+        <li>Toutes les actions de Ddeoggi, créé à partir d’une peluche de pingouin</li>
+        <li>Le même corps avec seulement la pose qui change, pour que les actions restent cohérentes, avec le nombre d’images recommandé</li>
+      </ul>
+      <details>
+        <summary class="cursor-pointer font-bold">Voir toutes les actions de Ddeoggi</summary>
+        <table class="[&_img]:[image-rendering:pixelated]">
+        <thead><tr><th>Pose</th><th>Mouvement</th><th>Ce que tu téléverses (×4)</th></tr></thead>
+        <tbody>
+          <tr><td><code>idle</code><br><span class="text-dim">Repos</span></td><td><img src="../assets/guide/ddeoggi-idle.png" alt="Ddeoggi idle" width="96" /></td><td><img src="../assets/guide/ddeoggi-idle-strip-x4.png" alt="idle 2 images" /></td></tr>
+          <tr><td><code>walk</code><br><span class="text-dim">En marchant</span></td><td><img src="../assets/guide/ddeoggi-walk.png" alt="Ddeoggi walk" width="96" /></td><td><img src="../assets/guide/ddeoggi-walk-strip-x4.png" alt="walk 4 images" /></td></tr>
+          <tr><td><code>sleep</code><br><span class="text-dim">Dodo</span></td><td><img src="../assets/guide/ddeoggi-sleep.png" alt="Ddeoggi sleep" width="96" /></td><td><img src="../assets/guide/ddeoggi-sleep-strip-x4.png" alt="sleep 2 images" /></td></tr>
+          <tr><td><code>poked</code><br><span class="text-dim">Piqué du doigt</span></td><td><img src="../assets/guide/ddeoggi-poked.png" alt="Ddeoggi poked" width="96" /></td><td><img src="../assets/guide/ddeoggi-poked-strip-x4.png" alt="poked 2 images" /></td></tr>
+          <tr><td><code>throw</code><br><span class="text-dim">En lançant</span></td><td><img src="../assets/guide/ddeoggi-throw.png" alt="Ddeoggi throw" width="96" /></td><td><img src="../assets/guide/ddeoggi-throw-strip-x4.png" alt="throw 3 images" /></td></tr>
+          <tr><td><code>hit</code><br><span class="text-dim">En se faisant toucher</span></td><td><img src="../assets/guide/ddeoggi-hit.png" alt="Ddeoggi hit" width="96" /></td><td><img src="../assets/guide/ddeoggi-hit-strip-x4.png" alt="hit 2 images" /></td></tr>
+          <tr><td><code>jump</code><br><span class="text-dim">Esquive, saut</span></td><td><img src="../assets/guide/ddeoggi-jump.png" alt="Ddeoggi jump" width="96" /></td><td><img src="../assets/guide/ddeoggi-jump-strip-x4.png" alt="jump 2 images" /></td></tr>
+          <tr><td><code>eat</code><br><span class="text-dim">Se faire nourrir</span></td><td><img src="../assets/guide/ddeoggi-eat.png" alt="Ddeoggi eat" width="96" /></td><td><img src="../assets/guide/ddeoggi-eat-strip-x4.png" alt="eat 3 images" /></td></tr>
+          <tr><td><code>wave</code><br><span class="text-dim">Coucou</span></td><td><img src="../assets/guide/ddeoggi-wave.png" alt="Ddeoggi wave" width="96" /></td><td><img src="../assets/guide/ddeoggi-wave-strip-x4.png" alt="wave 3 images" /></td></tr>
+          <tr><td><code>happy</code><br><span class="text-dim">Caresser</span></td><td><img src="../assets/guide/ddeoggi-happy.png" alt="Ddeoggi happy" width="96" /></td><td><img src="../assets/guide/ddeoggi-happy-strip-x4.png" alt="happy 2 images" /></td></tr>
+          <tr><td><code>offline</code><br><span class="text-dim">Hors ligne</span></td><td><img src="../assets/guide/ddeoggi-offline.png" alt="Ddeoggi offline" width="96" /></td><td><img src="../assets/guide/ddeoggi-offline-strip-x4.png" alt="offline 1 image" /></td></tr>
+        </tbody>
+      </table>
+        <p>Télécharger en taille réelle : <a href="../assets/guide/ddeoggi-idle-wide.png" download>idle</a>, <a href="../assets/guide/ddeoggi-walk-wide.png" download>walk</a>, <a href="../assets/guide/ddeoggi-sleep-wide.png" download>sleep</a>, <a href="../assets/guide/ddeoggi-poked-wide.png" download>poked</a>, <a href="../assets/guide/ddeoggi-throw-wide.png" download>throw</a>, <a href="../assets/guide/ddeoggi-hit-wide.png" download>hit</a>, <a href="../assets/guide/ddeoggi-jump-wide.png" download>jump</a>, <a href="../assets/guide/ddeoggi-eat-wide.png" download>eat</a>, <a href="../assets/guide/ddeoggi-wave-wide.png" download>wave</a>, <a href="../assets/guide/ddeoggi-happy-wide.png" download>happy</a>, <a href="../assets/guide/ddeoggi-offline-wide.png" download>offline</a>, <a href="../assets/guide/ddeoggi.zip" download>Tout télécharger (zip)</a></p>
+      </details>
+
+      <h3>Modèles</h3>
+      <ul>
+        <li>Avec « Télécharger le modèle » dans l’Atelier, obtiens un modèle avec un exemple pour chaque action (le hamster de l’appli, un gland pour les objets)</li>
+        <li>Modèles vierges : <a href="../assets/guide/template-2frames.png" download>2 images</a>, <a href="../assets/guide/template-4frames.png" download>4 images</a>, <a href="../assets/guide/template-8frames.png" download>8 images</a>, <a href="../assets/guide/templates.zip" download>Tout télécharger (zip)</a></li>
+        <li>Place-le sur un calque en dessous, dessine, puis <strong>masque le calque du modèle et enregistre</strong></li>
+        <li>La ligne rouge est la ligne de base des pieds</li>
+        <li>Outils de dessin : <a href="https://www.piskelapp.com/">Piskel</a>(Web, gratuit), <a href="https://libresprite.github.io/">LibreSprite</a>(gratuit), <a href="https://www.aseprite.org/">Aseprite</a>(payant)</li>
+      </ul>
+
+      <h3>À vérifier avant de téléverser</h3>
+      <ul class="list-none! pl-0! [&_li]:before:mr-2 [&_li]:before:content-['☐']">
+        <li>48 de haut, largeur multiple de 96 pour un personnage ou de 48 pour un objet, 8 images au plus</li>
+        <li>Fond transparent, aucune ligne du modèle qui reste</li>
+        <li>Les quatre coins d’une case ne sont pas tous coloriés (sinon, c’est vu comme un fond oublié et refusé)</li>
+        <li>Tourné vers la droite, pieds sur la dernière rangée, même position dans chaque image</li>
+      </ul>
+
+      <h2 id="s1">Téléversement</h2>
+      <ol>
+        <li>Ouvre « Atelier » depuis le menu de ton personnage ou l’écran principal, puis choisis l’onglet Personnages, Objets ou Emotes.</li>
+        <li>Appuie sur « + Nouveau » et entre un nom (jusqu’à 20 caractères).</li>
+        <li>Choisis un PNG pour chaque action, ou glisse-le dans sa case.</li>
+        <li>Une fois enregistré, il apparaît dans ta liste. Modifie-le ou supprime-le au même endroit.</li>
+      </ol>
+      <ul>
+        <li>Le fps recommandé est déjà rempli</li>
+        <li>Pour les objets, choisis aussi le type (à lancer, nourriture, caca) et un effet sonore wav</li>
+        <li>Tu peux aussi l’ouvrir avec la carte <b>+</b> au début des fenêtres de choix de personnage, d’objet et d’emote</li>
+        <li>Le personnage que tu choisis s’affiche tout de suite</li>
+        <li>Sur l’écran de tes amis, il apparaît quand ils ouvrent « Personnaliser > Changer de personnage » dans l’écran principal ou appuient sur « Récupérer les nouveaux personnages et objets »</li>
+      </ul>
+      <h3>Utiliser la nourriture et le caca</h3>
+      <ul>
+        <li>Nourriture : clique droit sur un ami, choisis-en une dans « Nourrir », puis clique sur l’ami</li>
+        <li>Chaque clic le nourrit jusqu’à ce que tu choisisses de nouveau « À lancer »</li>
+        <li>Caca : l’image <code>fly</code> est dessinée comme un caca posé au sol (il n’est ni lancé ni donné à manger)</li>
+        <li>Ton personnage fait le caca choisi quand il a le ventre plein</li>
+        <li>Un caca que ton ami n’a pas encore reçu s’affiche comme le caca par défaut jusqu’à ce qu’il le reçoive</li>
+      </ul>
+
+      <h3>Emotes</h3>
+      <ul>
+        <li>Dans l’onglet « Emotes », choisis un fichier GIF, WebP, APNG, PNG ou JPG</li>
+        <li>L’appli le réduit à 64 px et l’enregistre à sa vitesse d’origine</li>
+        <li>Seuls les amis du même groupe le voient</li>
+      </ul>
+      <table>
+        <thead><tr><th>Où</th><th>Comment</th></tr></thead>
+        <tbody>
+          <tr><td>Au-dessus de la tête</td><td>Menu de ton personnage « Emotes » (⌃⌥⌘E, Ctrl+Alt+E sur Windows)</td></tr>
+          <tr><td>Bulle</td><td>Tape <code>:</code> dans un message et choisis un nom : il s’ajoute sous la forme <code>:nom:</code></td></tr>
+          <tr><td>Statut</td><td>Le bouton emoji de l’onglet « Statut » de la fenêtre Statut et pseudo</td></tr>
+          <tr><td>Réaction</td><td>Ajoute-le à un message dans la discussion</td></tr>
+        </tbody>
+      </table>
+      <details>
+        <summary class="cursor-pointer font-bold">Détails</summary>
+        <ul>
+          <li>Choisis jusqu’à 16 images et enregistre</li>
+          <li>Original jusqu’à 20 Mo, jusqu’à 2048 px de large et de haut</li>
+          <li>Le nom fait au plus 20 caractères et ne peut pas reprendre un nom déjà utilisé dans tes groupes</li>
+          <li>Les <code>:</code> et les espaces sont interdits, car ils coupent le <code>:nom:</code> dans le message</li>
+          <li>Les noms des emotes par défaut (heart, question, exclamation, angry, lol, note, 쪽지) sont aussi interdits</li>
+        </ul>
+      </details>
+
+      <h2 id="s2">Tout ajouter d’un coup</h2>
+      <ul>
+        <li>Regroupe tes PNG dans un seul zip et glisse-le dans l’Atelier</li>
+        <li>Tu peux aussi choisir un fichier zip ou un dossier dans « Tout ajouter »</li>
+        <li>Avant l’ajout, la case de chaque fichier est affichée</li>
+        <li>Pour les fichiers dont le nom ne correspond pas, choisis la case toi-même</li>
+        <li>Le zip « Tout télécharger » ci-dessus utilise aussi ces noms : tu peux l’ajouter tel quel pour essayer</li>
+      </ul>
+      <p>Les noms de fichiers sont <strong>exactement les noms des actions</strong> (majuscules ou minuscules, peu importe; les dossiers dans le zip sont acceptés).</p>
+      <ul>
+        <li>Personnages : <code>idle.png</code> <code>walk.png</code> <code>sleep.png</code> <code>poked.png</code> <code>throw.png</code> <code>hit.png</code> <code>jump.png</code> <code>eat.png</code> <code>wave.png</code> <code>happy.png</code> <code>offline.png</code></li>
+        <li>Objets : <code>fly.png</code> <code>impact.png</code>, son <code>sound.wav</code> (seulement <code>fly.png</code> pour le caca)</li>
+      </ul>
+
+      <h2 id="furniture">Dessins de meubles</h2>
+      <p>Les meubles, le papier peint et le sol de ton repaire tiennent en un seul PNG. Téléverse-le dans l’onglet « Meubles » de l’Atelier de l’appli (dans la discussion web : ⋯ › Atelier), puis ajuste là l’emprise, le dessus et la base.</p>
+      <table>
+        <thead><tr><th>Type</th><th>Format</th></tr></thead>
+        <tbody>
+          <tr><td>Meubles au sol, tapis</td><td>Jusqu’à 96 px de large et de haut</td></tr>
+          <tr><td>Meubles muraux</td><td>Jusqu’à 96 px de large et 84 px de haut, un seul côté de mur</td></tr>
+          <tr><td>Petits objets</td><td>Jusqu’à 96 px de large et de haut, une demi-case</td></tr>
+          <tr><td>Papier peint, motifs de sol</td><td>Exactement 24×24, sans zone transparente</td></tr>
+        </tbody>
+      </table>
+      <p>Un meuble doit avoir un fond transparent et ses quatre coins vides. Jusqu’à 64 couleurs, une seule image fixe.</p>
+      <p>Pour dessiner avec une IA, récupère le modèle et la consigne dans l’onglet « Meubles » de <a href="./cut.html">Créer à partir d’une image</a>.</p>
+
+      <h2 id="skill">Créer avec le skill Claude ou Codex</h2>
+      <ul>
+        <li>Installe le plugin <b>Claude Code ou Codex</b> depuis un terminal (colle les commandes ci-dessous)</li>
+        <li>Envoie une photo et dis « Crée-moi un personnage Huggybugi »</li>
+        <li>Il dessine 11 actions (et aussi le caca, l’objet à lancer et la nourriture si tu veux) et te donne un zip à ajouter avec « Tout ajouter » ci-dessus</li>
+        <li>Les nouvelles versions arrivent avec les mises à jour du plugin</li>
+      </ul>
+      <pre># Claude Code
+claude plugin marketplace add Zaehyeon2/huggybugi
+claude plugin install huggybugi@huggybugi
+
+# Codex
+codex plugin marketplace add Zaehyeon2/huggybugi
+codex plugin add huggybugi@huggybugi</pre>
+      </main>
+    </div>
+    <footer>
+      <div class="links">
+        <span>Huggybugi</span>
+        <a class="privacy" href="./privacy.html">Politique de confidentialité</a>
+        <a href="./terms.html">Conditions d’utilisation</a>
+        
+        
+        <a href="mailto:support@hammerturtle.xyz">Nous écrire</a>
+        <a href="mailto:support@hammerturtle.xyz">support@hammerturtle.xyz</a>
+      </div>
+      <p class="biz">Hammer Turtle Lab · Kim Jaehyeon · Numéro d’entreprise 794-02-03917 · Déclaration de vente à distance 2026-서울광진-1836</p>
+      <p class="biz">115 Cheonhodae-ro 110-gil, Gwangjin-gu, Seoul, Republic of Korea · 070-5275-5737</p>
+      <p class="biz">Hébergement GitHub, Inc. · Serveur Cloudflare, Inc.</p>
+    </footer>
+    <script>{const t=document.querySelector('.pg-toc'),m=matchMedia('(min-width: 901px)'),f=()=>{t.open=m.matches};f();m.addEventListener('change',f);t.addEventListener('toggle',()=>{if(m.matches&&!t.open)t.open=true})}</script>
+  </body>
+</html>

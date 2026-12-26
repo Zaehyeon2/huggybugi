@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <!-- Pages 라 헤더를 못 붙인다. HD_API 는 build-site 가 서버 출처(https·wss)로 바꾼다. 사진·링크 카드 그림은 blob·data 로 그린다. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wfZxnHY3xRXroj+o6jXWxIaMiJhqHEmrlODxD4FeQmI='; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data: https://media.giphy.com; connect-src 'self' blob: https://api.hammerturtle.xyz wss://api.hammerturtle.xyz https://huggybugi.hammerturtle.xyz; media-src blob:; object-src 'none'; base-uri 'none'">
-  <script>"use strict";(()=>{var p=["plus","fx_pass"],l=["acorn",...p];var n=globalThis.Capacitor,e=n?.isNativePlatform?.()===!0,f=e?n?.getPlatform?.()==="ios"?"apple":"google":null,P=e&&n?.Plugins||{};var d="hd-beta",r="/beta";function c(o,a){return a===o.startsWith(`${r}/`)?null:a?r+o:o.slice(r.length)}var u=/Android.*Chrome\/(\d+)/.exec(navigator.userAgent);e&&u&&Number(u[1])<94&&location.replace("webview-update.html");var i="hd-beta-moved",t=null;try{t=c(location.pathname,localStorage.getItem(d)==="1")}catch{}var s=!1;try{s=!!sessionStorage.getItem(i),t&&!s?sessionStorage.setItem(i,"1"):sessionStorage.removeItem(i)}catch{}t&&!s&&!e&&location.replace(t+location.search+location.hash);})();</script>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-7cRG2kqYa0cgQ1DvjmVaIHw2+V7nCvjEKt/qOC5Gwf4=' 'sha256-NUkL3aAlemibpfvd6Zq7qFjCoDbnOClWa5dudTmF4PE='; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data: https://media.giphy.com; connect-src 'self' blob: https://api.hammerturtle.xyz wss://api.hammerturtle.xyz https://huggybugi.hammerturtle.xyz; media-src blob:; object-src 'none'; base-uri 'none'">
+  <script>"use strict";(()=>{var g=["plus","fx_pass"],h=["acorn",...g];var n=globalThis.Capacitor,e=n?.isNativePlatform?.()===!0;var kt=e?n?.getPlatform?.()==="ios"?"apple":"google":null,$t=e&&n?.Plugins||{};var c="hd-beta",i="/beta";function p(o,u){return u===o.startsWith(`${i}/`)?null:u?i+o:o.slice(i.length)}var m=/Android.*Chrome\/(\d+)/.exec(navigator.userAgent);e&&m&&Number(m[1])<94&&location.replace("webview-update.html");var l="hd-beta-moved",a=null;try{a=p(location.pathname,localStorage.getItem(c)==="1")}catch{}var d=!1;try{d=!!sessionStorage.getItem(l),a&&!d?sessionStorage.setItem(l,"1"):sessionStorage.removeItem(l)}catch{}a&&!d&&!e&&location.replace(a+location.search+location.hash);})();</script>
   <!-- maximum-scale: iOS Safari 가 16px 미만 입력칸을 누르면 화면을 확대한다(손가락 확대는 그대로 됨). -->
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex">
@@ -28,7 +28,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="허기부기">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <link rel="stylesheet" href="./ui.css?v=1798217524287">
+  <link rel="stylesheet" href="./ui.css?v=1798309863974">
   <!-- JS 가 오기 전부터 첫 말을 받을 때까지 대화 화면을 덮는 첫 화면. hideBoot() 가 걷는다. -->
   <style>
     /* 넓은 창(폭 520·높이 640 이상)에서는 가운데 폰 모양 판 하나에, 그보다 작으면 꽉 찬 화면(그림·대화가 늘어나지 않게). contain 이 안쪽 fixed(첫 화면·안내 칩)를 판 기준으로 묶는다. */
@@ -64,17 +64,19 @@
     }
     #boot { position: fixed; inset: 0; z-index: 100; overflow: hidden; transition: opacity 0.3s; background: #141a3a url(./assets/splash.webp) center bottom / cover; image-rendering: pixelated; color: #fff; text-align: center; }
     #boot h1 { position: absolute; inset-inline: 0; top: 30%; margin: 0; font-size: 30px; font-weight: 800; text-shadow: 0 2px 0 rgb(0 0 0 / 0.4); }
-    #boot p { position: absolute; inset-inline: 0; top: calc(30% + 3rem); margin: 0; font-size: 14px; opacity: 0.75; }
-    /* 설치하고 처음 켠 때 받는 새 묶음(live-update.ts). 받는 양이 잠깐 안 늘어도 멈춰 보이지 않게 채운 곳이 흐른다. */
-    #boot .bar { position: absolute; left: 50%; top: calc(30% + 5.25rem); width: 176px; height: 12px; margin-left: -88px; padding: 2px; border: 2px solid #fff; }
-    #boot .bar i { display: block; height: 100%; width: var(--n); min-width: 16px; background: repeating-linear-gradient(90deg, #ffd95a 0 8px, #fff0b3 8px 16px); transition: width 0.3s; animation: boot-fill 0.8s steps(4) infinite; }
-    @keyframes boot-fill { to { background-position: 16px 0; } }
+    #boot p { position: absolute; inset-inline: 24px; top: calc(30% + 3rem); margin: 0; font-size: 14px; opacity: 0.75; }
+    /* 화면 묶음을 못 받았을 때(boot-text.ts). ui.css 도 못 받았을 수 있어 여기서 다 그린다. */
+    #boot p.failed { opacity: 1; line-height: 1.6; text-shadow: 0 1px 2px rgb(0 0 0 / 0.5); }
+    #boot p button { display: block; min-height: 44px; margin: 16px auto 0; padding: 0 22px; border: 0; border-radius: 99px; background: #fff; color: #141a3a; font-family: inherit; font-size: 15px; font-weight: 700; }
+    /* 설치하고 처음 켠 때 받는 새 묶음(live-update.ts). */
+    #boot .bar { position: absolute; left: 50%; top: calc(30% + 5.6rem); width: 220px; height: 6px; margin-left: -110px; border-radius: 99px; background: rgb(255 255 255 / 0.22); overflow: hidden; }
+    #boot .bar i { display: block; height: 100%; width: var(--n); border-radius: 99px; background: #fff; transition: width 0.3s; }
     /* 그림(474×1024)이 cover 로 늘어난 배율에 맞춰 흙길(아래에서 136px) 위를 걷는다. */
     #boot .walk { position: absolute; left: 0; bottom: calc(136 * max(var(--w) / 474, var(--h) / 1024)); display: flex; gap: 8px; animation: boot-across 16s linear -8s infinite; }
     #boot .walk i { width: 96px; height: 96px; background-size: 384px 96px; animation: boot-step 0.6s steps(4) infinite; }
     @keyframes boot-step { to { background-position: -384px 0; } }
     @keyframes boot-across { from { transform: translateX(-100%); } to { transform: translateX(var(--w)); } }
-    @media (prefers-reduced-motion: reduce) { #boot .walk { display: none; } #boot .bar i { animation: none; } }
+    @media (prefers-reduced-motion: reduce) { #boot .walk { display: none; } }
   </style>
 </head>
 <body>
@@ -83,6 +85,7 @@
   <div id="boot">
     <h1>허기부기</h1>
     <p>불러오는 중</p>
+  <script>"use strict";(()=>{var e={ko:{wait:"\uBD88\uB7EC\uC624\uB294 \uC911",failed:"\uBD88\uB7EC\uC624\uC9C0 \uBABB\uD588\uC5B4\uC694",hint:"\uC778\uD130\uB137 \uC5F0\uACB0\uC744 \uD655\uC778\uD558\uACE0 \uB2E4\uC2DC \uD574 \uC8FC\uC138\uC694",again:"\uB2E4\uC2DC \uBD88\uB7EC\uC624\uAE30"},en:{wait:"Loading",failed:"Couldn't load",hint:"Check your internet connection and try again",again:"Try again"},ja:{wait:"\u8AAD\u307F\u8FBC\u307F\u4E2D",failed:"\u8AAD\u307F\u8FBC\u3081\u307E\u305B\u3093\u3067\u3057\u305F",hint:"\u30A4\u30F3\u30BF\u30FC\u30CD\u30C3\u30C8\u63A5\u7D9A\u3092\u78BA\u8A8D\u3057\u3066\u3001\u3082\u3046\u4E00\u5EA6\u304A\u8A66\u3057\u304F\u3060\u3055\u3044",again:"\u518D\u8A66\u884C"},"zh-Hans":{wait:"\u52A0\u8F7D\u4E2D",failed:"\u6CA1\u80FD\u52A0\u8F7D",hint:"\u8BF7\u68C0\u67E5\u7F51\u7EDC\u8FDE\u63A5\u540E\u91CD\u8BD5",again:"\u91CD\u8BD5"},"zh-Hant":{wait:"\u8F09\u5165\u4E2D",failed:"\u6C92\u80FD\u8F09\u5165",hint:"\u8ACB\u6AA2\u67E5\u7DB2\u8DEF\u9023\u7DDA\u5F8C\u518D\u8A66\u4E00\u6B21",again:"\u91CD\u8A66"},es:{wait:"Cargando",failed:"No se pudo cargar",hint:"Revisa tu conexi\xF3n a internet e int\xE9ntalo de nuevo",again:"Reintentar"},pt:{wait:"Carregando",failed:"N\xE3o deu para carregar",hint:"Verifique sua conex\xE3o com a internet e tente de novo",again:"Tentar de novo"},fr:{wait:"Chargement",failed:"Chargement impossible",hint:"V\xE9rifie ta connexion Internet et r\xE9essaie",again:"R\xE9essayer"}};var b=["ko","en","ja","zh-Hans","zh-Hant","es","pt","fr"];var y="hd-locale";var s=a=>b.includes(a);function v(a){for(let o of a){let r=o.toLowerCase().replace("_","-"),i=r.split("-")[0];if(i==="zh")return/hant|-tw|-hk|-mo/.test(r)?"zh-Hant":"zh-Hans";if(s(i))return i}return"en"}function k(){let a=globalThis;if(s(a.hd?.locale))return a.hd.locale;if(!a.document)return"ko";let o=a.document.documentElement?.dataset?.hdLocale;if(s(o))return o;let r=a.localStorage?.getItem(y);return s(r)?r:v(a.navigator?.languages??[])}var $=k();var c=()=>$;var m=c(),t=e[m],g=document.currentScript?.parentElement,p=g?.querySelector("h1"),n=g?.querySelector("p");if(p&&n){m!=="ko"&&(p.textContent="Huggybugi",n.textContent=t.wait);let a=()=>{let o=document.createElement("button");o.textContent=t.again,o.onclick=()=>location.reload(),n.className="failed",n.replaceChildren(t.failed,document.createElement("br"),t.hint,o)};addEventListener("hd:boot-failed",a),addEventListener("error",o=>{o.target.type==="module"&&a()},!0)}})();</script>
     <div class="walk">
       <i style="background-image: url(./assets/cast/boogi-walk.png)"></i>
       <i style="background-image: url(./assets/cast/ddeoggi-walk.png)"></i>
@@ -91,59 +94,60 @@
     </div>
   </div>
   </div>
-  <link rel="modulepreload" href="./history-XLMPFWXU.js">
-  <link rel="modulepreload" href="./chunk-42KL2HLU.js">
-  <link rel="modulepreload" href="./chunk-IJIEIBSM.js">
-  <link rel="modulepreload" href="./chunk-M6TP3VQY.js">
-  <link rel="modulepreload" href="./chunk-WND5XNJQ.js">
-  <link rel="modulepreload" href="./chunk-Y43WVC4Z.js">
+  <link rel="modulepreload" href="./history-REK7675O.js">
+  <link rel="modulepreload" href="./chunk-SYPJI6HM.js">
+  <link rel="modulepreload" href="./chunk-P6W5PC3U.js">
+  <link rel="modulepreload" href="./chunk-DVJ6VV2O.js">
   <link rel="modulepreload" href="./chunk-PWJFIKVU.js">
-  <link rel="modulepreload" href="./chunk-QE2W3XJU.js">
-  <link rel="modulepreload" href="./chunk-AH2MPRR3.js">
-  <link rel="modulepreload" href="./chunk-MZRZSZLO.js">
-  <link rel="modulepreload" href="./chunk-LBNU7DYX.js">
-  <link rel="modulepreload" href="./chunk-NHGAF3ZM.js">
-  <link rel="modulepreload" href="./chunk-5LT3KPGD.js">
-  <link rel="modulepreload" href="./chunk-R6NC2KZA.js">
-  <link rel="modulepreload" href="./chunk-2FQOJUTL.js">
-  <link rel="modulepreload" href="./chunk-66D33HCF.js">
-  <link rel="modulepreload" href="./chunk-XSTO5PG6.js">
-  <link rel="modulepreload" href="./chunk-3K6VKQ3J.js">
-  <link rel="modulepreload" href="./chunk-FGNO5MBT.js">
-  <link rel="modulepreload" href="./chunk-KT6DEQCB.js">
+  <link rel="modulepreload" href="./chunk-V46CTPCT.js">
+  <link rel="modulepreload" href="./chunk-DFWILZRJ.js">
+  <link rel="modulepreload" href="./chunk-QZW5YMZN.js">
+  <link rel="modulepreload" href="./chunk-GSLU5WPL.js">
+  <link rel="modulepreload" href="./chunk-4U57C4PI.js">
+  <link rel="modulepreload" href="./chunk-5KRY7VU2.js">
+  <link rel="modulepreload" href="./chunk-4LKKQIOR.js">
+  <link rel="modulepreload" href="./chunk-TLK5KG2C.js">
+  <link rel="modulepreload" href="./chunk-M7IZATHH.js">
+  <link rel="modulepreload" href="./chunk-IFFXC3IG.js">
+  <link rel="modulepreload" href="./chunk-QHQH3GWI.js">
+  <link rel="modulepreload" href="./chunk-HH4MOPQR.js">
+  <link rel="modulepreload" href="./chunk-DU4K4CNJ.js">
+  <link rel="modulepreload" href="./chunk-XHCMD25G.js">
+  <link rel="modulepreload" href="./chunk-U67YIVBD.js">
+  <link rel="modulepreload" href="./chunk-EKERYVIZ.js">
+  <link rel="modulepreload" href="./chunk-NEDHGAZV.js">
+  <link rel="modulepreload" href="./chunk-7PDERCUV.js">
+  <link rel="modulepreload" href="./chunk-3W3MGIDM.js">
+  <link rel="modulepreload" href="./chunk-EEE2DNPQ.js">
+  <link rel="modulepreload" href="./chunk-KVITA2DS.js">
   <link rel="modulepreload" href="./chunk-JODOCOWQ.js">
-  <link rel="modulepreload" href="./chunk-NQCCTXLV.js">
-  <link rel="modulepreload" href="./chunk-SJ3NBEJB.js">
-  <link rel="modulepreload" href="./chunk-VGBK7PDV.js">
-  <link rel="modulepreload" href="./chunk-ZDUAYFDW.js">
-  <link rel="modulepreload" href="./chunk-YYHNJQVS.js">
-  <link rel="modulepreload" href="./chunk-FZSKDMHG.js">
-  <link rel="modulepreload" href="./chunk-ITRCLQUS.js">
-  <link rel="modulepreload" href="./chunk-TZZ4RJ7N.js">
+  <link rel="modulepreload" href="./chunk-RJM22ZP7.js">
+  <link rel="modulepreload" href="./chunk-HDNM4G2E.js">
+  <link rel="modulepreload" href="./chunk-CANLIT5P.js">
   <link rel="modulepreload" href="./chunk-UETJB2QU.js">
-  <link rel="modulepreload" href="./chunk-KWU6SWRY.js">
-  <link rel="modulepreload" href="./chunk-AVZMFU53.js">
-  <link rel="modulepreload" href="./chunk-MKTRAQXW.js">
-  <link rel="modulepreload" href="./chunk-5XKMPHUJ.js">
-  <link rel="modulepreload" href="./chunk-KCCQZKH7.js">
-  <link rel="modulepreload" href="./chunk-DAJ3EYNB.js">
-  <link rel="modulepreload" href="./chunk-NLOBFEOW.js">
-  <link rel="modulepreload" href="./chunk-ZYBCKNUN.js">
-  <link rel="modulepreload" href="./chunk-EB7CG3JG.js">
-  <link rel="modulepreload" href="./chunk-CJPQYODN.js">
-  <link rel="modulepreload" href="./chunk-QFNMGOF7.js">
-  <link rel="modulepreload" href="./chunk-QG2TZC43.js">
+  <link rel="modulepreload" href="./chunk-YA3OJYAE.js">
+  <link rel="modulepreload" href="./chunk-DMTE3XJS.js">
+  <link rel="modulepreload" href="./chunk-HAJNOXFG.js">
+  <link rel="modulepreload" href="./chunk-UAYTYAOL.js">
+  <link rel="modulepreload" href="./chunk-LADLNAHK.js">
   <link rel="modulepreload" href="./chunk-P6OPN574.js">
-  <link rel="modulepreload" href="./chunk-CM5OE6ZO.js">
-  <link rel="modulepreload" href="./chunk-IV3CIUID.js">
-  <link rel="modulepreload" href="./chunk-CGTSPITJ.js">
-  <link rel="modulepreload" href="./chunk-NSWJC5ZJ.js">
-  <link rel="modulepreload" href="./chunk-45KPO4SW.js">
-  <link rel="modulepreload" href="./chunk-KC5KIXBA.js">
-  <link rel="modulepreload" href="./chunk-BI55IKCF.js">
-  <link rel="modulepreload" href="./chunk-APLDCKPD.js">
+  <link rel="modulepreload" href="./chunk-MKVKUEHN.js">
+  <link rel="modulepreload" href="./chunk-5XKMPHUJ.js">
+  <link rel="modulepreload" href="./chunk-4O3HHHIV.js">
+  <link rel="modulepreload" href="./chunk-DTOBUSTO.js">
+  <link rel="modulepreload" href="./chunk-HHOAFO5P.js">
+  <link rel="modulepreload" href="./chunk-OO7CH5QD.js">
+  <link rel="modulepreload" href="./chunk-CYDUR4AA.js">
+  <link rel="modulepreload" href="./chunk-PGB5XN5U.js">
+  <link rel="modulepreload" href="./chunk-ZYBCKNUN.js">
+  <link rel="modulepreload" href="./chunk-NPULMO65.js">
+  <link rel="modulepreload" href="./chunk-ABYS4FV5.js">
+  <link rel="modulepreload" href="./chunk-B4OZ2QIR.js">
+  <link rel="modulepreload" href="./chunk-PRTTPZNS.js">
+  <link rel="modulepreload" href="./chunk-KJXLYBAQ.js">
+  <link rel="modulepreload" href="./chunk-TN33JNVQ.js">
   <link rel="modulepreload" href="./chunk-EAU3I55P.js">
   <link rel="modulepreload" href="./chunk-OT7IO7XL.js">
-  <script type="module" src="./chat.js?v=1798217524287"></script>
+  <script type="module" src="./chat.js?v=1798309863974"></script>
 </body>
 </html>

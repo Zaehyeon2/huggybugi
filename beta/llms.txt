@@ -4,7 +4,7 @@
 
 - 되는 곳: Windows 10 이상(x64), macOS 13 이상(Apple 칩·Intel), iPhone, Android
 - App Store에서는 한국에서만 받을 수 있어요
-- 화면 언어: 한국어, English, 日本語, 简体中文, 繁體中文, Español, Português (Brasil)
+- 화면 언어: 한국어, English, 日本語, 简体中文, 繁體中文, Español, Português (Brasil), Français
 - 그룹 대화의 말과 사진은 잠가서 저장하고 24시간 뒤 지워요
 
 ## 주요 페이지

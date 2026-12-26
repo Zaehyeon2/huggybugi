@@ -1,0 +1,1 @@
+import{g as e}from"./chunk-TN33JNVQ.js";var i=["characters","items","emotes","bubbles","groups","made"],r=t=>i.includes(t);var s=30;var u=t=>t.passes?t.passes.find(n=>n.kind==="unlimited"):t.plan==="plus"?{kind:"unlimited",until:t.until}:void 0;var a=t=>e.lib.quota[t],d=(t,n)=>!!t.limit&&t.used[n]>=t.limit[n];export{i as a,r as b,s as c,u as d,a as e,d as f};
