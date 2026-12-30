@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Connexion - Huggybugi</title>
+    <meta name="theme-color" content="#f5f3ee" />
+    <link rel="icon" type="image/png" href="../assets/favicon.png" />
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+    <link rel="stylesheet" href="../site.css" />
+  <link rel="alternate" hreflang="ko" href="https://huggybugi.hammerturtle.xyz/oauth.html" />
+    <link rel="alternate" hreflang="en" href="https://huggybugi.hammerturtle.xyz/en/oauth.html" />
+    <link rel="alternate" hreflang="ja" href="https://huggybugi.hammerturtle.xyz/ja/oauth.html" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://huggybugi.hammerturtle.xyz/zh-hans/oauth.html" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://huggybugi.hammerturtle.xyz/zh-hant/oauth.html" />
+    <link rel="alternate" hreflang="es" href="https://huggybugi.hammerturtle.xyz/es/oauth.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://huggybugi.hammerturtle.xyz/pt/oauth.html" />
+    <link rel="alternate" hreflang="fr" href="https://huggybugi.hammerturtle.xyz/fr/oauth.html" />
+    <link rel="alternate" hreflang="x-default" href="https://huggybugi.hammerturtle.xyz/oauth.html" />
+    </head>
+  <body class="pg">
+    <div class="pg-scene">
+      <div class="pg-card" data-state="code" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-happy-strip.png" alt="" />
+        <h1>Connexion réussie</h1>
+        <p>Retour à l’appli. Si elle ne s’ouvre pas, appuie sur le bouton ci-dessous.</p>
+        <a data-app href="./" class="pg-card-btn">Ouvrir l’appli</a>
+        <p class="pg-card-note">Tu peux fermer cette fenêtre.</p>
+      </div>
+      <div class="pg-card" data-state="linked" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-happy-strip.png" alt="" />
+        <h1>Compte associé</h1>
+        <p>Tu peux maintenant te connecter avec ce compte aussi.</p>
+        <a data-app href="./" class="pg-card-btn">Ouvrir l’appli</a>
+        <p class="pg-card-note">Tu peux fermer cette fenêtre.</p>
+      </div>
+      <div class="pg-card" data-state="signup_disabled" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-hit-strip.png" alt="" />
+        <h1>Connexion impossible</h1>
+        <p>Aucun compte Huggybugi n’a été créé avec ce compte.</p>
+        <p class="pg-card-dim">Dans l’appli, ouvre l’onglet Inscription, accepte les conditions et inscris-toi. Si tu as déjà un compte avec un autre courriel, connecte-toi avec ce courriel, puis associe ce compte dans l’onglet Compte des Réglages.</p>
+        <a data-app href="./" class="pg-card-btn pg-card-btn-line">Retour à l’appli</a>
+      </div>
+      <div class="pg-card" data-state="account_not_linked" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-hit-strip.png" alt="" />
+        <h1>Connexion impossible</h1>
+        <p>Une inscription avec ce courriel n’a pas été confirmée.</p>
+        <p class="pg-card-dim">Appuie sur le lien de confirmation reçu par courriel, puis réessaie.</p>
+        <a data-app href="./" class="pg-card-btn pg-card-btn-line">Retour à l’appli</a>
+      </div>
+      <div class="pg-card" data-state="account_already_linked_to_different_user" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-hit-strip.png" alt="" />
+        <h1>Association impossible</h1>
+        <p>Ce compte est déjà associé à un autre compte Huggybugi.</p>
+        <p class="pg-card-dim">Dissocie-le de ce compte ou supprime ce compte, puis associe-le.</p>
+        <a data-app href="./" class="pg-card-btn pg-card-btn-line">Retour à l’appli</a>
+      </div>
+      <div class="pg-card" data-state="failed" hidden>
+        <img class="pg-card-sprite" src="../assets/guide/ddeoggi-sleep-strip.png" alt="" />
+        <h1>Connexion impossible</h1>
+        <p>Le délai a expiré ou un problème est survenu.</p>
+        <p class="pg-card-dim">Appuie de nouveau sur le bouton de connexion dans l’appli.</p>
+        <a data-app href="./" class="pg-card-btn pg-card-btn-line">Retour à l’appli</a>
+      </div>
+    </div>
+    <script type="module" src="../oauth.js"></script>
+  </body>
+</html>
