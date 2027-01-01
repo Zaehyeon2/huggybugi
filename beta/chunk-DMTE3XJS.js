@@ -1,0 +1,1 @@
+var d=(n,e)=>n?.[e]??(e==="ko"?void 0:n?.en)??n?.ko;export{d as a};
