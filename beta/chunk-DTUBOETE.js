@@ -1,0 +1,1 @@
+var e;async function i(){let n=performance.now();return await new Audio("quiet.wav").play(),performance.now()-n<2e3}async function o(n){!window.hd.web&&(e??=i().catch(()=>!1).finally(()=>{e=void 0}),!await e)||n()}export{o as a};
